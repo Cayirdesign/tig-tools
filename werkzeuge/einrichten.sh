@@ -16,7 +16,12 @@ $GH auth status >/dev/null 2>&1 || { echo "Nicht angemeldet. Erst: $GH auth logi
 OWNER=$($GH api user -q .login)
 echo "    Konto: $OWNER"
 
-echo "2/7 Lokales Git vorbereiten"
+echo "2/7 Neuesten Datenstand vom Mac Waechter uebernehmen (damit GitHub nahtlos weitermacht)"
+MAC=/Users/cayirdesign/Agentur/Kunden/tig-reisecenter/daten-waechter
+if [ -f "$MAC/handgepaeck.json" ]; then
+  cp "$MAC/handgepaeck.json" "$MAC/airlines.json" "$MAC/aenderungsprotokoll.jsonl" "$MAC/AENDERUNGSPROTOKOLL.md" tools/handgepaeck/
+  /usr/bin/python3 -c "import json,sys;s=json.load(open('$MAC/stand.json'));s.pop('_robots',None);json.dump(s,open('tools/handgepaeck/stand.json','w'),ensure_ascii=False,indent=1)"
+fi
 [ -d .git ] || git init -q -b main
 git add -A
 git -c user.name="cayirdesign" -c user.email="info@cayirdesign.de" commit -q -m "Einrichtung Handgepaeck Waechter" || true
