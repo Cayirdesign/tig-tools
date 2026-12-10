@@ -1,0 +1,128 @@
+name: Handgepaeck Waechter
+
+# Alle 30 Minuten (Minute 7 und 37, nicht zur vollen Stunde, da sind GitHub Server am vollsten).
+# Handstart: Reiter "Actions" > "Handgepaeck Waechter" > "Run workflow".
+on:
+  schedule:
+    - cron: "7,37 * * * *"
+  workflow_dispatch:
+    inputs:
+      erzwingen:
+        description: "Alle Airlines sofort voll pruefen (nur fuer Tests, dauert ca. 20 Min)"
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+    paths:
+      - "tools/handgepaeck/widget/**"
+      - "tools/handgepaeck/*.py"
+      - ".github/workflows/handgepaeck.yml"
+
+permissions:
+  contents: write   # Daten und Protokoll ins Repo zurueckschreiben
+  issues: write     # Alarm als Issue (GitHub schickt dazu eine E-Mail)
+  pages: write      # Daten auf GitHub Pages veroeffentlichen
+  id-token: write
+
+concurrency:
+  group: handgepaeck-waechter
+  cancel-in-progress: false
+
+env:
+  TZ: Europe/Berlin
+  PYTHONUNBUFFERED: "1"
+
+jobs:
+  pruefen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Pakete
+        run: |
+          pip install -r requirements.txt
+          # Echtes Google Chrome ist auf ubuntu-latest vorinstalliert (wie auf dem Mac: channel chrome).
+          # Fehlt es, wird Playwright Chromium installiert.
+          if ! google-chrome --version; then python -m playwright install --with-deps chromium; fi
+
+      - name: robots.txt Zwischenspeicher laden
+        uses: actions/cache/restore@v4
+        with:
+          path: tools/handgepaeck/robots_cache.json
+          key: robots-${{ github.run_id }}
+          restore-keys: robots-
+
+      - name: Pruefen (Schnellpruefung, Browser Pruefung, Abschluss)
+        if: github.event_name != 'push'
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python tools/handgepaeck/lauf.py ${{ inputs.erzwingen && '--erzwingen' || '' }}
+
+      - name: robots.txt Zwischenspeicher sichern
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: tools/handgepaeck/robots_cache.json
+          key: robots-${{ github.run_id }}
+
+      - name: Ergebnis ins Repo schreiben (Protokoll wird nie geloescht, nur ergaenzt)
+        if: always() && github.event_name != 'push'
+        run: |
+          git config user.name "daten-waechter"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          cd tools/handgepaeck
+          for f in handgepaeck.json stand.json airlines.json aenderungsprotokoll.jsonl AENDERUNGSPROTOKOLL.md berichte/handgepaeck_LETZTER.md; do
+            [ -e "$f" ] && git add "$f"
+          done
+          if git diff --cached --quiet; then echo "keine Aenderung"; exit 0; fi
+          git commit -q -m "Daten Waechter Lauf $(date '+%d.%m.%Y %H:%M')"
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep 5; done
+          exit 1
+
+      - name: Pages bauen
+        if: always()
+        run: python tools/handgepaeck/seite_bauen.py --site site --basis "https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}"
+
+      - name: Lauf Protokoll sichern (30 Tage)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: lauf-${{ github.run_id }}
+          path: |
+            tools/handgepaeck/verlauf.log
+            tools/handgepaeck/meldungen.log
+            tools/handgepaeck/berichte/
+          retention-days: 30
+          if-no-files-found: ignore
+
+      - uses: actions/configure-pages@v5
+        if: always()
+      - uses: actions/upload-pages-artifact@v3
+        if: always()
+        with:
+          path: site
+      - id: deploy
+        if: always()
+        uses: actions/deploy-pages@v4
+
+      - name: Alarm, wenn der Lauf selbst scheitert
+        if: failure() && github.event_name != 'push'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          T="Waechter Lauf fehlgeschlagen"
+          N=$(gh issue list --state open --label alarm --search "$T" --json number,title -q ".[] | select(.title==\"$T\") | .number" | head -1)
+          B="Lauf: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          gh label create alarm --color B60205 --force >/dev/null 2>&1 || true
+          if [ -n "$N" ]; then gh issue comment "$N" --body "$B"; else gh issue create --title "$T" --label alarm --body "$B"; fi

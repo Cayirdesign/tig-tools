@@ -1,0 +1,3310 @@
+{
+ "stand_unsere_angaben": "29.11.2026",
+ "quelle_unsere_angaben": "https://cayirdesign.de/uebergabe/tig-handgepaeck-701c3e1b/Checker_Vorschau.html",
+ "user_agent_hinweis": "siehe handgepaeck_check.py UA",
+ "airlines": [
+  {
+   "name": "Air Dolomiti",
+   "domain": "airdolomiti.eu",
+   "url": "https://www.airdolomiti.eu/baggage/hand-luggage",
+   "quelle_auf_airline_domain": true,
+   "abschnitt": {
+    "anker": [
+     "hand baggage",
+     "hand luggage",
+     "cabin baggage",
+     "cabin bag",
+     "carry-on",
+     "carry on",
+     "handgepäck",
+     "handgepaeck",
+     "kabinengepäck",
+     "personal item",
+     "bagage cabine",
+     "bagage à main",
+     "equipaje de mano",
+     "maleta de mano",
+     "bagaglio a mano",
+     "kabin bagajı",
+     "trolley",
+     "kleine tasche",
+     "small bag",
+     "personal bag",
+     "underseat",
+     "bagaż podręczny",
+     "laptop bag",
+     "handbagage"
+    ],
+    "selektor": "#tariffe-item-panel-rn",
+    "selektor_text": "For customers who have purchased an Economy Basic fare, it is possible to purchase one (1) additional carry-on bag per passenger during the online booking proce"
+   },
+   "modus": "chrome",
+   "unsere_werte": {
+    "trolley": {
+     "d": [
+      55,
+      40,
+      23
+     ],
+     "inc": false,
+     "kg": 8,
+     "n": "im Economy Basic Tarif gegen Gebühr"
+    },
+    "tasche": {
+     "d": [
+      40,
+      30,
+      15
+     ]
+    }
+   },
+   "kandidaten": [],
+   "hinweis": [],
+   "im_tool": true,
+   "kalibriert": "2026-12-05T13:56:20+01:00"
+  },
+  {
+   "name": "Air Europa",
+   "domain": "aireuropa.com",
+   "url": "https://www.aireuropa.com/uk/en/aea/travel-information/baggage/carry-on-luggage.html",
+   "quelle_auf_airline_domain": true,
+   "abschnitt": {
+    "anker": [
+     "hand baggage",
+     "hand luggage",
+     "cabin baggage",
+     "cabin bag",
+     "carry-on",
+     "carry on",
+     "handgepäck",
+     "handgepaeck",
+     "kabinengepäck",
+     "personal item",
+     "bagage cabine",
+     "bagage à main",
+     "equipaje de mano",
+     "maleta de mano",
+     "bagaglio a mano",
+     "kabin bagajı",
+     "trolley",
+     "kleine tasche",
+     "small bag",
+     "personal bag",
+     "underseat",
+     "bagaż podręczny",
+     "laptop bag",
+     "handbagage"
+    ],
+    "selektor": null,
+    "selektor_text": null
+   },
+   "modus": "chrome",
+   "unsere_werte": {
+    "trolley": {
+     "d": [
+      55,
+      35,
+      25
+     ],
+     "inc": true,
+     "kg": 10
+    },
+    "tasche": {
+     "d": [
+      40,
+      30,
+      15
+     ]
+    }
+   },
+   "kandidaten": [],
+   "hinweis": [],
+   "im_tool": true
+  },
+  {
+   "name": "Air France",
+   "domain": "airfrance.de",
+   "url": "https://wwws.airfrance.de/information/bagages/bagage-cabine-soute",
+   "quelle_auf_airline_domain": true,
+   "abschnitt": {
+    "anker": [
+     "hand baggage",
+     "hand luggage",
+     "cabin baggage",
+     "cabin bag",
+     "carry-on",
+     "carry on",
+     "handgepäck",
+     "handgepaeck",
+     "kabinengepäck",
+     "personal item",
+     "bagage cabine",
+     "bagage à main",
+     "equipaje de mano",
+     "maleta de mano",
+     "bagaglio a mano",
+     "kabin bagajı",
+     "trolley",
+     "kleine tasche",
+     "small bag",
+     "personal bag",
+     "underseat",
+     "bagaż podręczny",
+     "laptop bag",
+     "handbagage"
+    ],
+    "selektor": null,
+    "selektor_text": null
+   },
+   "modus": "chrome",
+   "unsere_werte": {
+    "trolley": {
+     "d": [
+      55,
+      35,
+      25
+     ],
+     "inc": false,
+     "kg": 12,
+     "kgT": true,
+     "n": "im Basic Tarif gegen Gebühr"
+    },
+    "tasche": {
+     "u": true
+    }
+   },
+   "kandidaten": [],
+   "hinweis": [],
+   "im_tool": true
+  },
+  {
+   "name": "Air Serbia",
+   "domain": "airserbia.com",
+   "url": "https://airserbia.com/en-IL/hand-baggage",
+   "quelle_auf_airline_domain": true,
+   "abschnitt": {
+    "anker": [
+     "hand baggage",
+     "hand luggage",
+     "cabin baggage",
+     "cabin bag",
+     "carry-on",
+     "carry on",
+     "handgepäck",
+     "handgepaeck",
+     "kabinengepäck",
+     "personal item",
+     "bagage cabine",
+     "bagage à main",
+     "equipaje de mano",
+     "maleta de mano",
+     "bagaglio a mano",
+     "kabin bagajı",
+     "trolley",
+     "kleine tasche",
+     "small bag",
+     "personal bag",
+     "underseat",
+     "bagaż podręczny",
+     "laptop bag",
+     "handbagage"
+    ],
+    "selektor": null,
+    "selektor_text": null
+   },
+   "modus": "chrome",
+   "unsere_werte": {
+    "trolley": {
+     "d": [
+      55,
+      40,
+      20
+     ],
+     "inc": true,
+     "kg": 8
+    },
+    "tasche": {
+     "u": true
+    }
+   },
+   "kandidaten": [],
+   "hinweis": [],
+   "im_tool": true
+  },
+  {
+   "name": "American Airlines",
+   "domain": "aa.com",
+   "url": "https://www.aa.com/web/i18n/travel-info/baggage/carry-on-baggage.html",
+   "quelle_auf_airline_domain": true,
+   "abschnitt": {
+    "anker": [
+     "hand baggage",
+     "hand luggage",
+     "cabin baggage",
+     "cabin bag",
+     "carry-on",
+     "carry on",
+     "handgepäck",
+     "handgepaeck",
+     "kabinengepäck",
+     "personal item",
+     "bagage cabine",
+     "bagage à main",
+     "equipaje de mano",
+     "maleta de mano",
+     "bagaglio a mano",
+     "kabin bagajı",
+     "trolley",
+     "kleine tasche",
+     "small bag",
+     "personal bag",
+     "underseat",
+     "bagaż podręczny",
+     "laptop bag",
+     "handbagage"
+    ],
+    "selektor": null,
+    "selektor_text": null
+   },
+   "modus": "chrome",
+   "unsere_werte": {
+    "trolley": {
+     "d": [
+      56,
+      36,
+      23
+     ],
+     "inc": true,
+     "kg": null,
+     "ku": true
+    },
+    "tasche": {
+     "d": [
+      45,
+      35,
+      20
+     ]
+    }
+   },
+   "kandidaten": [],
+   "hinweis": [],
+   "im_tool": true
+  },
+  {
+   "name": "Austrian Airlines",
+   "domain": "austrian.com",
+   "url": "https://www.austrian.com/at/de/plan/tariffs/economy-basic",
+   "quelle_auf_airline_domain": true,
+   "abschnitt": {
+    "anker": [
+     "hand baggage",
+     "hand luggage",
+     "cabin baggage",
+     "cabin bag",
+     "carry-on",
+     "carry on",
+     "handgepäck",
+     "handgepaeck",
+     "kabinengepäck",
+     "personal item",
+     "bagage cabine",
+     "bagage à main",
+     "equipaje de mano",
+     "maleta de mano",
+     "bagaglio a mano",
+     "kabin bagajı",
+     "trolley",
+     "kleine tasche",
+     "small bag",
+     "personal bag",
+     "underseat",
+     "bagaż podręczny",
+     "laptop bag",
+     "handbagage"
+    ],
+    "selektor": "body",
+    "selektor_text": "Zur Navigation\nZum Seiteninhalt\nZur Inhaltssuche\nZum Seitenende\nAustrian\nBuchen\nMeine Flüge\nCheck-in\nFlugstatus\nLogin\nMenu\nHomepage\nTarife\nEconomy Basic\nSeiteni"
+   },
+   "modus": "chrome",
+   "unsere_werte": {
+    "trolley": {
+     "d": [
+      55,
+      40,
+      23
+     ],
+     "inc": false,
+     "kg": 8,
+     "n": "nicht im Economy Basic Tarif"
+    },
+    "tasche": {
+     "d": [
+      40,
+      30,
+      15
+     ]
+    }
+   },
+   "kandidaten": [],
+   "hinweis": [],
+   "im_tool": true,
+   "kalibriert": "2026-12-05T13:58:19+01:00"
+  },
+  {
+   "name": "British Airways",
+   "domain": "britishairways.com",
+   "url": "https://www.britishairways.com/content/en/us/information/baggage-essentials",
+   "quelle_auf_airline_domain": true,
+   "abschnitt": {
+    "anker": [
+     "hand baggage",
+     "hand luggage",
+     "cabin baggage",
+     "cabin bag",
+     "carry-on",
+     "carry on",
+     "handgepäck",
+     "handgepaeck",
+     "kabinengepäck",
+     "personal item",
+     "bagage cabine",
+     "bagage à main",
+     "equipaje de mano",
+     "maleta de mano",
+     "bagaglio a mano",
+     "kabin bagajı",
+     "trolley",
+     "kleine tasche",
+     "small bag",
+     "personal bag",
+     "underseat",
+     "bagaż podręczny",
+     "laptop bag",
+     "handbagage"
+    ],
+    "selektor": null,
+    "selektor_text": null
+   },
+   "modus": "chrome",
+   "unsere_werte": {
+    "trolley": {
+     "d": [
+      56,
+      45,
+      25
+     ],
+     "inc": true,
+     "kg": null,
+     "ku": true
+    },
+    "tasche": {
+     "u": true
+    }
+   },
+   "kandidaten": [],
+   "hinweis": [],
+   "im_tool": true
+  },
+  {
+   "name": "Brussels Airlines",
+   "domain": "brusselsairlines.com",
+   "url": "https://www.brusselsairlines.com/gb/en/extra-services/baggage/terms-and-conditions-baggage-sale",
+   "quelle_auf_airline_domain": true,
+   "abschnitt": {
+    "anker": [
+     "hand baggage",
+     "hand luggage",
+     "cabin baggage",
+     "cabin bag",
+     "carry-on",
+     "carry on",
+     "handgepäck",
+     "handgepaeck",
+     "kabinengepäck",
+     "personal item",
+     "bagage cabine",
+     "bagage à main",
+     "equipaje de mano",
+     "maleta de mano",
+     "bagaglio a mano",
+     "kabin bagajı",
+     "trolley",
+     "kleine tasche",
+     "small bag",
+     "personal bag",
+     "underseat",
+     "bagaż podręczny",
+     "laptop bag",
+     "handbagage"
+    ],
+    "selektor": "body",
+    "selektor_text": "Go to navigation\nGo to main content\nGo to search\nGo to footer\nBrussels\nBook\nMy flights\nCheck-in\nFlight status\nLogin\nMenu\nHome\nBaggage\nPurchase additional bag du"
+   },
+   "modus": "chrome",
+   "unsere_werte": {
+    "trolley": {
+     "d": [
+      55,
+      40,
+      23
+     ],
+     "inc": false,
+     "kg": 8,
+     "n": "nicht im Economy Basic Tarif"
+    },
+    "tasche": {
+     "d": [
+      40,
+      30,
+      15
+     ]
+    }
+   },
+   "kandidaten": [],
+   "hinweis": [],
+   "im_tool": true,
+   "kalibriert": "2026-12-05T13:58:43+01:00"
+  },
+  {
+   "name": "Bulgaria Air",
+   "domain": "air.bg",
+   "url": "https://air.bg/en/baggage-policy",
+   "quelle_auf_airline_domain": true,
+   "abschnitt": {
+    "anker": [
+     "hand baggage",
+     "hand luggage",
+     "cabin baggage",
+     "cabin bag",
+     "carry-on",
+     "carry on",
+     "handgepäck",
+     "handgepaeck",
+     "kabinengepäck",
+     "personal item",
+     "bagage cabine",
+     "bagage à main",
+     "equipaje de mano",
+     "maleta de mano",
+     "bagaglio a mano",
+     "kabin bagajı",
+     "trolley",
+     "kleine tasche",
+     "small bag",
+     "personal bag",
+     "underseat",
+     "bagaż podręczny",
+     "laptop bag",
+     "handbagage"
+    ],
+    "selektor": "#mantine-0yr48fsh8-panel-695bc87df6b49f209dc15e44",
+    "selektor_text": "Each passenger who has purchased a ticket at Economy LIGHT fare (with hand baggage only included) is entitled to carry free baggage in the cabin of the aircraft"
+   },
+   "modus": "chrome",
+   "unsere_werte": {
+    "trolley": {
+     "d": [
+      55,
+      40,
+      23
+     ],
+     "inc": true,
+     "kg": 12,
+     "kgT": true
+    },
+    "tasche": {
+     "d": [
+      40,
+      30,
+      15
+     ]
+    }
+   },
+   "kandidaten": [],
+   "hinweis": [],
+   "im_tool": true,
+   "kalibriert": "2026-12-09T23:02:58+01:00"
+  },
+  {
+   "name": "Condor",
+   "domain": "condor.com",
+   "url": "https://www.condor.com/de-de/informationen-services/gepaeck/handgepaeck/",
+   "quelle_auf_airline_domain": true,
+   "abschnitt": {
+    "anker": [
+     "hand baggage",
+     "hand luggage",
+     "cabin baggage",
+     "cabin bag",
+     "carry-on",
+     "carry on",
+     "handgepäck",
+     "handgepaeck",
+     "kabinengepäck",
+     "personal item",
+     "bagage cabine",
+     "bagage à main",
+     "equipaje de mano",
+     "maleta de mano",
+     "bagaglio a mano",
+     "kabin bagajı",
+     "trolley",
+     "kleine tasche",
+     "small bag",
+     "personal bag",
+     "underseat",
+     "bagaż podręczny",
+     "laptop bag",
+     "handbagage"
+    ],
+    "selektor": "#Häufig\\ gestellte\\ Fragen",
+    "selektor_text": "Was sind die Maße für Handgepäck bei Condor?\nWie viel darf mein Handgepäck bei Condor wiegen?\nWie viele Handgepäckstücke darf ich auf meinem Flug mitnehmen?\nWas"
+   },
+   "modus": "chrome",
+   "unsere_werte": {
+    "trolley": {
+     "d": [
+      55,
+      40,
+      23
+     ],
+     "inc": false,
+     "kg": 8,
+     "n": "im Economy Zero Tarif gegen Gebühr"
+    },
+    "tasche": {
+     "d": [
+      40,
+      30,
+      15
+     ]
+    }
+   },
+   "kandidaten": [],
+   "hinweis": [],
+   "im_tool": true,
+   "kalibriert": "2026-12-05T13:51:30+01:00"
+  },
+  {
+   "name": "Corendon Airlines",
+   "domain": "corendonairlines.com",
+   "url": "https://www.corendonairlines.com/baggage-allowance/hand-luggage",
+   "quelle_auf_airline_domain": true,
+   "abschnitt": {
+    "anker": [
+     "hand baggage",
+     "hand luggage",
+     "cabin baggage",
+     "cabin bag",
+     "carry-on",
+     "carry on",
+     "handgepäck",
+     "handgepaeck",
+     "kabinengepäck",
+     "personal item",
+     "bagage cabine",
+     "bagage à main",
+     "equipaje de mano",
+     "maleta de mano",
+     "bagaglio a mano",
+     "kabin bagajı",
+     "trolley",
+     "kleine tasche",
+     "small bag",
+     "personal bag",
+     "underseat",
+     "bagaż podręczny",
+     "laptop bag",
+     "handbagage"
+    ],
+    "selektor": "#anchor1",
+    "selektor_text": "Weight Restrictions\n\nEach passenger over the age of two may only carry 1 carry-on bag (cabin baggage) at a time. The cabin baggage must not weigh more than 10 k"
+   },
+   "modus": "chrome",
+   "unsere_werte": {
+    "trolley": {
+     "d": [
+      55,
+      40,
+      25
+     ],
+     "inc": false,
+     "kg": 10,
+     "n": "im Promo und Lite Tarif nur kleine Tasche"
+    },
+    "tasche": {
+     "d": [
+      40,
+      30,
+      20
+     ],
+     "kg": 4
+    }
+   },
+   "kandidaten": [],
+   "hinweis": [],
+   "im_tool": true,
+   "kalibriert": "2026-12-05T13:59:33+01:00"
+  },
+  {
+   "name": "Croatia Airlines",
+   "domain": "croatiaairlines.com",
+   "url": "https://www.croatiaairlines.com/Baggage/Hand-baggage",
+   "quelle_auf_airline_domain": true,
+   "abschnitt": {
+    "anker": [
+     "hand baggage",
+     "hand luggage",
+     "cabin baggage",
+     "cabin bag",
+     "carry-on",
+     "carry on",
+     "handgepäck",
+     "handgepaeck",
+     "kabinengepäck",
+     "personal item",
+     "bagage cabine",
+     "bagage à main",
+     "equipaje de mano",
+     "maleta de mano",
+     "bagaglio a mano",
+     "kabin bagajı",
+     "trolley",
+     "kleine tasche",
+     "small bag",
+     "personal bag",
+     "underseat",
+     "bagaż podręczny",
+     "laptop bag",
+     "handbagage"
+    ],
+    "selektor": "body > main",
+    "selektor_text": "Home\nBaggage\nHand baggage\nHand baggage\n\nCroatia Airlines carry-on baggage allowance per passenger is limited to one carry-on baggage and one personal item (e.g."
+   },
+   "modus": "chrome",
+   "unsere_werte": {
+    "trolley": {
+     "d": [
+      55,
+      40,
+      23
+     ],
+     "inc": true,
+     "kg": 8
+    },
+    "tasche": {
+     "d": [
+      40,
+      30,
+      10
+     ],
+     "kg": 4
+    }
+   },
+   "kandidaten": [],
+   "hinweis": [],
+   "im_tool": true,
+   "kalibriert": "2026-12-05T13:59:57+01:00"
+  },
+  {
+   "name": "Delta Air Lines",
+   "domain": "delta.com",
+   "url": "https://www.delta.com/us/en/baggage/carry-on-baggage",
+   "quelle_auf_airline_domain": true,
+   "abschnitt": {
+    "anker": [
+     "hand baggage",
+     "hand luggage",
+     "cabin baggage",
+     "cabin bag",
+     "carry-on",
+     "carry on",
+     "handgepäck",
+     "handgepaeck",
+     "kabinengepäck",
+     "personal item",
+     "bagage cabine",
+     "bagage à main",
+     "equipaje de mano",
+     "maleta de mano",
+     "bagaglio a mano",
+     "kabin bagajı",
+     "trolley",
+     "kleine tasche",
+     "small bag",
+     "personal bag",
+     "underseat",
+     "bagaż podręczny",
+     "laptop bag",
+     "handbagage"
+    ],
+    "selektor": "#container-f5cd4cb147",
+    "selektor_text": "Handgepäck\n\nSie sind sich nicht sicher, ob Sie Ihr Gepäck aufgeben oder als Handgepäck mitführen sollen? Nehmen Sie sich ein paar Minuten Zeit, um sich mit den "
+   },
+   "modus": "chrome",
+   "unsere_werte": {
+    "trolley": {
+     "d": [
+      56,
+      35,
+      23
+     ],
+     "inc": true,
+     "kg": null,
+     "ku": true
+    },
+    "tasche": {
+     "u": true
+    }
+   },
+   "kandidaten": [],
+   "hinweis": [],
+   "im_tool": true,
+   "kalibriert": "2026-12-05T14:00:08+01:00"
+  },
+  {
+   "name": "Discover Airlines",
+   "domain": "discover-airlines.com",
+   "url": "https://www.discover-airlines.com/de/de/book/baggage/carry-on-baggage",
+   "quelle_auf_airline_domain": true,
+   "abschnitt": {
+    "anker": [
+     "hand baggage",
+     "hand luggage",
+     "cabin baggage",
+     "cabin bag",
+     "carry-on",
+     "carry on",
+     "handgepäck",
+     "handgepaeck",
+     "kabinengepäck",
+     "personal item",
+     "bagage cabine",
+     "bagage à main",
+     "equipaje de mano",
+     "maleta de mano",
+     "bagaglio a mano",
+     "kabin bagajı",
+     "trolley",
+     "kleine tasche",
+     "small bag",
+     "personal bag",
+     "underseat",
+     "bagaż podręczny",
+     "laptop bag",
+     "handbagage"
+    ],
+    "selektor": "body",
+    "selektor_text": "Zur Navigation\nZum Seiteninhalt\nZur Inhaltssuche\nZum Footer\nDiscover\nBuchen\nMeine Flüge\nCheck-in\nFlugstatus\nLogin\nMenu\nHomepage\nGepäck\nHandgepäck\nSeiteninhalt\nH"
+   },
+   "modus": "chrome",
+   "unsere_werte": {
+    "trolley": {
+     "d": [
+      55,
+      40,
+      23
+     ],
+     "inc": false,
+     "kg": 8,
+     "n": "im Economy Basic Tarif gegen Gebühr"
+    },
+    "tasche": {
+     "d": [
+      40,
+      30,
+      15
+     ]
+    }
+   },
+   "kandidaten": [],
+   "hinweis": [],
+   "im_tool": true,
+   "kalibriert": "2026-12-05T14:00:36+01:00"
+  },
+  {
+   "name": "easyJet",
+   "domain": "easyjet.com",
+   "url": "https://www.easyjet.com/de/hilfe/vorbereitung-fur-den-flug/gepack-fur-kinder",
+   "quelle_auf_airline_domain": true,
+   "abschnitt": {
+    "anker": [
+     "hand baggage",
+     "hand luggage",
+     "cabin baggage",
+     "cabin bag",
+     "carry-on",
+     "carry on",
+     "handgepäck",
+     "handgepaeck",
+     "kabinengepäck",
+     "personal item",
+     "bagage cabine",
+     "bagage à main",
+     "equipaje de mano",
+     "maleta de mano",
+     "bagaglio a mano",
+     "kabin bagajı",
+     "trolley",
+     "kleine tasche",
+     "small bag",
+     "personal bag",
+     "underseat",
+     "bagaż podręczny",
+     "laptop bag",
+     "handbagage"
+    ],
+    "selektor": null,
+    "selektor_text": null
+   },
+   "modus": "chrome",
+   "unsere_werte": {
+    "trolley": {
+     "d": [
+      56,
+      45,
+      25
+     ],
+     "inc": false,
+     "kg": null,
+     "n": "je nach Tarif, bitte Buchung prüfen",
+     "ku": true
+    },
+    "tasche": {
+     "u": true
+    }
+   },
+   "kandidaten": [
+    "https://www.easyjet.com/de/hilfe/gepack/handgepack-und-aufgegebenes-gepack"
+   ],
+   "hinweis": [],
+   "im_tool": true
+  },
+  {
+   "name": "Edelweiss",
+   "domain": "flyedelweiss.com",
+   "url": "https://www.flyedelweiss.com/de/de/prepare/baggage/free-baggage/hand-baggage.html",
+   "quelle_auf_airline_domain": true,
+   "abschnitt": {
+    "anker": [
+     "hand baggage",
+     "hand luggage",
+     "cabin baggage",
+     "cabin bag",
+     "carry-on",
+     "carry on",
+     "handgepäck",
+     "handgepaeck",
+     "kabinengepäck",
+     "personal item",
+     "bagage cabine",
+     "bagage à main",
+     "equipaje de mano",
+     "maleta de mano",
+     "bagaglio a mano",
+     "kabin bagajı",
+     "trolley",
+     "kleine tasche",
+     "small bag",
+     "personal bag",
+     "underseat",
+     "bagaż podręczny",
+     "laptop bag",
+     "handbagage"
+    ],
+    "selektor": "#container-72f1f7b65e > div > div:nth-of-type(1) > div > div > div:nth-of-type(3) > div",
+    "selektor_text": "Was als Handgepäck mit auf den Flieger darf\n\nTragen Sie, was Ihnen besonders wertvoll ist, im Handgepäck bei sich. Damit Sie es in der Gepäckablage oder unter d"
+   },
+   "modus": "chrome",
+   "unsere_werte": {
+    "trolley": {
+     "d": [
+      55,
+      40,
+      23
+     ],
+     "inc": true,
+     "kg": 8
+    },
+    "tasche": {
+     "d": [
+      40,
+      30,
+      15
+     ]
+    }
+   },
+   "kandidaten": [],
+   "hinweis": [],
+   "im_tool": true,
+   "kalibriert": "2026-12-05T14:01:11+01:00"
+  },
+  {
+   "name": "Egyptair",
+   "domain": "egyptair.com",
+   "url": "https://www.egyptair.com/en/fly/baggage/Pages/carry-on-baggage.aspx",
+   "quelle_auf_airline_domain": true,
+   "abschnitt": {
+    "anker": [
+     "hand baggage",
+     "hand luggage",
+     "cabin baggage",
+     "cabin bag",
+     "carry-on",
+     "carry on",
+     "handgepäck",
+     "handgepaeck",
+     "kabinengepäck",
+     "personal item",
+     "bagage cabine",
+     "bagage à main",
+     "equipaje de mano",
+     "maleta de mano",
+     "bagaglio a mano",
+     "kabin bagajı",
+     "trolley",
+     "kleine tasche",
+     "small bag",
+     "personal bag",
+     "underseat",
+     "bagaż podręczny",
+     "laptop bag",
+     "handbagage"
+    ],
+    "selektor": null,
+    "selektor_text": null
+   },
+   "modus": "chrome",
+   "unsere_werte": {
+    "trolley": {
+     "d": [
+      56,
+      36,
+      23
+     ],
+     "inc": true,
+     "kg": 7
+    },
+    "tasche": {
+     "u": true
+    }
+   },
+   "kandidaten": [],
+   "hinweis": [],
+   "im_tool": true
+  },
+  {
+   "name": "EL AL",
+   "domain": "elal.com",
+   "url": "https://www.elal.com/eng/baggage/hand-baggage",
+   "quelle_auf_airline_domain": true,
+   "abschnitt": {
+    "anker": [
+     "hand baggage",
+     "hand luggage",
+     "cabin baggage",
+     "cabin bag",
+     "carry-on",
+     "carry on",
+     "handgepäck",
+     "handgepaeck",
+     "kabinengepäck",
+     "personal item",
+     "bagage cabine",
+     "bagage à main",
+     "equipaje de mano",
+     "maleta de mano",
+     "bagaglio a mano",
+     "kabin bagajı",
+     "trolley",
+     "kleine tasche",
+     "small bag",
+     "personal bag",
+     "underseat",
+     "bagaż podręczny",
+     "laptop bag",
+     "handbagage"
+    ],
+    "selektor": null,
+    "selektor_text": null
+   },
+   "modus": "chrome",
+   "unsere_werte": {
+    "trolley": {
+     "d": [
+      56,
+      45,
+      25
+     ],
+     "inc": true,
+     "kg": null,
+     "ku": true
+    },
+    "tasche": {
+     "d": [
+      38,
+      30,
+      18
+     ]
+    }
+   },
+   "kandidaten": [],
+   "hinweis": [],
+   "im_tool": true
+  },
+  {
+   "name": "Emirates",
+   "domain": "emirates.com",
+   "url": "https://www.emirates.com/us/english/help/faq-topics/baggage-and-lost-property/faq/what-is-my-allowance-for-cabin-baggage/",
+   "quelle_auf_airline_domain": true,
+   "abschnitt": {
+    "anker": [
+     "hand baggage",
+     "hand luggage",
+     "cabin baggage",
+     "cabin bag",
+     "carry-on",
+     "carry on",
+     "handgepäck",
+     "handgepaeck",
+     "kabinengepäck",
+     "personal item",
+     "bagage cabine",
+     "bagage à main",
+     "equipaje de mano",
+     "maleta de mano",
+     "bagaglio a mano",
+     "kabin bagajı",
+     "trolley",
+     "kleine tasche",
+     "small bag",
+     "personal bag",
+     "underseat",
+     "bagaż podręczny",
+     "laptop bag",
+     "handbagage"
+    ],
+    "selektor": null,
+    "selektor_text": null
+   },
+   "modus": "chrome",
+   "unsere_werte": {
+    "trolley": {
+     "d": [
+      55,
+      38,
+      22
+     ],
+     "inc": true,
+     "kg": null,
+     "ku": true
+    },
+    "tasche": {
+     "u": true
+    }
+   },
+   "kandidaten": [
+    "https://www.emirates.com/english/before-you-fly/baggage/cabin-baggage-rules/"
+   ],
+   "hinweis": [],
+   "im_tool": true
+  },
+  {
+   "name": "Ethiopian Airlines",
+   "domain": "ethiopianairlines.com",
+   "url": "https://www.ethiopianairlines.com/de/information/baggage-information/carry-on-baggage",
+   "quelle_auf_airline_domain": true,
+   "abschnitt": {
+    "anker": [
+     "hand baggage",
+     "hand luggage",
+     "cabin baggage",
+     "cabin bag",
+     "carry-on",
+     "carry on",
+     "handgepäck",
+     "handgepaeck",
+     "kabinengepäck",
+     "personal item",
+     "bagage cabine",
+     "bagage à main",
+     "equipaje de mano",
+     "maleta de mano",
+     "bagaglio a mano",
+     "kabin bagajı",
+     "trolley",
+     "kleine tasche",
+     "small bag",
+     "personal bag",
+     "underseat",
+     "bagaż podręczny",
+     "laptop bag",
+     "handbagage"
+    ],
+    "selektor": "body > section:nth-of-type(3)",
+    "selektor_text": "Carry on baggage\nFree baggage allowance\nSpecial baggage\nExtra baggage\nLost, delayed and damaged baggage\nRestricted baggage\nInterline Partners Baggage\nPlease not"
+   },
+   "modus": "chrome",
+   "unsere_werte": {
+    "trolley": {
+     "d": [
+      55,
+      40,
+      23
+     ],
+     "inc": true,
+     "kg": 7
+    },
+    "tasche": {
+     "u": true
+    }
+   },
+   "kandidaten": [],
+   "hinweis": [],
+   "im_tool": true,
+   "kalibriert": "2026-12-05T14:03:24+01:00"
+  },
+  {
+   "name": "Etihad Airways",
+   "domain": "etihad.com",
+   "url": "https://www.etihad.com/en/help/faq/baggage",
+   "quelle_auf_airline_domain": true,
+   "abschnitt": {
+    "anker": [
+     "hand baggage",
+     "hand luggage",
+     "cabin baggage",
+     "cabin bag",
+     "carry-on",
+     "carry on",
+     "handgepäck",
+     "handgepaeck",
+     "kabinengepäck",
+     "personal item",
+     "bagage cabine",
+     "bagage à main",
+     "equipaje de mano",
+     "maleta de mano",
+     "bagaglio a mano",
+     "kabin bagajı",
+     "trolley",
+     "kleine tasche",
+     "small bag",
+     "personal bag",
+     "underseat",
+     "bagaż podręczny",
+     "laptop bag",
+     "handbagage"
+    ],
+    "selektor": null,
+    "selektor_text": null
+   },
+   "modus": "chrome",
+   "unsere_werte": {
+    "trolley": {
+     "d": [
+      56,
+      36,
+      23
+     ],
+     "inc": true,
+     "kg": 7
+    },
+    "tasche": {
+     "u": true
+    }
+   },
+   "kandidaten": [
+    "https://www.etihad.com/en/fly-etihad/baggage/cabin-baggage"
+   ],
+   "hinweis": [],
+   "im_tool": true
+  },
+  {
+   "name": "Eurowings",
+   "domain": "eurowings.com",
+   "url": "https://www.eurowings.com/de/faq/gepaeck/handgepaeck.html",
+   "quelle_auf_airline_domain": true,
+   "abschnitt": {
+    "anker": [
+     "hand baggage",
+     "hand luggage",
+     "cabin baggage",
+     "cabin bag",
+     "carry-on",
+     "carry on",
+     "handgepäck",
+     "handgepaeck",
+     "kabinengepäck",
+     "personal item",
+     "bagage cabine",
+     "bagage à main",
+     "equipaje de mano",
+     "maleta de mano",
+     "bagaglio a mano",
+     "kabin bagajı",
+     "trolley",
+     "kleine tasche",
+     "small bag",
+     "personal bag",
+     "underseat",
+     "bagaż podręczny",
+     "laptop bag",
+     "handbagage"
+    ],
+    "selektor": "#site > main",
+    "selektor_text": "Häufige Fragen rund um deine Reise mit uns\nGepäck\nHandgepäck\nGepäck\nAufgabegepäck\nHandgepäck\nSport- und Sondergepäck\nGepäckbeschädigung\nGepäckverlust\nEntschädig"
+   },
+   "modus": "chrome",
+   "unsere_werte": {
+    "trolley": {
+     "d": [
+      55,
+      40,
+      23
+     ],
+     "inc": false,
+     "kg": 8,
+     "n": "im Basic Tarif gegen Gebühr"
+    },
+    "tasche": {
+     "d": [
+      40,
+      30,
+      25
+     ]
+    }
+   },
+   "kandidaten": [],
+   "hinweis": [],
+   "im_tool": true,
+   "kalibriert": "2026-12-05T14:05:52+01:00"
+  },
+  {
+   "name": "EVA Air",
+   "domain": "evaair.com",
+   "url": "https://www.evaair.com/en-us/fly-prepare/baggage/free-baggage/carry-on-baggage/",
+   "quelle_auf_airline_domain": true,
+   "abschnitt": {
+    "anker": [
+     "hand baggage",
+     "hand luggage",
+     "cabin baggage",
+     "cabin bag",
+     "carry-on",
+     "carry on",
+     "handgepäck",
+     "handgepaeck",
+     "kabinengepäck",
+     "personal item",
+     "bagage cabine",
+     "bagage à main",
+     "equipaje de mano",
+     "maleta de mano",
+     "bagaglio a mano",
+     "kabin bagajı",
+     "trolley",
+     "kleine tasche",
+     "small bag",
+     "personal bag",
+     "underseat",
+     "bagaż podręczny",
+     "laptop bag",
+     "handbagage"
+    ],
+    "selektor": null,
+    "selektor_text": null
+   },
+   "modus": "chrome",
+   "unsere_werte": {
+    "trolley": {
+     "d": [
+      56,
+      36,
+      23
+     ],
+     "inc": true,
+     "kg": null,
+     "ku": true
+    },
+    "tasche": {
+     "u": true
+    }
+   },
+   "kandidaten": [],
+   "hinweis": [],
+   "im_tool": true
+  },
+  {
+   "name": "Finnair",
+   "domain": "finnair.com",
+   "url": "https://www.finnair.com/en/baggage-on-finnair-flights/carry-on-baggage",
+   "quelle_auf_airline_domain": true,
+   "abschnitt": {
+    "anker": [
+     "hand baggage",
+     "hand luggage",
+     "cabin baggage",
+     "cabin bag",
+     "carry-on",
+     "carry on",
+     "handgepäck",
+     "handgepaeck",
+     "kabinengepäck",
+     "personal item",
+     "bagage cabine",
+     "bagage à main",
+     "equipaje de mano",
+     "maleta de mano",
+     "bagaglio a mano",
+     "kabin bagajı",
+     "trolley",
+     "kleine tasche",
+     "small bag",
+     "personal bag",
+     "underseat",
+     "bagaż podręczny",
+     "laptop bag",
+     "handbagage"
+    ],
+    "selektor": "body > fin-app > div > fin-set-language > span > fin-layout > main > fin-dynamic-route > fin-cms-json-content > cms-rich-text:nth-of-type(1) > fin-rich-text > article",
+    "selektor_text": "Ticket type\tCarry-on bag (55cm x 40cm x 23cm)\tSmall bag (40cm x 30cm x 15cm)\tMaximum combined weight\nBusiness Flex \t1 PC\t1 PC\tTotal weight 12kg\nBusiness Classic"
+   },
+   "modus": "chrome",
+   "unsere_werte": {
+    "trolley": {
+     "d": [
+      55,
+      40,
+      23
+     ],
+     "inc": true,
+     "kg": 8,
+     "kgT": true
+    },
+    "tasche": {
+     "u": true
+    }
+   },
+   "kandidaten": [],
+   "hinweis": [],
+   "im_tool": true,
+   "kalibriert": "2026-12-05T14:06:11+01:00"
+  },
+  {
+   "name": "Iberia",
+   "domain": "iberia.com",
+   "url": "https://iberia.com/gb/luggage/hand-luggage",
+   "quelle_auf_airline_domain": true,
+   "abschnitt": {
+    "anker": [
+     "hand baggage",
+     "hand luggage",
+     "cabin baggage",
+     "cabin bag",
+     "carry-on",
+     "carry on",
+     "handgepäck",
+     "handgepaeck",
+     "kabinengepäck",
+     "personal item",
+     "bagage cabine",
+     "bagage à main",
+     "equipaje de mano",
+     "maleta de mano",
+     "bagaglio a mano",
+     "kabin bagajı",
+     "trolley",
+     "kleine tasche",
+     "small bag",
+     "personal bag",
+     "underseat",
+     "bagaż podręczny",
+     "laptop bag",
+     "handbagage"
+    ],
+    "selektor": null,
+    "selektor_text": null
+   },
+   "modus": "chrome",
+   "unsere_werte": {
+    "trolley": {
+     "d": [
+      56,
+      40,
+      25
+     ],
+     "inc": true,
+     "kg": 10
+    },
+    "tasche": {
+     "d": [
+      40,
+      30,
+      15
+     ]
+    }
+   },
+   "kandidaten": [],
+   "hinweis": [],
+   "im_tool": true
+  },
+  {
+   "name": "Icelandair",
+   "domain": "icelandair.com",
+   "url": "https://www.icelandair.com/support/pre-flight/vacation-packages-faqs/",
+   "quelle_auf_airline_domain": true,
+   "abschnitt": {
+    "anker": [
+     "hand baggage",
+     "hand luggage",
+     "cabin baggage",
+     "cabin bag",
+     "carry-on",
+     "carry on",
+     "handgepäck",
+     "handgepaeck",
+     "kabinengepäck",
+     "personal item",
+     "bagage cabine",
+     "bagage à main",
+     "equipaje de mano",
+     "maleta de mano",
+     "bagaglio a mano",
+     "kabin bagajı",
+     "trolley",
+     "kleine tasche",
+     "small bag",
+     "personal bag",
+     "underseat",
+     "bagaż podręczny",
+     "laptop bag",
+     "handbagage"
+    ],
+    "selektor": "body",
+    "selektor_text": "Skip to content\nFlights\nDestinations\nVacations\nSupport\nMy booking\n\nEN\n\nUSD\n\nFrequent flyer\nSupport\\\\Pre-flight\\\\FAQs for vacation packages\nFAQs for vacation pac"
+   },
+   "modus": "chrome",
+   "unsere_werte": {
+    "trolley": {
+     "d": [
+      55,
+      40,
+      20
+     ],
+     "inc": true,
+     "kg": 10
+    },
+    "tasche": {
+     "u": true
+    }
+   },
+   "kandidaten": [
+    "https://www.icelandair.com/support/baggage/allowance/"
+   ],
+   "hinweis": "Quelle schwach oder weg, Kandidat auf offizieller Domain wird mitgeprueft (nicht uebernommen)",
+   "im_tool": true,
+   "kalibriert": "2026-12-05T14:06:49+01:00"
+  },
+  {
+   "name": "KLM",
+   "domain": "klm.com",
+   "url": "https://www.klm.com/information/baggage/hand-baggage-allowance",
+   "quelle_auf_airline_domain": true,
+   "abschnitt": {
+    "anker": [
+     "hand baggage",
+     "hand luggage",
+     "cabin baggage",
+     "cabin bag",
+     "carry-on",
+     "carry on",
+     "handgepäck",
+     "handgepaeck",
+     "kabinengepäck",
+     "personal item",
+     "bagage cabine",
+     "bagage à main",
+     "equipaje de mano",
+     "maleta de mano",
+     "bagaglio a mano",
+     "kabin bagajı",
+     "trolley",
+     "kleine tasche",
+     "small bag",
+     "personal bag",
+     "underseat",
+     "bagaż podręczny",
+     "laptop bag",
+     "handbagage"
+    ],
+    "selektor": null,
+    "selektor_text": null
+   },
+   "modus": "chrome",
+   "unsere_werte": {
+    "trolley": {
+     "d": [
+      55,
+      35,
+      25
+     ],
+     "inc": false,
+     "kg": 12,
+     "kgT": true,
+     "n": "im Basic Tarif gegen Gebühr"
+    },
+    "tasche": {
+     "u": true
+    }
+   },
+   "kandidaten": [],
+   "hinweis": [],
+   "im_tool": true
+  },
+  {
+   "name": "KM Malta Airlines",
+   "domain": "kmmaltairlines.com",
+   "url": "https://kmmaltairlines.com/en/baggage-information/cabin-baggage-allowance",
+   "quelle_auf_airline_domain": true,
+   "abschnitt": {
+    "anker": [
+     "hand baggage",
+     "hand luggage",
+     "cabin baggage",
+     "cabin bag",
+     "carry-on",
+     "carry on",
+     "handgepäck",
+     "handgepaeck",
+     "kabinengepäck",
+     "personal item",
+     "bagage cabine",
+     "bagage à main",
+     "equipaje de mano",
+     "maleta de mano",
+     "bagaglio a mano",
+     "kabin bagajı",
+     "trolley",
+     "kleine tasche",
+     "small bag",
+     "personal bag",
+     "underseat",
+     "bagaż podręczny",
+     "laptop bag",
+     "handbagage"
+    ],
+    "selektor": "#site > main > div:nth-of-type(2) > div > section",
+    "selektor_text": "CABIN BAGGAGE\nGet to know our Cabin Baggage Allowance\n\nFind out more about what cabin baggage you can carry on your flight. Please read through to the end for a"
+   },
+   "modus": "chrome",
+   "unsere_werte": {
+    "trolley": {
+     "d": [
+      55,
+      40,
+      25
+     ],
+     "inc": false,
+     "kg": 10,
+     "n": "erst ab Plus Tarif enthalten"
+    },
+    "tasche": {
+     "d": [
+      40,
+      34,
+      18
+     ]
+    }
+   },
+   "kandidaten": [],
+   "hinweis": [],
+   "im_tool": true,
+   "kalibriert": "2026-12-05T14:07:22+01:00"
+  },
+  {
+   "name": "LATAM",
+   "domain": "latamairlines.com",
+   "url": "https://www.latamairlines.com/gb/en/experience/prepare-your-trip/baggage/carry-on",
+   "quelle_auf_airline_domain": true,
+   "abschnitt": {
+    "anker": [
+     "hand baggage",
+     "hand luggage",
+     "cabin baggage",
+     "cabin bag",
+     "carry-on",
+     "carry on",
+     "handgepäck",
+     "handgepaeck",
+     "kabinengepäck",
+     "personal item",
+     "bagage cabine",
+     "bagage à main",
+     "equipaje de mano",
+     "maleta de mano",
+     "bagaglio a mano",
+     "kabin bagajı",
+     "trolley",
+     "kleine tasche",
+     "small bag",
+     "personal bag",
+     "underseat",
+     "bagaż podręczny",
+     "laptop bag",
+     "handbagage"
+    ],
+    "selektor": null,
+    "selektor_text": null
+   },
+   "modus": "chrome",
+   "unsere_werte": {
+    "trolley": {
+     "d": [
+      55,
+      35,
+      25
+     ],
+     "inc": false,
+     "kg": 12,
+     "n": "im Basic Tarif gegen Gebühr"
+    },
+    "tasche": {
+     "d": [
+      45,
+      35,
+      20
+     ]
+    }
+   },
+   "kandidaten": [],
+   "hinweis": [],
+   "im_tool": true
+  },
+  {
+   "name": "LOT Polish Airlines",
+   "domain": "lot.com",
+   "url": "https://www.lot.com/pl/en/help-center/baggage/what-is-the-limit-of-the-carry-on-baggage",
+   "quelle_auf_airline_domain": true,
+   "abschnitt": {
+    "anker": [
+     "hand baggage",
+     "hand luggage",
+     "cabin baggage",
+     "cabin bag",
+     "carry-on",
+     "carry on",
+     "handgepäck",
+     "handgepaeck",
+     "kabinengepäck",
+     "personal item",
+     "bagage cabine",
+     "bagage à main",
+     "equipaje de mano",
+     "maleta de mano",
+     "bagaglio a mano",
+     "kabin bagajı",
+     "trolley",
+     "kleine tasche",
+     "small bag",
+     "personal bag",
+     "underseat",
+     "bagaż podręczny",
+     "laptop bag",
+     "handbagage"
+    ],
+    "selektor": null,
+    "selektor_text": null
+   },
+   "modus": "chrome",
+   "unsere_werte": {
+    "trolley": {
+     "d": [
+      55,
+      40,
+      23
+     ],
+     "inc": true,
+     "kg": 8
+    },
+    "tasche": {
+     "u": true
+    }
+   },
+   "kandidaten": [],
+   "hinweis": [],
+   "im_tool": true
+  },
+  {
+   "name": "Lufthansa",
+   "domain": "lufthansa.com",
+   "url": "https://www.lufthansa.com/de/de/prepare-for-your-trip/travel-classes/economy-basic",
+   "quelle_auf_airline_domain": true,
+   "abschnitt": {
+    "anker": [
+     "hand baggage",
+     "hand luggage",
+     "cabin baggage",
+     "cabin bag",
+     "carry-on",
+     "carry on",
+     "handgepäck",
+     "handgepaeck",
+     "kabinengepäck",
+     "personal item",
+     "bagage cabine",
+     "bagage à main",
+     "equipaje de mano",
+     "maleta de mano",
+     "bagaglio a mano",
+     "kabin bagajı",
+     "trolley",
+     "kleine tasche",
+     "small bag",
+     "personal bag",
+     "underseat",
+     "bagaż podręczny",
+     "laptop bag",
+     "handbagage"
+    ],
+    "selektor": "body",
+    "selektor_text": "Zur Navigation\nZum Seiteninhalt\nZur Inhaltssuche\nZum Footer\nLufthansa\nBuchen\nMeine Flüge\nCheck-in\nFlugstatus\n , Unfinished booking in your Shopping cartContinue"
+   },
+   "modus": "chrome",
+   "unsere_werte": {
+    "trolley": {
+     "d": [
+      55,
+      40,
+      23
+     ],
+     "inc": false,
+     "kg": 8,
+     "n": "im Economy Basic Tarif gegen Gebühr"
+    },
+    "tasche": {
+     "d": [
+      40,
+      30,
+      15
+     ]
+    }
+   },
+   "kandidaten": [],
+   "hinweis": [],
+   "im_tool": true,
+   "kalibriert": "2026-12-05T14:07:54+01:00"
+  },
+  {
+   "name": "Luxair",
+   "domain": "luxair.lu",
+   "url": "https://luxair.lu/sites/default/files/LG-LGIT-structure-fare_ENG.pdf",
+   "quelle_auf_airline_domain": true,
+   "abschnitt": {
+    "anker": [
+     "hand baggage",
+     "hand luggage",
+     "cabin baggage",
+     "cabin bag",
+     "carry-on",
+     "carry on",
+     "handgepäck",
+     "handgepaeck",
+     "kabinengepäck",
+     "personal item",
+     "bagage cabine",
+     "bagage à main",
+     "equipaje de mano",
+     "maleta de mano",
+     "bagaglio a mano",
+     "kabin bagajı",
+     "trolley",
+     "kleine tasche",
+     "small bag",
+     "personal bag",
+     "underseat",
+     "bagaż podręczny",
+     "laptop bag",
+     "handbagage"
+    ],
+    "selektor": null,
+    "selektor_text": null
+   },
+   "modus": "chrome",
+   "unsere_werte": {
+    "trolley": {
+     "d": [
+      55,
+      40,
+      23
+     ],
+     "inc": true,
+     "kg": 8
+    },
+    "tasche": {
+     "d": [
+      40,
+      30,
+      20
+     ]
+    }
+   },
+   "kandidaten": [],
+   "hinweis": [
+    "Quelle ist ein PDF Dokument, keine Gepaeck Seite"
+   ],
+   "im_tool": true
+  },
+  {
+   "name": "Malaysia Airlines",
+   "domain": "malaysiaairlines.com",
+   "url": "https://www.malaysiaairlines.com/content/dam/mh/kr/en/korean-customer-protection/updated-files/MH_Conditions_of_Carriage.pdf",
+   "quelle_auf_airline_domain": true,
+   "abschnitt": {
+    "anker": [
+     "hand baggage",
+     "hand luggage",
+     "cabin baggage",
+     "cabin bag",
+     "carry-on",
+     "carry on",
+     "handgepäck",
+     "handgepaeck",
+     "kabinengepäck",
+     "personal item",
+     "bagage cabine",
+     "bagage à main",
+     "equipaje de mano",
+     "maleta de mano",
+     "bagaglio a mano",
+     "kabin bagajı",
+     "trolley",
+     "kleine tasche",
+     "small bag",
+     "personal bag",
+     "underseat",
+     "bagaż podręczny",
+     "laptop bag",
+     "handbagage"
+    ],
+    "selektor": null,
+    "selektor_text": null
+   },
+   "modus": "chrome",
+   "unsere_werte": {
+    "trolley": {
+     "d": [
+      56,
+      36,
+      23
+     ],
+     "inc": true,
+     "kg": 7
+    },
+    "tasche": {
+     "u": true
+    }
+   },
+   "kandidaten": [
+    "https://www.malaysiaairlines.com/hq/en/travel-info/baggage/cabin-baggage.html"
+   ],
+   "hinweis": [
+    "Quelle ist ein PDF Dokument, keine Gepaeck Seite"
+   ],
+   "im_tool": true
+  },
+  {
+   "name": "Norwegian",
+   "domain": "norwegian.com",
+   "url": "https://www.norwegian.com/en/booking/helpful-booking-info/fare-rules/lowfareplus/",
+   "quelle_auf_airline_domain": true,
+   "abschnitt": {
+    "anker": [
+     "hand baggage",
+     "hand luggage",
+     "cabin baggage",
+     "cabin bag",
+     "carry-on",
+     "carry on",
+     "handgepäck",
+     "handgepaeck",
+     "kabinengepäck",
+     "personal item",
+     "bagage cabine",
+     "bagage à main",
+     "equipaje de mano",
+     "maleta de mano",
+     "bagaglio a mano",
+     "kabin bagajı",
+     "trolley",
+     "kleine tasche",
+     "small bag",
+     "personal bag",
+     "underseat",
+     "bagaż podręczny",
+     "laptop bag",
+     "handbagage"
+    ],
+    "selektor": "body > main > div:nth-of-type(3) > div > div > div > div > ul",
+    "selektor_text": "  Small underseat cabin bag (30x40x20cm)*\n Overhead cabin bag (55×23×40cm)*\n 1 checked bag (23 kg)\n Seat reservation\n Fast Track (selected airports) \n Priority "
+   },
+   "modus": "chrome",
+   "unsere_werte": {
+    "trolley": {
+     "d": [
+      55,
+      40,
+      23
+     ],
+     "inc": false,
+     "kg": 10,
+     "kgT": true,
+     "n": "im LowFare Tarif nur kleine Tasche"
+    },
+    "tasche": {
+     "d": [
+      40,
+      30,
+      20
+     ]
+    }
+   },
+   "kandidaten": [],
+   "hinweis": [],
+   "im_tool": true,
+   "kalibriert": "2026-12-05T14:08:09+01:00"
+  },
+  {
+   "name": "Oman Air",
+   "domain": "omanair.com",
+   "url": "https://www.omanair.com/en/faqs-baggage",
+   "quelle_auf_airline_domain": true,
+   "abschnitt": {
+    "anker": [
+     "hand baggage",
+     "hand luggage",
+     "cabin baggage",
+     "cabin bag",
+     "carry-on",
+     "carry on",
+     "handgepäck",
+     "handgepaeck",
+     "kabinengepäck",
+     "personal item",
+     "bagage cabine",
+     "bagage à main",
+     "equipaje de mano",
+     "maleta de mano",
+     "bagaglio a mano",
+     "kabin bagajı",
+     "trolley",
+     "kleine tasche",
+     "small bag",
+     "personal bag",
+     "underseat",
+     "bagaż podręczny",
+     "laptop bag",
+     "handbagage"
+    ],
+    "selektor": null,
+    "selektor_text": null
+   },
+   "modus": "chrome",
+   "unsere_werte": {
+    "trolley": {
+     "s": 115,
+     "inc": true,
+     "kg": 7
+    },
+    "tasche": {
+     "u": true
+    }
+   },
+   "kandidaten": [],
+   "hinweis": [],
+   "im_tool": true
+  },
+  {
+   "name": "Pegasus Airlines",
+   "domain": "flypgs.com",
+   "url": "https://www.flypgs.com/en/press-room/announcement/about-check-in-and-boarding-closure-times-and-cabin-baggage-requirements",
+   "quelle_auf_airline_domain": true,
+   "abschnitt": {
+    "anker": [
+     "hand baggage",
+     "hand luggage",
+     "cabin baggage",
+     "cabin bag",
+     "carry-on",
+     "carry on",
+     "handgepäck",
+     "handgepaeck",
+     "kabinengepäck",
+     "personal item",
+     "bagage cabine",
+     "bagage à main",
+     "equipaje de mano",
+     "maleta de mano",
+     "bagaglio a mano",
+     "kabin bagajı",
+     "trolley",
+     "kleine tasche",
+     "small bag",
+     "personal bag",
+     "underseat",
+     "bagaż podręczny",
+     "laptop bag",
+     "handbagage"
+    ],
+    "selektor": "body > div:nth-of-type(5) > section > div > article",
+    "selektor_text": "About Check-in and Boarding Closure Times and Cabin Baggage Requirements\nLast Modified : 24 May 2024\n\nAbout Check-in and Boarding Closure Times and Cabin Baggag"
+   },
+   "modus": "chrome",
+   "unsere_werte": {
+    "trolley": {
+     "d": [
+      55,
+      40,
+      20
+     ],
+     "inc": false,
+     "kg": 8,
+     "n": "nicht im Light Tarif"
+    },
+    "tasche": {
+     "u": true
+    }
+   },
+   "kandidaten": [
+    "https://www.flypgs.com/en/travel-services/flight-services/cabin-baggage"
+   ],
+   "hinweis": [],
+   "im_tool": true,
+   "kalibriert": "2026-12-05T14:08:37+01:00"
+  },
+  {
+   "name": "Qantas",
+   "domain": "qantas.com",
+   "url": "https://www.qantas.com/en-ca/baggage/allowances-and-fees",
+   "quelle_auf_airline_domain": true,
+   "abschnitt": {
+    "anker": [
+     "hand baggage",
+     "hand luggage",
+     "cabin baggage",
+     "cabin bag",
+     "carry-on",
+     "carry on",
+     "handgepäck",
+     "handgepaeck",
+     "kabinengepäck",
+     "personal item",
+     "bagage cabine",
+     "bagage à main",
+     "equipaje de mano",
+     "maleta de mano",
+     "bagaglio a mano",
+     "kabin bagajı",
+     "trolley",
+     "kleine tasche",
+     "small bag",
+     "personal bag",
+     "underseat",
+     "bagaż podręczny",
+     "laptop bag",
+     "handbagage"
+    ],
+    "selektor": null,
+    "selektor_text": null
+   },
+   "modus": "chrome",
+   "unsere_werte": {
+    "trolley": {
+     "inc": true,
+     "kg": 7,
+     "s": 115
+    },
+    "tasche": {
+     "u": true
+    }
+   },
+   "kandidaten": [],
+   "hinweis": [],
+   "im_tool": true
+  },
+  {
+   "name": "Qatar Airways",
+   "domain": "qatarairways.com",
+   "url": "https://www.qatarairways.com/tradeportal/en/bookingnticketing/Baggage-info.html",
+   "quelle_auf_airline_domain": true,
+   "abschnitt": {
+    "anker": [
+     "hand baggage",
+     "hand luggage",
+     "cabin baggage",
+     "cabin bag",
+     "carry-on",
+     "carry on",
+     "handgepäck",
+     "handgepaeck",
+     "kabinengepäck",
+     "personal item",
+     "bagage cabine",
+     "bagage à main",
+     "equipaje de mano",
+     "maleta de mano",
+     "bagaglio a mano",
+     "kabin bagajı",
+     "trolley",
+     "kleine tasche",
+     "small bag",
+     "personal bag",
+     "underseat",
+     "bagaż podręczny",
+     "laptop bag",
+     "handbagage"
+    ],
+    "selektor": null,
+    "selektor_text": null
+   },
+   "modus": "chrome",
+   "unsere_werte": {
+    "trolley": {
+     "d": [
+      50,
+      37,
+      25
+     ],
+     "inc": true,
+     "kg": 7
+    },
+    "tasche": {
+     "u": true
+    }
+   },
+   "kandidaten": [
+    "https://www.qatarairways.com/en/baggage/allowance.html"
+   ],
+   "hinweis": [],
+   "im_tool": true
+  },
+  {
+   "name": "Royal Air Maroc",
+   "domain": "royalairmaroc.com",
+   "url": "https://www.royalairmaroc.com/us-en/carry-on-baggage",
+   "quelle_auf_airline_domain": true,
+   "abschnitt": {
+    "anker": [
+     "hand baggage",
+     "hand luggage",
+     "cabin baggage",
+     "cabin bag",
+     "carry-on",
+     "carry on",
+     "handgepäck",
+     "handgepaeck",
+     "kabinengepäck",
+     "personal item",
+     "bagage cabine",
+     "bagage à main",
+     "equipaje de mano",
+     "maleta de mano",
+     "bagaglio a mano",
+     "kabin bagajı",
+     "trolley",
+     "kleine tasche",
+     "small bag",
+     "personal bag",
+     "underseat",
+     "bagaż podręczny",
+     "laptop bag",
+     "handbagage"
+    ],
+    "selektor": "#portlet_com_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_y1sA0HyQyCMc",
+    "selektor_text": "Cabin Baggage\n\nBusiness Class passengers can carry a cabin baggage of up to 12 kg, while Economy Class passengers are limited to 10 kg.\nIn both cases, cabin bag"
+   },
+   "modus": "chrome",
+   "unsere_werte": {
+    "trolley": {
+     "d": [
+      55,
+      40,
+      25
+     ],
+     "inc": true,
+     "kg": 10
+    },
+    "tasche": {
+     "u": true
+    }
+   },
+   "kandidaten": [],
+   "hinweis": [],
+   "im_tool": true,
+   "kalibriert": "2026-12-05T14:10:32+01:00"
+  },
+  {
+   "name": "Ryanair",
+   "domain": "ryanair.com",
+   "url": "https://help.ryanair.com/hc/en-gb/articles/12888036565521-Ryanair-s-Bag-Policy",
+   "quelle_auf_airline_domain": true,
+   "abschnitt": {
+    "anker": [
+     "hand baggage",
+     "hand luggage",
+     "cabin baggage",
+     "cabin bag",
+     "carry-on",
+     "carry on",
+     "handgepäck",
+     "handgepaeck",
+     "kabinengepäck",
+     "personal item",
+     "bagage cabine",
+     "bagage à main",
+     "equipaje de mano",
+     "maleta de mano",
+     "bagaglio a mano",
+     "kabin bagajı",
+     "trolley",
+     "kleine tasche",
+     "small bag",
+     "personal bag",
+     "underseat",
+     "bagaż podręczny",
+     "laptop bag",
+     "handbagage"
+    ],
+    "selektor": "#page-container > div > article",
+    "selektor_text": "Ryanair’s Bag Policy\n\nAll fares include one small personal bag (40 x 30 x 20 cm) that must fit under the seat. Additional options include Priority boarding with"
+   },
+   "modus": "chrome",
+   "unsere_werte": {
+    "trolley": {
+     "d": [
+      55,
+      40,
+      20
+     ],
+     "inc": false,
+     "kg": 10,
+     "n": "nur mit Priority oder Plus Tarif"
+    },
+    "tasche": {
+     "d": [
+      40,
+      30,
+      20
+     ]
+    }
+   },
+   "kandidaten": [],
+   "hinweis": [],
+   "im_tool": true,
+   "kalibriert": "2026-12-05T14:10:43+01:00"
+  },
+  {
+   "name": "SAS",
+   "domain": "flysas.com",
+   "url": "https://www.flysas.com/en/travel-info/ticket-types/regular",
+   "quelle_auf_airline_domain": true,
+   "abschnitt": {
+    "anker": [
+     "hand baggage",
+     "hand luggage",
+     "cabin baggage",
+     "cabin bag",
+     "carry-on",
+     "carry on",
+     "handgepäck",
+     "handgepaeck",
+     "kabinengepäck",
+     "personal item",
+     "bagage cabine",
+     "bagage à main",
+     "equipaje de mano",
+     "maleta de mano",
+     "bagaglio a mano",
+     "kabin bagajı",
+     "trolley",
+     "kleine tasche",
+     "small bag",
+     "personal bag",
+     "underseat",
+     "bagaż podręczny",
+     "laptop bag",
+     "handbagage"
+    ],
+    "selektor": "body",
+    "selektor_text": "Skip to content\nBook\nSAS Holidays\nMy trips\nLow Fare Calendar\nExplore\nEuroBonus\nHelp & info\nCelebrating\n80 years\nLog in\nHelp & info/Travel Info/Regular tickets\nW"
+   },
+   "modus": "chrome",
+   "unsere_werte": {
+    "trolley": {
+     "d": [
+      55,
+      40,
+      23
+     ],
+     "inc": false,
+     "kg": 8,
+     "n": "im Economy Light Tarif innerhalb Europas gegen Gebühr"
+    },
+    "tasche": {
+     "d": [
+      40,
+      30,
+      15
+     ]
+    }
+   },
+   "kandidaten": [
+    "https://www.flysas.com/en/travel-info/baggage/carry-on"
+   ],
+   "hinweis": "Quelle schwach oder weg, Kandidat auf offizieller Domain wird mitgeprueft (nicht uebernommen)",
+   "im_tool": true,
+   "kalibriert": "2026-12-05T14:10:55+01:00"
+  },
+  {
+   "name": "Singapore Airlines",
+   "domain": "singaporeair.com",
+   "url": "https://www.singaporeair.com/en_UK/sg/travel-info/baggage/cabin-baggage/",
+   "quelle_auf_airline_domain": true,
+   "abschnitt": {
+    "anker": [
+     "hand baggage",
+     "hand luggage",
+     "cabin baggage",
+     "cabin bag",
+     "carry-on",
+     "carry on",
+     "handgepäck",
+     "handgepaeck",
+     "kabinengepäck",
+     "personal item",
+     "bagage cabine",
+     "bagage à main",
+     "equipaje de mano",
+     "maleta de mano",
+     "bagaglio a mano",
+     "kabin bagajı",
+     "trolley",
+     "kleine tasche",
+     "small bag",
+     "personal bag",
+     "underseat",
+     "bagaż podręczny",
+     "laptop bag",
+     "handbagage"
+    ],
+    "selektor": null,
+    "selektor_text": null
+   },
+   "modus": "chrome",
+   "unsere_werte": {
+    "trolley": {
+     "s": 115,
+     "inc": true,
+     "kg": 7
+    },
+    "tasche": {
+     "u": true
+    }
+   },
+   "kandidaten": [],
+   "hinweis": [],
+   "im_tool": true
+  },
+  {
+   "name": "Smartwings",
+   "domain": "smartwings.com",
+   "url": "https://www.smartwings.com/en/travel-fares-and-classes",
+   "quelle_auf_airline_domain": true,
+   "abschnitt": {
+    "anker": [
+     "hand baggage",
+     "hand luggage",
+     "cabin baggage",
+     "cabin bag",
+     "carry-on",
+     "carry on",
+     "handgepäck",
+     "handgepaeck",
+     "kabinengepäck",
+     "personal item",
+     "bagage cabine",
+     "bagage à main",
+     "equipaje de mano",
+     "maleta de mano",
+     "bagaglio a mano",
+     "kabin bagajı",
+     "trolley",
+     "kleine tasche",
+     "small bag",
+     "personal bag",
+     "underseat",
+     "bagaż podręczny",
+     "laptop bag",
+     "handbagage"
+    ],
+    "selektor": null,
+    "selektor_text": null
+   },
+   "modus": "chrome",
+   "unsere_werte": {
+    "trolley": {
+     "d": [
+      55,
+      40,
+      23
+     ],
+     "inc": true,
+     "kg": 8
+    },
+    "tasche": {
+     "u": true
+    }
+   },
+   "kandidaten": [],
+   "hinweis": [],
+   "im_tool": true
+  },
+  {
+   "name": "South African Airways",
+   "domain": "flysaa.com",
+   "url": "https://flysaa.com/manage-fly/baggage/hand-baggage",
+   "quelle_auf_airline_domain": true,
+   "abschnitt": {
+    "anker": [
+     "hand baggage",
+     "hand luggage",
+     "cabin baggage",
+     "cabin bag",
+     "carry-on",
+     "carry on",
+     "handgepäck",
+     "handgepaeck",
+     "kabinengepäck",
+     "personal item",
+     "bagage cabine",
+     "bagage à main",
+     "equipaje de mano",
+     "maleta de mano",
+     "bagaglio a mano",
+     "kabin bagajı",
+     "trolley",
+     "kleine tasche",
+     "small bag",
+     "personal bag",
+     "underseat",
+     "bagaż podręczny",
+     "laptop bag",
+     "handbagage"
+    ],
+    "selektor": "#portlet_com_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_V5Aq9PIotMXI",
+    "selektor_text": "Your hand baggage allowance depends on the class you are flying in, so please be aware of the restrictions.\n\nStandard hand baggage allowance\n\nClass Of Travel\tWe"
+   },
+   "modus": "chrome",
+   "unsere_werte": {
+    "trolley": {
+     "d": [
+      56,
+      36,
+      23
+     ],
+     "inc": true,
+     "kg": 8
+    },
+    "tasche": {
+     "d": [
+      40,
+      30,
+      10
+     ]
+    }
+   },
+   "kandidaten": [],
+   "hinweis": [],
+   "im_tool": true,
+   "kalibriert": "2026-12-05T14:11:43+01:00"
+  },
+  {
+   "name": "SunExpress",
+   "domain": "sunexpress.com",
+   "url": "https://www.sunexpress.com/de-de/information/gepaeckinformationen/handgepaeck",
+   "quelle_auf_airline_domain": true,
+   "abschnitt": {
+    "anker": [
+     "hand baggage",
+     "hand luggage",
+     "cabin baggage",
+     "cabin bag",
+     "carry-on",
+     "carry on",
+     "handgepäck",
+     "handgepaeck",
+     "kabinengepäck",
+     "personal item",
+     "bagage cabine",
+     "bagage à main",
+     "equipaje de mano",
+     "maleta de mano",
+     "bagaglio a mano",
+     "kabin bagajı",
+     "trolley",
+     "kleine tasche",
+     "small bag",
+     "personal bag",
+     "underseat",
+     "bagaż podręczny",
+     "laptop bag",
+     "handbagage"
+    ],
+    "selektor": "#maincontent",
+    "selektor_text": "Home\n Information\n Luggage info\n Handgepäck\nHandgepäck\nWas können Sie mit an Bord nehmen? \n\nSind Sie bereit für Ihr nächstes Abenteuer, wissen aber nicht, wie v"
+   },
+   "modus": "chrome",
+   "unsere_werte": {
+    "trolley": {
+     "d": [
+      55,
+      40,
+      23
+     ],
+     "inc": false,
+     "kg": 8,
+     "n": "im SunLight Tarif nur kleine Tasche bis 4 kg"
+    },
+    "tasche": {
+     "d": [
+      40,
+      30,
+      20
+     ],
+     "kg": 4
+    }
+   },
+   "kandidaten": [],
+   "hinweis": [],
+   "im_tool": true,
+   "kalibriert": "2026-12-05T14:11:59+01:00"
+  },
+  {
+   "name": "Swiss",
+   "domain": "swiss.com",
+   "url": "https://www.brusselsairlines.com/gb/en/extra-services/baggage/terms-and-conditions-baggage-sale",
+   "quelle_auf_airline_domain": false,
+   "abschnitt": {
+    "anker": [
+     "hand baggage",
+     "hand luggage",
+     "cabin baggage",
+     "cabin bag",
+     "carry-on",
+     "carry on",
+     "handgepäck",
+     "handgepaeck",
+     "kabinengepäck",
+     "personal item",
+     "bagage cabine",
+     "bagage à main",
+     "equipaje de mano",
+     "maleta de mano",
+     "bagaglio a mano",
+     "kabin bagajı",
+     "trolley",
+     "kleine tasche",
+     "small bag",
+     "personal bag",
+     "underseat",
+     "bagaż podręczny",
+     "laptop bag",
+     "handbagage"
+    ],
+    "selektor": "body > div:nth-of-type(2)",
+    "selektor_text": "Go to navigation Go to main content Go to search Go to footer Brussels Book My flights Check-in Flight status Login Menu HomeBaggagePurchase additional bag duri"
+   },
+   "modus": "chrome",
+   "unsere_werte": {
+    "trolley": {
+     "d": [
+      55,
+      40,
+      23
+     ],
+     "inc": false,
+     "kg": 8,
+     "n": "im Economy Basic Tarif gegen Gebühr"
+    },
+    "tasche": {
+     "d": [
+      40,
+      30,
+      15
+     ]
+    }
+   },
+   "kandidaten": [
+    "https://www.swiss.com/de/de/prepare/baggage/hand-baggage"
+   ],
+   "hinweis": [
+    "Quelle liegt NICHT auf der Airline Domain swiss.com (www.brusselsairlines.com), neue offizielle Seite noetig"
+   ],
+   "im_tool": true,
+   "kalibriert": "2026-12-05T15:15:47+01:00"
+  },
+  {
+   "name": "TAP Air Portugal",
+   "domain": "flytap.com",
+   "url": "https://www.flytap.com/en-us/information/baggage/hand-baggage",
+   "quelle_auf_airline_domain": true,
+   "abschnitt": {
+    "anker": [
+     "hand baggage",
+     "hand luggage",
+     "cabin baggage",
+     "cabin bag",
+     "carry-on",
+     "carry on",
+     "handgepäck",
+     "handgepaeck",
+     "kabinengepäck",
+     "personal item",
+     "bagage cabine",
+     "bagage à main",
+     "equipaje de mano",
+     "maleta de mano",
+     "bagaglio a mano",
+     "kabin bagajı",
+     "trolley",
+     "kleine tasche",
+     "small bag",
+     "personal bag",
+     "underseat",
+     "bagaż podręczny",
+     "laptop bag",
+     "handbagage"
+    ],
+    "selektor": "#main-content > div > div > div > div:nth-of-type(8) > div > div:nth-of-type(2) > article:nth-of-type(1)",
+    "selektor_text": "Additional information about the personal item\n\nIn addition to your hand baggage, you may take one personal item free of charge, which must fit under the seat i"
+   },
+   "modus": "chrome",
+   "unsere_werte": {
+    "trolley": {
+     "d": [
+      55,
+      40,
+      25
+     ],
+     "inc": true,
+     "kg": 10
+    },
+    "tasche": {
+     "d": [
+      40,
+      30,
+      15
+     ],
+     "kg": 2
+    }
+   },
+   "kandidaten": [],
+   "hinweis": [],
+   "im_tool": true,
+   "kalibriert": "2026-12-05T14:12:47+01:00"
+  },
+  {
+   "name": "Thai Airways",
+   "domain": "thaiairways.com",
+   "url": "https://www.thaiairways.com/it-it/content/baggage/carry-on-baggage/",
+   "quelle_auf_airline_domain": true,
+   "abschnitt": {
+    "anker": [
+     "hand baggage",
+     "hand luggage",
+     "cabin baggage",
+     "cabin bag",
+     "carry-on",
+     "carry on",
+     "handgepäck",
+     "handgepaeck",
+     "kabinengepäck",
+     "personal item",
+     "bagage cabine",
+     "bagage à main",
+     "equipaje de mano",
+     "maleta de mano",
+     "bagaglio a mano",
+     "kabin bagajı",
+     "trolley",
+     "kleine tasche",
+     "small bag",
+     "personal bag",
+     "underseat",
+     "bagaż podręczny",
+     "laptop bag",
+     "handbagage"
+    ],
+    "selektor": null,
+    "selektor_text": null
+   },
+   "modus": "chrome",
+   "unsere_werte": {
+    "trolley": {
+     "inc": true,
+     "kg": 7,
+     "s": 115
+    },
+    "tasche": {
+     "u": true
+    }
+   },
+   "kandidaten": [],
+   "hinweis": [],
+   "im_tool": true
+  },
+  {
+   "name": "Transavia",
+   "domain": "transavia.com",
+   "url": "https://www.transavia.com/help/en-eu/baggage/cabin-baggage/cabin-bag-fees",
+   "quelle_auf_airline_domain": true,
+   "abschnitt": {
+    "anker": [
+     "hand baggage",
+     "hand luggage",
+     "cabin baggage",
+     "cabin bag",
+     "carry-on",
+     "carry on",
+     "handgepäck",
+     "handgepaeck",
+     "kabinengepäck",
+     "personal item",
+     "bagage cabine",
+     "bagage à main",
+     "equipaje de mano",
+     "maleta de mano",
+     "bagaglio a mano",
+     "kabin bagajı",
+     "trolley",
+     "kleine tasche",
+     "small bag",
+     "personal bag",
+     "underseat",
+     "bagaż podręczny",
+     "laptop bag",
+     "handbagage"
+    ],
+    "selektor": "#main-content",
+    "selektor_text": "Help center Baggage Cabin baggage What are the cabin bag fees? You can purchase an additional cabin bag while booking your flight or later, before check-in and "
+   },
+   "modus": "chrome",
+   "unsere_werte": {
+    "trolley": {
+     "d": [
+      55,
+      40,
+      25
+     ],
+     "inc": false,
+     "kg": 10,
+     "kgT": true,
+     "n": "gegen Aufpreis"
+    },
+    "tasche": {
+     "d": [
+      40,
+      30,
+      20
+     ]
+    }
+   },
+   "kandidaten": [],
+   "hinweis": [],
+   "im_tool": true,
+   "kalibriert": "2026-12-09T12:43:49+01:00"
+  },
+  {
+   "name": "TUI fly",
+   "domain": "tuifly.com",
+   "url": "https://www.tuifly.com/de/faqs",
+   "quelle_auf_airline_domain": true,
+   "abschnitt": {
+    "anker": [
+     "hand baggage",
+     "hand luggage",
+     "cabin baggage",
+     "cabin bag",
+     "carry-on",
+     "carry on",
+     "handgepäck",
+     "handgepaeck",
+     "kabinengepäck",
+     "personal item",
+     "bagage cabine",
+     "bagage à main",
+     "equipaje de mano",
+     "maleta de mano",
+     "bagaglio a mano",
+     "kabin bagajı",
+     "trolley",
+     "kleine tasche",
+     "small bag",
+     "personal bag",
+     "underseat",
+     "bagaż podręczny",
+     "laptop bag",
+     "handbagage"
+    ],
+    "selektor": "#main-content > div > div > tui-corporate-page > div > tui-cms-information-page > article > div:nth-of-type(2) > tui-cms-text-box-container:nth-of-type(14)",
+    "selektor_text": "Gepäck für Kinder & Babys\nIst Handgepäck für mein Baby enthalten?\nAnzeigen\nIst Handgepäck für mein Kind inbegriffen?\nAnzeigen\nWas soll ich mit meinem Kinderwage"
+   },
+   "modus": "chrome",
+   "unsere_werte": {
+    "trolley": {
+     "d": [
+      55,
+      40,
+      20
+     ],
+     "inc": false,
+     "kg": 10,
+     "n": "nur gebucht mit Priority Boarding"
+    },
+    "tasche": {
+     "u": true
+    }
+   },
+   "kandidaten": [
+    "https://www.tuifly.com/de/gepaeck/handgepaeck"
+   ],
+   "hinweis": [],
+   "im_tool": true,
+   "kalibriert": "2026-12-05T14:13:54+01:00"
+  },
+  {
+   "name": "Tunisair",
+   "domain": "tunisair.com",
+   "url": "https://www.tunisair.com/fr/guide-utilisateur/preparez-vos-bagages",
+   "quelle_auf_airline_domain": true,
+   "abschnitt": {
+    "anker": [
+     "hand baggage",
+     "hand luggage",
+     "cabin baggage",
+     "cabin bag",
+     "carry-on",
+     "carry on",
+     "handgepäck",
+     "handgepaeck",
+     "kabinengepäck",
+     "personal item",
+     "bagage cabine",
+     "bagage à main",
+     "equipaje de mano",
+     "maleta de mano",
+     "bagaglio a mano",
+     "kabin bagajı",
+     "trolley",
+     "kleine tasche",
+     "small bag",
+     "personal bag",
+     "underseat",
+     "bagaż podręczny",
+     "laptop bag",
+     "handbagage"
+    ],
+    "selektor": "#block-customtheme-content > div > article > div > div > div:nth-of-type(1)",
+    "selektor_text": "Nos conseils pratiques :-\n\nEn classe économique :Un seul bagage cabine standard (max. 55x40x20 cm, max. 8 kg) est autorisé et doit être placé dans le compartime"
+   },
+   "modus": "chrome",
+   "unsere_werte": {
+    "trolley": {
+     "d": [
+      55,
+      40,
+      20
+     ],
+     "inc": true,
+     "kg": 8
+    },
+    "tasche": {
+     "u": true
+    }
+   },
+   "kandidaten": [],
+   "hinweis": [],
+   "im_tool": true,
+   "kalibriert": "2026-12-05T14:14:18+01:00"
+  },
+  {
+   "name": "Turkish Airlines",
+   "domain": "turkishairlines.com",
+   "url": "https://www.turkishairlines.com/en-int/any-questions/carry-on-baggage/",
+   "quelle_auf_airline_domain": true,
+   "abschnitt": {
+    "anker": [
+     "hand baggage",
+     "hand luggage",
+     "cabin baggage",
+     "cabin bag",
+     "carry-on",
+     "carry on",
+     "handgepäck",
+     "handgepaeck",
+     "kabinengepäck",
+     "personal item",
+     "bagage cabine",
+     "bagage à main",
+     "equipaje de mano",
+     "maleta de mano",
+     "bagaglio a mano",
+     "kabin bagajı",
+     "trolley",
+     "kleine tasche",
+     "small bag",
+     "personal bag",
+     "underseat",
+     "bagaż podręczny",
+     "laptop bag",
+     "handbagage"
+    ],
+    "selektor": null,
+    "selektor_text": null
+   },
+   "modus": "chrome",
+   "unsere_werte": {
+    "trolley": {
+     "d": [
+      55,
+      40,
+      23
+     ],
+     "inc": true,
+     "kg": 8
+    },
+    "tasche": {
+     "d": [
+      40,
+      30,
+      15
+     ],
+     "kg": 4
+    }
+   },
+   "kandidaten": [],
+   "hinweis": [],
+   "im_tool": true
+  },
+  {
+   "name": "Vietnam Airlines",
+   "domain": "vietnamairlines.com",
+   "url": "https://www.vietnamairlines.com/go/en/help-desk/common-topics/Baggage/hand-baggage-regulations",
+   "quelle_auf_airline_domain": true,
+   "abschnitt": {
+    "anker": [
+     "hand baggage",
+     "hand luggage",
+     "cabin baggage",
+     "cabin bag",
+     "carry-on",
+     "carry on",
+     "handgepäck",
+     "handgepaeck",
+     "kabinengepäck",
+     "personal item",
+     "bagage cabine",
+     "bagage à main",
+     "equipaje de mano",
+     "maleta de mano",
+     "bagaglio a mano",
+     "kabin bagajı",
+     "trolley",
+     "kleine tasche",
+     "small bag",
+     "personal bag",
+     "underseat",
+     "bagaż podręczny",
+     "laptop bag",
+     "handbagage"
+    ],
+    "selektor": "#vna-main > div > div:nth-of-type(8) > div > div:nth-of-type(2) > div > div > div:nth-of-type(3) > div",
+    "selektor_text": "Hand baggage standards on flights operated by Vietnam Airlines are as follows:\n\n1. Free hand baggage allowance for children under 2 years old\n\nHand baggage for "
+   },
+   "modus": "chrome",
+   "unsere_werte": {
+    "trolley": {
+     "d": [
+      56,
+      36,
+      23
+     ],
+     "inc": true,
+     "kg": 12,
+     "kgT": true
+    },
+    "tasche": {
+     "d": [
+      40,
+      30,
+      15
+     ]
+    }
+   },
+   "kandidaten": [],
+   "hinweis": [],
+   "im_tool": true,
+   "kalibriert": "2026-12-05T14:15:43+01:00"
+  },
+  {
+   "name": "Vueling",
+   "domain": "vueling.com",
+   "url": "https://help.vueling.com/hc/es/articles/19798835176081-Equipaje-de-mano-Maletas-de-mano",
+   "quelle_auf_airline_domain": true,
+   "abschnitt": {
+    "anker": [
+     "hand baggage",
+     "hand luggage",
+     "cabin baggage",
+     "cabin bag",
+     "carry-on",
+     "carry on",
+     "handgepäck",
+     "handgepaeck",
+     "kabinengepäck",
+     "personal item",
+     "bagage cabine",
+     "bagage à main",
+     "equipaje de mano",
+     "maleta de mano",
+     "bagaglio a mano",
+     "kabin bagajı",
+     "trolley",
+     "kleine tasche",
+     "small bag",
+     "personal bag",
+     "underseat",
+     "bagaż podręczny",
+     "laptop bag",
+     "handbagage"
+    ],
+    "selektor": "#main-content > div:nth-of-type(2) > article",
+    "selektor_text": "Equipaje de mano (Maletas de mano)\n\nCondiciones del equipaje que puedes llevar contigo en el avión dependiendo de tu tarifa:\n\nTarifa Fly Light\n\n \n\n\t\n\nTarifa Fly"
+   },
+   "modus": "chrome",
+   "unsere_werte": {
+    "trolley": {
+     "d": [
+      55,
+      40,
+      20
+     ],
+     "inc": false,
+     "kg": null,
+     "n": "je nach Tarif, bitte Buchung prüfen",
+     "ku": true
+    },
+    "tasche": {
+     "d": [
+      40,
+      30,
+      20
+     ]
+    }
+   },
+   "kandidaten": [],
+   "hinweis": [],
+   "im_tool": true,
+   "kalibriert": "2026-12-05T14:16:03+01:00"
+  },
+  {
+   "name": "Wizz Air",
+   "domain": "wizzair.com",
+   "url": "https://www.wizzair.com/en-gb/help-centre/booking-information-and-services/baggage/baggage-allowance/cabin-baggage",
+   "quelle_auf_airline_domain": true,
+   "abschnitt": {
+    "anker": [
+     "hand baggage",
+     "hand luggage",
+     "cabin baggage",
+     "cabin bag",
+     "carry-on",
+     "carry on",
+     "handgepäck",
+     "handgepaeck",
+     "kabinengepäck",
+     "personal item",
+     "bagage cabine",
+     "bagage à main",
+     "equipaje de mano",
+     "maleta de mano",
+     "bagaglio a mano",
+     "kabin bagajı",
+     "trolley",
+     "kleine tasche",
+     "small bag",
+     "personal bag",
+     "underseat",
+     "bagaż podręczny",
+     "laptop bag",
+     "handbagage"
+    ],
+    "selektor": "#accordion-panel-v-0-1-0-0-0-0-4-0",
+    "selektor_text": "BACKPACK\n\n \n\nHANDBAG\n\n \n\nLAPTOP BAG\n\n \n\nOne carry-on bag, which should be placed under the seat. Maximum size: 40 x 30 x 20 cm, 10kg.\nThis size is recommended f"
+   },
+   "modus": "chrome",
+   "unsere_werte": {
+    "trolley": {
+     "d": [
+      55,
+      40,
+      23
+     ],
+     "inc": false,
+     "kg": 10,
+     "n": "nur mit Priority"
+    },
+    "tasche": {
+     "d": [
+      40,
+      30,
+      20
+     ],
+     "kg": 10
+    }
+   },
+   "kandidaten": [],
+   "hinweis": [],
+   "im_tool": true,
+   "kalibriert": "2026-12-05T14:16:16+01:00"
+  },
+  {
+   "name": "Cathay Pacific",
+   "domain": "cathaypacific.com",
+   "url": "https://www.cathaypacific.com/cx/en_HK/faqs/baggage/cabin-baggage-allowance/what-is-my-carry-on-baggage-allowance.html",
+   "quelle_auf_airline_domain": true,
+   "abschnitt": {
+    "anker": [
+     "hand baggage",
+     "hand luggage",
+     "cabin baggage",
+     "cabin bag",
+     "carry-on",
+     "carry on",
+     "handgepäck",
+     "handgepaeck",
+     "kabinengepäck",
+     "personal item",
+     "bagage cabine",
+     "bagage à main",
+     "equipaje de mano",
+     "maleta de mano",
+     "bagaglio a mano",
+     "kabin bagajı",
+     "trolley",
+     "kleine tasche",
+     "small bag",
+     "personal bag",
+     "underseat",
+     "bagaż podręczny",
+     "laptop bag",
+     "handbagage"
+    ],
+    "selektor": null
+   },
+   "modus": "chrome",
+   "unsere_werte": null,
+   "kandidaten": [],
+   "hinweis": [
+    "nicht im Checker (beim Bau nicht belegbar), wird nur beobachtet"
+   ],
+   "im_tool": false
+  },
+  {
+   "name": "Royal Jordanian",
+   "domain": "rj.com",
+   "url": "https://rj.com/en/info-and-tips/baggage-information/carry-on-pieces",
+   "quelle_auf_airline_domain": true,
+   "abschnitt": {
+    "anker": [
+     "hand baggage",
+     "hand luggage",
+     "cabin baggage",
+     "cabin bag",
+     "carry-on",
+     "carry on",
+     "handgepäck",
+     "handgepaeck",
+     "kabinengepäck",
+     "personal item",
+     "bagage cabine",
+     "bagage à main",
+     "equipaje de mano",
+     "maleta de mano",
+     "bagaglio a mano",
+     "kabin bagajı",
+     "trolley",
+     "kleine tasche",
+     "small bag",
+     "personal bag",
+     "underseat",
+     "bagaż podręczny",
+     "laptop bag",
+     "handbagage"
+    ],
+    "selektor": null
+   },
+   "modus": "chrome",
+   "unsere_werte": null,
+   "kandidaten": [
+    "https://www.rj.com/en/info-and-tips/baggage-information/carry-on-pieces"
+   ],
+   "hinweis": [
+    "nicht im Checker (beim Bau nicht belegbar), wird nur beobachtet"
+   ],
+   "im_tool": false
+  },
+  {
+   "name": "United Airlines",
+   "domain": "united.com",
+   "url": "https://www.united.com/en/us/fly/baggage/carry-on-bags.html",
+   "quelle_auf_airline_domain": true,
+   "abschnitt": {
+    "anker": [
+     "hand baggage",
+     "hand luggage",
+     "cabin baggage",
+     "cabin bag",
+     "carry-on",
+     "carry on",
+     "handgepäck",
+     "handgepaeck",
+     "kabinengepäck",
+     "personal item",
+     "bagage cabine",
+     "bagage à main",
+     "equipaje de mano",
+     "maleta de mano",
+     "bagaglio a mano",
+     "kabin bagajı",
+     "trolley",
+     "kleine tasche",
+     "small bag",
+     "personal bag",
+     "underseat",
+     "bagaż podręczny",
+     "laptop bag",
+     "handbagage"
+    ],
+    "selektor": null
+   },
+   "modus": "chrome",
+   "unsere_werte": null,
+   "kandidaten": [],
+   "hinweis": [
+    "nicht im Checker (beim Bau nicht belegbar), wird nur beobachtet"
+   ],
+   "im_tool": false
+  }
+ ]
+}

@@ -1,0 +1,1743 @@
+{
+ "beschreibung": "TIG Handgepaeck Daten. Einzige Wahrheit fuer den Checker. Gepflegt vom Daten Waechter.",
+ "angelegt": "2026-12-05T13:56:20+01:00",
+ "angelegt_aus": "https://cayirdesign.de/uebergabe/tig-handgepaeck-701c3e1b/Checker_Vorschau.html",
+ "stand_seite": "29.11.2026",
+ "airlines": [
+  {
+   "name": "Air Dolomiti",
+   "kategorie": "europa",
+   "trolley": {
+    "d": [
+     55,
+     40,
+     23
+    ],
+    "inc": false,
+    "kg": 8,
+    "n": "im Economy Basic Tarif gegen Gebühr"
+   },
+   "tasche": {
+    "d": [
+     40,
+     30,
+     15
+    ]
+   },
+   "quelle": "https://www.airdolomiti.eu/baggage/hand-luggage",
+   "zuletzt_geprueft": "2026-12-10T13:14:45+01:00",
+   "pruef_status": "OK",
+   "zuletzt_bestaetigt": "2026-12-10T13:14:45+01:00",
+   "korrekturen": [],
+   "pruef_quelle": "https://www.airdolomiti.eu/baggage/hand-luggage",
+   "pruef_art": "schnell",
+   "aktuell_bestaetigt": true,
+   "zuletzt_bestaetigt_anzeige": "10.12.2026, 13:14 Uhr",
+   "manuell_bestaetigt": "2026-11-29T12:00:00+01:00",
+   "manuell_von": "Recherche 29.11.2026 (pruefung.json, offizielle Seite oder Suchauszug der Airline Domain)",
+   "manuell_bestaetigt_anzeige": "29.11.2026",
+   "bestaetigt_art": "automatisch"
+  },
+  {
+   "name": "Air Europa",
+   "kategorie": "europa",
+   "trolley": {
+    "d": [
+     55,
+     35,
+     25
+    ],
+    "inc": true,
+    "kg": 10
+   },
+   "tasche": {
+    "d": [
+     40,
+     30,
+     15
+    ]
+   },
+   "quelle": "https://www.aireuropa.com/uk/en/aea/travel-information/baggage/carry-on-luggage.html",
+   "zuletzt_geprueft": "2026-12-10T08:59:12+01:00",
+   "pruef_status": "BLOCKIERT",
+   "zuletzt_bestaetigt": null,
+   "korrekturen": [],
+   "pruef_quelle": "https://www.aireuropa.com/uk/en/aea/travel-information/baggage/carry-on-luggage.html",
+   "aktuell_bestaetigt": true,
+   "zuletzt_bestaetigt_anzeige": null,
+   "manuell_bestaetigt": "2026-11-29T12:00:00+01:00",
+   "manuell_von": "Recherche 29.11.2026 (pruefung.json, offizielle Seite oder Suchauszug der Airline Domain)",
+   "manuell_bestaetigt_anzeige": "29.11.2026",
+   "bestaetigt_art": "von Hand",
+   "pruef_art": "voll"
+  },
+  {
+   "name": "Air France",
+   "kategorie": "europa",
+   "trolley": {
+    "d": [
+     55,
+     35,
+     25
+    ],
+    "inc": false,
+    "kg": 12,
+    "kgT": true,
+    "n": "im Basic Tarif gegen Gebühr"
+   },
+   "tasche": {
+    "u": true
+   },
+   "quelle": "https://wwws.airfrance.de/information/bagages/bagage-cabine-soute",
+   "zuletzt_geprueft": "2026-12-10T13:16:55+01:00",
+   "pruef_status": "BLOCKIERT",
+   "zuletzt_bestaetigt": null,
+   "korrekturen": [],
+   "pruef_quelle": "https://wwws.airfrance.de/information/bagages/bagage-cabine-soute",
+   "aktuell_bestaetigt": true,
+   "zuletzt_bestaetigt_anzeige": null,
+   "manuell_bestaetigt": "2026-11-29T12:00:00+01:00",
+   "manuell_von": "Recherche 29.11.2026 (pruefung.json, offizielle Seite oder Suchauszug der Airline Domain)",
+   "manuell_bestaetigt_anzeige": "29.11.2026",
+   "bestaetigt_art": "von Hand",
+   "pruef_art": "voll"
+  },
+  {
+   "name": "Air Serbia",
+   "kategorie": "europa",
+   "trolley": {
+    "d": [
+     55,
+     40,
+     20
+    ],
+    "inc": true,
+    "kg": 8
+   },
+   "tasche": {
+    "u": true
+   },
+   "quelle": "https://airserbia.com/en-IL/hand-baggage",
+   "zuletzt_geprueft": "2026-12-10T08:59:22+01:00",
+   "pruef_status": "BLOCKIERT",
+   "zuletzt_bestaetigt": null,
+   "korrekturen": [],
+   "pruef_quelle": "https://airserbia.com/en-IL/hand-baggage",
+   "aktuell_bestaetigt": true,
+   "zuletzt_bestaetigt_anzeige": null,
+   "manuell_bestaetigt": "2026-11-29T12:00:00+01:00",
+   "manuell_von": "Recherche 29.11.2026 (pruefung.json, offizielle Seite oder Suchauszug der Airline Domain)",
+   "manuell_bestaetigt_anzeige": "29.11.2026",
+   "bestaetigt_art": "von Hand",
+   "pruef_art": "voll"
+  },
+  {
+   "name": "American Airlines",
+   "kategorie": "lang",
+   "trolley": {
+    "d": [
+     56,
+     36,
+     23
+    ],
+    "inc": true,
+    "kg": null,
+    "ku": true
+   },
+   "tasche": {
+    "d": [
+     45,
+     35,
+     20
+    ]
+   },
+   "quelle": "https://www.aa.com/web/i18n/travel-info/baggage/carry-on-baggage.html",
+   "zuletzt_geprueft": "2026-12-10T08:58:40+01:00",
+   "pruef_status": "BLOCKIERT",
+   "zuletzt_bestaetigt": null,
+   "korrekturen": [],
+   "pruef_quelle": "https://www.aa.com/web/i18n/travel-info/baggage/carry-on-baggage.html",
+   "aktuell_bestaetigt": true,
+   "zuletzt_bestaetigt_anzeige": null,
+   "manuell_bestaetigt": "2026-11-29T12:00:00+01:00",
+   "manuell_von": "Recherche 29.11.2026 (pruefung.json, offizielle Seite oder Suchauszug der Airline Domain)",
+   "manuell_bestaetigt_anzeige": "29.11.2026",
+   "bestaetigt_art": "von Hand",
+   "pruef_art": "voll"
+  },
+  {
+   "name": "Austrian Airlines",
+   "kategorie": "europa",
+   "trolley": {
+    "d": [
+     55,
+     40,
+     23
+    ],
+    "inc": false,
+    "kg": 8,
+    "n": "nicht im Economy Basic Tarif"
+   },
+   "tasche": {
+    "d": [
+     40,
+     30,
+     15
+    ]
+   },
+   "quelle": "https://www.austrian.com/at/de/plan/tariffs/economy-basic",
+   "zuletzt_geprueft": "2026-12-10T12:13:52+01:00",
+   "pruef_status": "OK",
+   "zuletzt_bestaetigt": "2026-12-10T12:13:52+01:00",
+   "korrekturen": [],
+   "pruef_quelle": "https://www.austrian.com/at/de/plan/tariffs/economy-basic",
+   "aktuell_bestaetigt": true,
+   "zuletzt_bestaetigt_anzeige": "10.12.2026, 12:13 Uhr",
+   "manuell_bestaetigt": "2026-11-29T12:00:00+01:00",
+   "manuell_von": "Recherche 29.11.2026 (pruefung.json, offizielle Seite oder Suchauszug der Airline Domain)",
+   "manuell_bestaetigt_anzeige": "29.11.2026",
+   "bestaetigt_art": "automatisch",
+   "pruef_art": "voll"
+  },
+  {
+   "name": "British Airways",
+   "kategorie": "europa",
+   "trolley": {
+    "d": [
+     56,
+     45,
+     25
+    ],
+    "inc": true,
+    "kg": null,
+    "ku": true
+   },
+   "tasche": {
+    "u": true
+   },
+   "quelle": "https://www.britishairways.com/content/en/us/information/baggage-essentials",
+   "zuletzt_geprueft": "2026-12-09T18:55:10+01:00",
+   "pruef_status": "BLOCKIERT",
+   "zuletzt_bestaetigt": null,
+   "korrekturen": [],
+   "pruef_quelle": "https://www.britishairways.com/content/en/us/information/baggage-essentials",
+   "aktuell_bestaetigt": true,
+   "zuletzt_bestaetigt_anzeige": null,
+   "manuell_bestaetigt": "2026-11-29T12:00:00+01:00",
+   "manuell_von": "Recherche 29.11.2026 (pruefung.json, offizielle Seite oder Suchauszug der Airline Domain)",
+   "manuell_bestaetigt_anzeige": "29.11.2026",
+   "bestaetigt_art": "von Hand"
+  },
+  {
+   "name": "Brussels Airlines",
+   "kategorie": "europa",
+   "trolley": {
+    "d": [
+     55,
+     40,
+     23
+    ],
+    "inc": false,
+    "kg": 8,
+    "n": "nicht im Economy Basic Tarif"
+   },
+   "tasche": {
+    "d": [
+     40,
+     30,
+     15
+    ]
+   },
+   "quelle": "https://www.brusselsairlines.com/gb/en/extra-services/baggage/terms-and-conditions-baggage-sale",
+   "zuletzt_geprueft": "2026-12-10T11:07:52+01:00",
+   "pruef_status": "BLOCKIERT",
+   "zuletzt_bestaetigt": null,
+   "korrekturen": [],
+   "pruef_quelle": "https://www.brusselsairlines.com/gb/en/extra-services/baggage/terms-and-conditions-baggage-sale",
+   "aktuell_bestaetigt": true,
+   "zuletzt_bestaetigt_anzeige": null,
+   "manuell_bestaetigt": "2026-11-29T12:00:00+01:00",
+   "manuell_von": "Recherche 29.11.2026 (pruefung.json, offizielle Seite oder Suchauszug der Airline Domain)",
+   "manuell_bestaetigt_anzeige": "29.11.2026",
+   "bestaetigt_art": "von Hand",
+   "pruef_art": "voll"
+  },
+  {
+   "name": "Bulgaria Air",
+   "kategorie": "europa",
+   "trolley": {
+    "d": [
+     55,
+     40,
+     23
+    ],
+    "inc": true,
+    "kg": 12,
+    "kgT": true
+   },
+   "tasche": {
+    "d": [
+     40,
+     30,
+     15
+    ]
+   },
+   "quelle": "https://air.bg/en/baggage-policy",
+   "zuletzt_geprueft": "2026-12-10T13:14:47+01:00",
+   "pruef_status": "OK",
+   "zuletzt_bestaetigt": "2026-12-10T13:14:47+01:00",
+   "korrekturen": [],
+   "pruef_quelle": "https://air.bg/en/baggage-policy",
+   "pruef_art": "schnell",
+   "aktuell_bestaetigt": true,
+   "zuletzt_bestaetigt_anzeige": "10.12.2026, 13:14 Uhr",
+   "manuell_bestaetigt": "2026-11-29T12:00:00+01:00",
+   "manuell_von": "Recherche 29.11.2026 (pruefung.json, offizielle Seite oder Suchauszug der Airline Domain)",
+   "manuell_bestaetigt_anzeige": "29.11.2026",
+   "bestaetigt_art": "automatisch"
+  },
+  {
+   "name": "Condor",
+   "kategorie": "ferien",
+   "trolley": {
+    "d": [
+     55,
+     40,
+     23
+    ],
+    "inc": false,
+    "kg": 8,
+    "n": "im Economy Zero Tarif gegen Gebühr"
+   },
+   "tasche": {
+    "d": [
+     40,
+     30,
+     15
+    ]
+   },
+   "quelle": "https://www.condor.com/de-de/informationen-services/gepaeck/handgepaeck/",
+   "zuletzt_geprueft": "2026-12-10T13:14:49+01:00",
+   "pruef_status": "OK",
+   "zuletzt_bestaetigt": "2026-12-10T13:14:49+01:00",
+   "korrekturen": [],
+   "pruef_quelle": "https://www.condor.com/de-de/informationen-services/gepaeck/handgepaeck/",
+   "pruef_art": "schnell",
+   "aktuell_bestaetigt": true,
+   "zuletzt_bestaetigt_anzeige": "10.12.2026, 13:14 Uhr",
+   "manuell_bestaetigt": "2026-11-29T12:00:00+01:00",
+   "manuell_von": "Recherche 29.11.2026 (pruefung.json, offizielle Seite oder Suchauszug der Airline Domain)",
+   "manuell_bestaetigt_anzeige": "29.11.2026",
+   "bestaetigt_art": "automatisch"
+  },
+  {
+   "name": "Corendon Airlines",
+   "kategorie": "ferien",
+   "trolley": {
+    "d": [
+     55,
+     40,
+     25
+    ],
+    "inc": false,
+    "kg": 10,
+    "n": "im Promo und Lite Tarif nur kleine Tasche"
+   },
+   "tasche": {
+    "d": [
+     40,
+     30,
+     20
+    ],
+    "kg": 4
+   },
+   "quelle": "https://www.corendonairlines.com/baggage-allowance/hand-luggage",
+   "zuletzt_geprueft": "2026-12-10T13:14:51+01:00",
+   "pruef_status": "OK",
+   "zuletzt_bestaetigt": "2026-12-10T13:14:51+01:00",
+   "korrekturen": [],
+   "pruef_quelle": "https://www.corendonairlines.com/baggage-allowance/hand-luggage",
+   "pruef_art": "schnell",
+   "aktuell_bestaetigt": true,
+   "zuletzt_bestaetigt_anzeige": "10.12.2026, 13:14 Uhr",
+   "manuell_bestaetigt": "2026-11-29T12:00:00+01:00",
+   "manuell_von": "Recherche 29.11.2026 (pruefung.json, offizielle Seite oder Suchauszug der Airline Domain)",
+   "manuell_bestaetigt_anzeige": "29.11.2026",
+   "bestaetigt_art": "automatisch"
+  },
+  {
+   "name": "Croatia Airlines",
+   "kategorie": "europa",
+   "trolley": {
+    "d": [
+     55,
+     40,
+     23
+    ],
+    "inc": true,
+    "kg": 8
+   },
+   "tasche": {
+    "d": [
+     40,
+     30,
+     10
+    ],
+    "kg": 4
+   },
+   "quelle": "https://www.croatiaairlines.com/Baggage/Hand-baggage",
+   "zuletzt_geprueft": "2026-12-10T13:14:53+01:00",
+   "pruef_status": "OK",
+   "zuletzt_bestaetigt": "2026-12-10T13:14:53+01:00",
+   "korrekturen": [],
+   "pruef_quelle": "https://www.croatiaairlines.com/Baggage/Hand-baggage",
+   "pruef_art": "schnell",
+   "aktuell_bestaetigt": true,
+   "zuletzt_bestaetigt_anzeige": "10.12.2026, 13:14 Uhr",
+   "manuell_bestaetigt": "2026-11-29T12:00:00+01:00",
+   "manuell_von": "Recherche 29.11.2026 (pruefung.json, offizielle Seite oder Suchauszug der Airline Domain)",
+   "manuell_bestaetigt_anzeige": "29.11.2026",
+   "bestaetigt_art": "automatisch"
+  },
+  {
+   "name": "Delta Air Lines",
+   "kategorie": "lang",
+   "trolley": {
+    "d": [
+     56,
+     35,
+     23
+    ],
+    "inc": true,
+    "kg": null,
+    "ku": true
+   },
+   "tasche": {
+    "u": true
+   },
+   "quelle": "https://www.delta.com/us/en/baggage/carry-on-baggage",
+   "zuletzt_geprueft": "2026-12-10T13:14:55+01:00",
+   "pruef_status": "OK",
+   "zuletzt_bestaetigt": "2026-12-10T13:14:55+01:00",
+   "korrekturen": [],
+   "pruef_quelle": "https://de.delta.com/eu/de/baggage/carry-on-baggage",
+   "pruef_art": "schnell",
+   "aktuell_bestaetigt": true,
+   "zuletzt_bestaetigt_anzeige": "10.12.2026, 13:14 Uhr",
+   "manuell_bestaetigt": "2026-11-29T12:00:00+01:00",
+   "manuell_von": "Recherche 29.11.2026 (pruefung.json, offizielle Seite oder Suchauszug der Airline Domain)",
+   "manuell_bestaetigt_anzeige": "29.11.2026",
+   "bestaetigt_art": "automatisch"
+  },
+  {
+   "name": "Discover Airlines",
+   "kategorie": "ferien",
+   "trolley": {
+    "d": [
+     55,
+     40,
+     23
+    ],
+    "inc": false,
+    "kg": 8,
+    "n": "im Economy Basic Tarif gegen Gebühr"
+   },
+   "tasche": {
+    "d": [
+     40,
+     30,
+     15
+    ]
+   },
+   "quelle": "https://www.discover-airlines.com/de/de/book/baggage/carry-on-baggage",
+   "zuletzt_geprueft": "2026-12-10T12:14:02+01:00",
+   "pruef_status": "TEILWEISE",
+   "zuletzt_bestaetigt": null,
+   "korrekturen": [],
+   "pruef_quelle": "https://www.discover-airlines.com/de/de/book/baggage/carry-on-baggage",
+   "aktuell_bestaetigt": true,
+   "zuletzt_bestaetigt_anzeige": null,
+   "manuell_bestaetigt": "2026-11-29T12:00:00+01:00",
+   "manuell_von": "Recherche 29.11.2026 (pruefung.json, offizielle Seite oder Suchauszug der Airline Domain)",
+   "manuell_bestaetigt_anzeige": "29.11.2026",
+   "bestaetigt_art": "von Hand",
+   "pruef_art": "voll"
+  },
+  {
+   "name": "easyJet",
+   "kategorie": "billig",
+   "trolley": {
+    "d": [
+     56,
+     45,
+     25
+    ],
+    "inc": false,
+    "kg": null,
+    "n": "je nach Tarif, bitte Buchung prüfen",
+    "ku": true
+   },
+   "tasche": {
+    "u": true
+   },
+   "quelle": "https://www.easyjet.com/de/hilfe/vorbereitung-fur-den-flug/gepack-fur-kinder",
+   "zuletzt_geprueft": "2026-12-10T08:59:46+01:00",
+   "pruef_status": "BLOCKIERT",
+   "zuletzt_bestaetigt": null,
+   "korrekturen": [],
+   "pruef_quelle": "https://www.easyjet.com/de/hilfe/vorbereitung-fur-den-flug/gepack-fur-kinder",
+   "aktuell_bestaetigt": true,
+   "zuletzt_bestaetigt_anzeige": null,
+   "manuell_bestaetigt": "2026-11-29T12:00:00+01:00",
+   "manuell_von": "Recherche 29.11.2026 (pruefung.json, offizielle Seite oder Suchauszug der Airline Domain)",
+   "manuell_bestaetigt_anzeige": "29.11.2026",
+   "bestaetigt_art": "von Hand",
+   "pruef_art": "voll"
+  },
+  {
+   "name": "Edelweiss",
+   "kategorie": "ferien",
+   "trolley": {
+    "d": [
+     55,
+     40,
+     23
+    ],
+    "inc": true,
+    "kg": 8
+   },
+   "tasche": {
+    "d": [
+     40,
+     30,
+     15
+    ]
+   },
+   "quelle": "https://www.flyedelweiss.com/de/de/prepare/baggage/free-baggage/hand-baggage.html",
+   "zuletzt_geprueft": "2026-12-10T13:20:27+01:00",
+   "pruef_status": "OK",
+   "zuletzt_bestaetigt": "2026-12-10T13:20:27+01:00",
+   "korrekturen": [],
+   "pruef_quelle": "https://www.flyedelweiss.com/de/de/prepare/baggage/free-baggage/hand-baggage.html",
+   "aktuell_bestaetigt": true,
+   "zuletzt_bestaetigt_anzeige": "10.12.2026, 13:20 Uhr",
+   "manuell_bestaetigt": "2026-11-29T12:00:00+01:00",
+   "manuell_von": "Recherche 29.11.2026 (pruefung.json, offizielle Seite oder Suchauszug der Airline Domain)",
+   "manuell_bestaetigt_anzeige": "29.11.2026",
+   "bestaetigt_art": "automatisch",
+   "pruef_art": "voll"
+  },
+  {
+   "name": "Egyptair",
+   "kategorie": "lang",
+   "trolley": {
+    "d": [
+     56,
+     36,
+     23
+    ],
+    "inc": true,
+    "kg": 7
+   },
+   "tasche": {
+    "u": true
+   },
+   "quelle": "https://www.egyptair.com/en/fly/baggage/Pages/carry-on-baggage.aspx",
+   "zuletzt_geprueft": "2026-12-10T13:15:01+01:00",
+   "pruef_status": "OK",
+   "zuletzt_bestaetigt": "2026-12-10T13:15:01+01:00",
+   "korrekturen": [],
+   "pruef_quelle": "https://www.egyptair.com/en/fly/baggage/Pages/carry-on-baggage.aspx",
+   "pruef_art": "schnell",
+   "aktuell_bestaetigt": true,
+   "zuletzt_bestaetigt_anzeige": "10.12.2026, 13:15 Uhr",
+   "manuell_bestaetigt": "2026-11-29T12:00:00+01:00",
+   "manuell_von": "Recherche 29.11.2026 (pruefung.json, offizielle Seite oder Suchauszug der Airline Domain)",
+   "manuell_bestaetigt_anzeige": "29.11.2026",
+   "bestaetigt_art": "automatisch"
+  },
+  {
+   "name": "EL AL",
+   "kategorie": "lang",
+   "trolley": {
+    "d": [
+     56,
+     45,
+     25
+    ],
+    "inc": true,
+    "kg": null,
+    "ku": true
+   },
+   "tasche": {
+    "d": [
+     38,
+     30,
+     18
+    ]
+   },
+   "quelle": "https://www.elal.com/eng/baggage/hand-baggage",
+   "zuletzt_geprueft": "2026-12-09T23:00:07+01:00",
+   "pruef_status": "BLOCKIERT",
+   "zuletzt_bestaetigt": null,
+   "korrekturen": [],
+   "pruef_quelle": "https://www.elal.com/eng/baggage/hand-baggage",
+   "aktuell_bestaetigt": false,
+   "zuletzt_bestaetigt_anzeige": null,
+   "manuell_bestaetigt_anzeige": null,
+   "bestaetigt_art": null
+  },
+  {
+   "name": "Emirates",
+   "kategorie": "lang",
+   "trolley": {
+    "d": [
+     55,
+     38,
+     22
+    ],
+    "inc": true,
+    "kg": null,
+    "ku": true
+   },
+   "tasche": {
+    "u": true
+   },
+   "quelle": "https://www.emirates.com/us/english/help/faq-topics/baggage-and-lost-property/faq/what-is-my-allowance-for-cabin-baggage/",
+   "zuletzt_geprueft": "2026-12-10T13:18:07+01:00",
+   "pruef_status": "BLOCKIERT",
+   "zuletzt_bestaetigt": null,
+   "korrekturen": [],
+   "pruef_quelle": "https://www.emirates.com/us/english/help/faq-topics/baggage-and-lost-property/faq/what-is-my-allowance-for-cabin-baggage/",
+   "aktuell_bestaetigt": true,
+   "zuletzt_bestaetigt_anzeige": null,
+   "manuell_bestaetigt": "2026-11-29T12:00:00+01:00",
+   "manuell_von": "Recherche 29.11.2026 (pruefung.json, offizielle Seite oder Suchauszug der Airline Domain)",
+   "manuell_bestaetigt_anzeige": "29.11.2026",
+   "bestaetigt_art": "von Hand",
+   "pruef_art": "voll"
+  },
+  {
+   "name": "Ethiopian Airlines",
+   "kategorie": "lang",
+   "trolley": {
+    "d": [
+     55,
+     40,
+     23
+    ],
+    "inc": true,
+    "kg": 7
+   },
+   "tasche": {
+    "u": true
+   },
+   "quelle": "https://www.ethiopianairlines.com/de/information/baggage-information/carry-on-baggage",
+   "zuletzt_geprueft": "2026-12-10T13:15:03+01:00",
+   "pruef_status": "OK",
+   "zuletzt_bestaetigt": "2026-12-10T13:15:03+01:00",
+   "korrekturen": [],
+   "pruef_quelle": "https://www.ethiopianairlines.com/de/information/baggage-information/carry-on-baggage",
+   "pruef_art": "schnell",
+   "aktuell_bestaetigt": true,
+   "zuletzt_bestaetigt_anzeige": "10.12.2026, 13:15 Uhr",
+   "manuell_bestaetigt": "2026-11-29T12:00:00+01:00",
+   "manuell_von": "Recherche 29.11.2026 (pruefung.json, offizielle Seite oder Suchauszug der Airline Domain)",
+   "manuell_bestaetigt_anzeige": "29.11.2026",
+   "bestaetigt_art": "automatisch"
+  },
+  {
+   "name": "Etihad Airways",
+   "kategorie": "lang",
+   "trolley": {
+    "d": [
+     56,
+     36,
+     23
+    ],
+    "inc": true,
+    "kg": 7
+   },
+   "tasche": {
+    "u": true
+   },
+   "quelle": "https://www.etihad.com/en/help/faq/baggage",
+   "zuletzt_geprueft": "2026-12-10T13:19:17+01:00",
+   "pruef_status": "BLOCKIERT",
+   "zuletzt_bestaetigt": null,
+   "korrekturen": [],
+   "pruef_quelle": "https://www.etihad.com/en/help/faq/baggage",
+   "aktuell_bestaetigt": true,
+   "zuletzt_bestaetigt_anzeige": null,
+   "manuell_bestaetigt": "2026-11-29T12:00:00+01:00",
+   "manuell_von": "Recherche 29.11.2026 (pruefung.json, offizielle Seite oder Suchauszug der Airline Domain)",
+   "manuell_bestaetigt_anzeige": "29.11.2026",
+   "bestaetigt_art": "von Hand",
+   "pruef_art": "voll"
+  },
+  {
+   "name": "Eurowings",
+   "kategorie": "billig",
+   "trolley": {
+    "d": [
+     55,
+     40,
+     23
+    ],
+    "inc": false,
+    "kg": 8,
+    "n": "im Basic Tarif gegen Gebühr"
+   },
+   "tasche": {
+    "d": [
+     40,
+     30,
+     25
+    ]
+   },
+   "quelle": "https://www.eurowings.com/de/faq/gepaeck/handgepaeck.html",
+   "zuletzt_geprueft": "2026-12-10T13:51:55+01:00",
+   "pruef_status": "OK",
+   "zuletzt_bestaetigt": "2026-12-10T13:51:55+01:00",
+   "korrekturen": [],
+   "pruef_quelle": "https://www.eurowings.com/de/faq/gepaeck/handgepaeck.html",
+   "aktuell_bestaetigt": true,
+   "zuletzt_bestaetigt_anzeige": "10.12.2026, 13:51 Uhr",
+   "manuell_bestaetigt": "2026-11-29T12:00:00+01:00",
+   "manuell_von": "Recherche 29.11.2026 (pruefung.json, offizielle Seite oder Suchauszug der Airline Domain)",
+   "manuell_bestaetigt_anzeige": "29.11.2026",
+   "bestaetigt_art": "automatisch",
+   "pruef_art": "voll"
+  },
+  {
+   "name": "EVA Air",
+   "kategorie": "lang",
+   "trolley": {
+    "d": [
+     56,
+     36,
+     23
+    ],
+    "inc": true,
+    "kg": null,
+    "ku": true
+   },
+   "tasche": {
+    "u": true
+   },
+   "quelle": "https://www.evaair.com/en-us/fly-prepare/baggage/free-baggage/carry-on-baggage/",
+   "zuletzt_geprueft": "2026-12-10T08:59:55+01:00",
+   "pruef_status": "BLOCKIERT",
+   "zuletzt_bestaetigt": null,
+   "korrekturen": [],
+   "pruef_quelle": "https://www.evaair.com/en-us/fly-prepare/baggage/free-baggage/carry-on-baggage/",
+   "aktuell_bestaetigt": true,
+   "zuletzt_bestaetigt_anzeige": null,
+   "manuell_bestaetigt": "2026-11-29T12:00:00+01:00",
+   "manuell_von": "Recherche 29.11.2026 (pruefung.json, offizielle Seite oder Suchauszug der Airline Domain)",
+   "manuell_bestaetigt_anzeige": "29.11.2026",
+   "bestaetigt_art": "von Hand",
+   "pruef_art": "voll"
+  },
+  {
+   "name": "Finnair",
+   "kategorie": "europa",
+   "trolley": {
+    "d": [
+     55,
+     40,
+     23
+    ],
+    "inc": true,
+    "kg": 8,
+    "kgT": true
+   },
+   "tasche": {
+    "u": true
+   },
+   "quelle": "https://www.finnair.com/en/baggage-on-finnair-flights/carry-on-baggage",
+   "zuletzt_geprueft": "2026-12-10T13:15:06+01:00",
+   "pruef_status": "OK",
+   "zuletzt_bestaetigt": "2026-12-10T13:15:06+01:00",
+   "korrekturen": [],
+   "pruef_quelle": "https://www.finnair.com/en/baggage-on-finnair-flights/carry-on-baggage",
+   "pruef_art": "schnell",
+   "aktuell_bestaetigt": true,
+   "zuletzt_bestaetigt_anzeige": "10.12.2026, 13:15 Uhr",
+   "manuell_bestaetigt": "2026-11-29T12:00:00+01:00",
+   "manuell_von": "Recherche 29.11.2026 (pruefung.json, offizielle Seite oder Suchauszug der Airline Domain)",
+   "manuell_bestaetigt_anzeige": "29.11.2026",
+   "bestaetigt_art": "automatisch"
+  },
+  {
+   "name": "Iberia",
+   "kategorie": "europa",
+   "trolley": {
+    "d": [
+     56,
+     40,
+     25
+    ],
+    "inc": true,
+    "kg": 10
+   },
+   "tasche": {
+    "d": [
+     40,
+     30,
+     15
+    ]
+   },
+   "quelle": "https://iberia.com/gb/luggage/hand-luggage",
+   "zuletzt_geprueft": "2026-12-10T09:00:04+01:00",
+   "pruef_status": "BLOCKIERT",
+   "zuletzt_bestaetigt": null,
+   "korrekturen": [],
+   "pruef_quelle": "https://www.iberia.com/gb/luggage/hand-luggage",
+   "aktuell_bestaetigt": true,
+   "zuletzt_bestaetigt_anzeige": null,
+   "manuell_bestaetigt": "2026-11-29T12:00:00+01:00",
+   "manuell_von": "Recherche 29.11.2026 (pruefung.json, offizielle Seite oder Suchauszug der Airline Domain)",
+   "manuell_bestaetigt_anzeige": "29.11.2026",
+   "bestaetigt_art": "von Hand",
+   "pruef_art": "voll"
+  },
+  {
+   "name": "Icelandair",
+   "kategorie": "europa",
+   "trolley": {
+    "d": [
+     55,
+     40,
+     20
+    ],
+    "inc": true,
+    "kg": 10
+   },
+   "tasche": {
+    "u": true
+   },
+   "quelle": "https://www.icelandair.com/support/pre-flight/vacation-packages-faqs/",
+   "zuletzt_geprueft": "2026-12-10T13:52:11+01:00",
+   "pruef_status": "OK",
+   "zuletzt_bestaetigt": "2026-12-10T13:52:11+01:00",
+   "korrekturen": [],
+   "pruef_quelle": "https://www.icelandair.com/support/pre-flight/vacation-packages-faqs/",
+   "aktuell_bestaetigt": true,
+   "zuletzt_bestaetigt_anzeige": "10.12.2026, 13:52 Uhr",
+   "manuell_bestaetigt": "2026-11-29T12:00:00+01:00",
+   "manuell_von": "Recherche 29.11.2026 (pruefung.json, offizielle Seite oder Suchauszug der Airline Domain)",
+   "manuell_bestaetigt_anzeige": "29.11.2026",
+   "bestaetigt_art": "automatisch",
+   "pruef_art": "voll"
+  },
+  {
+   "name": "KLM",
+   "kategorie": "europa",
+   "trolley": {
+    "d": [
+     55,
+     35,
+     25
+    ],
+    "inc": false,
+    "kg": 12,
+    "kgT": true,
+    "n": "im Basic Tarif gegen Gebühr"
+   },
+   "tasche": {
+    "u": true
+   },
+   "quelle": "https://www.klm.com/information/baggage/hand-baggage-allowance",
+   "zuletzt_geprueft": "2026-12-10T13:15:40+01:00",
+   "pruef_status": "BLOCKIERT",
+   "zuletzt_bestaetigt": null,
+   "korrekturen": [],
+   "pruef_quelle": "https://www.klm.com/information/baggage/hand-baggage-allowance",
+   "aktuell_bestaetigt": true,
+   "zuletzt_bestaetigt_anzeige": null,
+   "manuell_bestaetigt": "2026-11-29T12:00:00+01:00",
+   "manuell_von": "Recherche 29.11.2026 (pruefung.json, offizielle Seite oder Suchauszug der Airline Domain)",
+   "manuell_bestaetigt_anzeige": "29.11.2026",
+   "bestaetigt_art": "von Hand",
+   "pruef_art": "voll"
+  },
+  {
+   "name": "KM Malta Airlines",
+   "kategorie": "europa",
+   "trolley": {
+    "d": [
+     55,
+     40,
+     25
+    ],
+    "inc": false,
+    "kg": 10,
+    "n": "erst ab Plus Tarif enthalten"
+   },
+   "tasche": {
+    "d": [
+     40,
+     34,
+     18
+    ]
+   },
+   "quelle": "https://kmmaltairlines.com/en/baggage-information/cabin-baggage-allowance",
+   "zuletzt_geprueft": "2026-12-10T13:52:23+01:00",
+   "pruef_status": "OK",
+   "zuletzt_bestaetigt": "2026-12-10T13:52:23+01:00",
+   "korrekturen": [],
+   "pruef_quelle": "https://kmmaltairlines.com/en/baggage-information/cabin-baggage-allowance",
+   "aktuell_bestaetigt": true,
+   "zuletzt_bestaetigt_anzeige": "10.12.2026, 13:52 Uhr",
+   "manuell_bestaetigt": "2026-11-29T12:00:00+01:00",
+   "manuell_von": "Recherche 29.11.2026 (pruefung.json, offizielle Seite oder Suchauszug der Airline Domain)",
+   "manuell_bestaetigt_anzeige": "29.11.2026",
+   "bestaetigt_art": "automatisch",
+   "pruef_art": "voll"
+  },
+  {
+   "name": "LATAM",
+   "kategorie": "lang",
+   "trolley": {
+    "d": [
+     55,
+     35,
+     25
+    ],
+    "inc": false,
+    "kg": 12,
+    "n": "im Basic Tarif gegen Gebühr"
+   },
+   "tasche": {
+    "d": [
+     45,
+     35,
+     20
+    ]
+   },
+   "quelle": "https://www.latamairlines.com/gb/en/experience/prepare-your-trip/baggage/carry-on",
+   "zuletzt_geprueft": "2026-12-10T09:00:19+01:00",
+   "pruef_status": "BLOCKIERT",
+   "zuletzt_bestaetigt": null,
+   "korrekturen": [],
+   "pruef_quelle": "https://www.latamairlines.com/gb/en/experience/prepare-your-trip/baggage/carry-on",
+   "aktuell_bestaetigt": true,
+   "zuletzt_bestaetigt_anzeige": null,
+   "manuell_bestaetigt": "2026-11-29T12:00:00+01:00",
+   "manuell_von": "Recherche 29.11.2026 (pruefung.json, offizielle Seite oder Suchauszug der Airline Domain)",
+   "manuell_bestaetigt_anzeige": "29.11.2026",
+   "bestaetigt_art": "von Hand",
+   "pruef_art": "voll"
+  },
+  {
+   "name": "LOT Polish Airlines",
+   "kategorie": "europa",
+   "trolley": {
+    "d": [
+     55,
+     40,
+     23
+    ],
+    "inc": true,
+    "kg": 8
+   },
+   "tasche": {
+    "u": true
+   },
+   "quelle": "https://www.lot.com/pl/en/help-center/baggage/what-is-the-limit-of-the-carry-on-baggage",
+   "zuletzt_geprueft": "2026-12-09T23:00:24+01:00",
+   "pruef_status": "BLOCKIERT",
+   "zuletzt_bestaetigt": null,
+   "korrekturen": [],
+   "pruef_quelle": "https://www.lot.com/pl/en/help-center/baggage/what-is-the-limit-of-the-carry-on-baggage",
+   "aktuell_bestaetigt": true,
+   "zuletzt_bestaetigt_anzeige": null,
+   "manuell_bestaetigt": "2026-11-29T12:00:00+01:00",
+   "manuell_von": "Recherche 29.11.2026 (pruefung.json, offizielle Seite oder Suchauszug der Airline Domain)",
+   "manuell_bestaetigt_anzeige": "29.11.2026",
+   "bestaetigt_art": "von Hand"
+  },
+  {
+   "name": "Lufthansa",
+   "kategorie": "europa",
+   "trolley": {
+    "d": [
+     55,
+     40,
+     23
+    ],
+    "inc": false,
+    "kg": 8,
+    "n": "im Economy Basic Tarif gegen Gebühr"
+   },
+   "tasche": {
+    "d": [
+     40,
+     30,
+     15
+    ]
+   },
+   "quelle": "https://www.lufthansa.com/de/de/prepare-for-your-trip/travel-classes/economy-basic",
+   "zuletzt_geprueft": "2026-12-10T13:20:40+01:00",
+   "pruef_status": "OK",
+   "zuletzt_bestaetigt": "2026-12-10T13:20:40+01:00",
+   "korrekturen": [],
+   "pruef_quelle": "https://www.lufthansa.com/de/de/prepare-for-your-trip/travel-classes/economy-basic",
+   "aktuell_bestaetigt": true,
+   "zuletzt_bestaetigt_anzeige": "10.12.2026, 13:20 Uhr",
+   "manuell_bestaetigt": "2026-11-29T12:00:00+01:00",
+   "manuell_von": "Recherche 29.11.2026 (pruefung.json, offizielle Seite oder Suchauszug der Airline Domain)",
+   "manuell_bestaetigt_anzeige": "29.11.2026",
+   "bestaetigt_art": "automatisch",
+   "pruef_art": "voll"
+  },
+  {
+   "name": "Luxair",
+   "kategorie": "europa",
+   "trolley": {
+    "d": [
+     55,
+     40,
+     23
+    ],
+    "inc": true,
+    "kg": 8
+   },
+   "tasche": {
+    "d": [
+     40,
+     30,
+     20
+    ]
+   },
+   "quelle": "https://luxair.lu/sites/default/files/LG-LGIT-structure-fare_ENG.pdf",
+   "zuletzt_geprueft": "2026-12-10T12:13:44+01:00",
+   "pruef_status": "OK",
+   "zuletzt_bestaetigt": "2026-12-10T12:13:44+01:00",
+   "korrekturen": [],
+   "pruef_quelle": "https://www.luxair.lu/sites/default/files/LG-LGIT-structure-fare_ENG.pdf",
+   "aktuell_bestaetigt": true,
+   "zuletzt_bestaetigt_anzeige": "10.12.2026, 12:13 Uhr",
+   "manuell_bestaetigt": "2026-11-29T12:00:00+01:00",
+   "manuell_von": "Recherche 29.11.2026 (pruefung.json, offizielle Seite oder Suchauszug der Airline Domain)",
+   "manuell_bestaetigt_anzeige": "29.11.2026",
+   "bestaetigt_art": "automatisch",
+   "pruef_art": "voll"
+  },
+  {
+   "name": "Malaysia Airlines",
+   "kategorie": "lang",
+   "trolley": {
+    "d": [
+     56,
+     36,
+     23
+    ],
+    "inc": true,
+    "kg": 7
+   },
+   "tasche": {
+    "u": true
+   },
+   "quelle": "https://www.malaysiaairlines.com/content/dam/mh/kr/en/korean-customer-protection/updated-files/MH_Conditions_of_Carriage.pdf",
+   "zuletzt_geprueft": "2026-12-10T13:52:35+01:00",
+   "pruef_status": "OK",
+   "zuletzt_bestaetigt": "2026-12-10T13:52:35+01:00",
+   "korrekturen": [],
+   "pruef_quelle": "https://www.malaysiaairlines.com/content/dam/mh/kr/en/korean-customer-protection/updated-files/MH_Conditions_of_Carriage.pdf",
+   "aktuell_bestaetigt": true,
+   "zuletzt_bestaetigt_anzeige": "10.12.2026, 13:52 Uhr",
+   "manuell_bestaetigt": "2026-11-29T12:00:00+01:00",
+   "manuell_von": "Recherche 29.11.2026 (pruefung.json, offizielle Seite oder Suchauszug der Airline Domain)",
+   "manuell_bestaetigt_anzeige": "29.11.2026",
+   "bestaetigt_art": "automatisch",
+   "pruef_art": "voll"
+  },
+  {
+   "name": "Norwegian",
+   "kategorie": "billig",
+   "trolley": {
+    "d": [
+     55,
+     40,
+     23
+    ],
+    "inc": false,
+    "kg": 10,
+    "kgT": true,
+    "n": "im LowFare Tarif nur kleine Tasche"
+   },
+   "tasche": {
+    "d": [
+     40,
+     30,
+     20
+    ]
+   },
+   "quelle": "https://www.norwegian.com/en/booking/helpful-booking-info/fare-rules/lowfareplus/",
+   "zuletzt_geprueft": "2026-12-10T09:00:30+01:00",
+   "pruef_status": "BLOCKIERT",
+   "zuletzt_bestaetigt": null,
+   "korrekturen": [],
+   "pruef_quelle": "https://www.norwegian.com/en/booking/helpful-booking-info/fare-rules/lowfareplus/",
+   "aktuell_bestaetigt": true,
+   "zuletzt_bestaetigt_anzeige": null,
+   "manuell_bestaetigt": "2026-11-29T12:00:00+01:00",
+   "manuell_von": "Recherche 29.11.2026 (pruefung.json, offizielle Seite oder Suchauszug der Airline Domain)",
+   "manuell_bestaetigt_anzeige": "29.11.2026",
+   "bestaetigt_art": "von Hand",
+   "pruef_art": "voll"
+  },
+  {
+   "name": "Oman Air",
+   "kategorie": "lang",
+   "trolley": {
+    "s": 115,
+    "inc": true,
+    "kg": 7
+   },
+   "tasche": {
+    "u": true
+   },
+   "quelle": "https://www.omanair.com/en/faqs-baggage",
+   "zuletzt_geprueft": "2026-12-10T13:52:46+01:00",
+   "pruef_status": "OK",
+   "zuletzt_bestaetigt": "2026-12-10T13:52:46+01:00",
+   "korrekturen": [],
+   "pruef_quelle": "https://www.omanair.com/en/faqs-baggage",
+   "aktuell_bestaetigt": true,
+   "zuletzt_bestaetigt_anzeige": "10.12.2026, 13:52 Uhr",
+   "manuell_bestaetigt": "2026-11-29T12:00:00+01:00",
+   "manuell_von": "Recherche 29.11.2026 (pruefung.json, offizielle Seite oder Suchauszug der Airline Domain)",
+   "manuell_bestaetigt_anzeige": "29.11.2026",
+   "bestaetigt_art": "automatisch",
+   "pruef_art": "voll"
+  },
+  {
+   "name": "Pegasus Airlines",
+   "kategorie": "billig",
+   "trolley": {
+    "d": [
+     55,
+     40,
+     20
+    ],
+    "inc": false,
+    "kg": 8,
+    "n": "nicht im Light Tarif"
+   },
+   "tasche": {
+    "u": true
+   },
+   "quelle": "https://www.flypgs.com/en/press-room/announcement/about-check-in-and-boarding-closure-times-and-cabin-baggage-requirements",
+   "zuletzt_geprueft": "2026-12-10T13:15:08+01:00",
+   "pruef_status": "OK",
+   "zuletzt_bestaetigt": "2026-12-10T13:15:08+01:00",
+   "korrekturen": [],
+   "pruef_quelle": "https://www.flypgs.com/en/press-room/announcement/about-check-in-and-boarding-closure-times-and-cabin-baggage-requirements",
+   "pruef_art": "schnell",
+   "aktuell_bestaetigt": true,
+   "zuletzt_bestaetigt_anzeige": "10.12.2026, 13:15 Uhr",
+   "manuell_bestaetigt": "2026-11-29T12:00:00+01:00",
+   "manuell_von": "Recherche 29.11.2026 (pruefung.json, offizielle Seite oder Suchauszug der Airline Domain)",
+   "manuell_bestaetigt_anzeige": "29.11.2026",
+   "bestaetigt_art": "automatisch"
+  },
+  {
+   "name": "Qantas",
+   "kategorie": "lang",
+   "trolley": {
+    "inc": true,
+    "kg": 7,
+    "s": 115
+   },
+   "tasche": {
+    "u": true
+   },
+   "quelle": "https://www.qantas.com/en-ca/baggage/allowances-and-fees",
+   "zuletzt_geprueft": "2026-12-09T16:44:47+01:00",
+   "pruef_status": "BLOCKIERT",
+   "zuletzt_bestaetigt": null,
+   "korrekturen": [],
+   "pruef_quelle": "https://www.qantas.com/en-ca/baggage/allowances-and-fees",
+   "aktuell_bestaetigt": true,
+   "zuletzt_bestaetigt_anzeige": null,
+   "manuell_bestaetigt": "2026-11-29T12:00:00+01:00",
+   "manuell_von": "Recherche 29.11.2026 (pruefung.json, offizielle Seite oder Suchauszug der Airline Domain)",
+   "manuell_bestaetigt_anzeige": "29.11.2026",
+   "bestaetigt_art": "von Hand"
+  },
+  {
+   "name": "Qatar Airways",
+   "kategorie": "lang",
+   "trolley": {
+    "d": [
+     50,
+     37,
+     25
+    ],
+    "inc": true,
+    "kg": 7
+   },
+   "tasche": {
+    "u": true
+   },
+   "quelle": "https://www.qatarairways.com/tradeportal/en/bookingnticketing/Baggage-info.html",
+   "zuletzt_geprueft": "2026-12-10T10:33:33+01:00",
+   "pruef_status": "BLOCKIERT",
+   "zuletzt_bestaetigt": null,
+   "korrekturen": [],
+   "pruef_quelle": "https://www.qatarairways.com/tradeportal/en/bookingnticketing/Baggage-info.html",
+   "aktuell_bestaetigt": true,
+   "zuletzt_bestaetigt_anzeige": null,
+   "manuell_bestaetigt": "2026-11-29T12:00:00+01:00",
+   "manuell_von": "Recherche 29.11.2026 (pruefung.json, offizielle Seite oder Suchauszug der Airline Domain)",
+   "manuell_bestaetigt_anzeige": "29.11.2026",
+   "bestaetigt_art": "von Hand",
+   "pruef_art": "voll"
+  },
+  {
+   "name": "Royal Air Maroc",
+   "kategorie": "lang",
+   "trolley": {
+    "d": [
+     55,
+     40,
+     25
+    ],
+    "inc": true,
+    "kg": 10
+   },
+   "tasche": {
+    "u": true
+   },
+   "quelle": "https://www.royalairmaroc.com/us-en/carry-on-baggage",
+   "zuletzt_geprueft": "2026-12-10T13:15:12+01:00",
+   "pruef_status": "OK",
+   "zuletzt_bestaetigt": "2026-12-10T13:15:12+01:00",
+   "korrekturen": [],
+   "pruef_quelle": "https://www.royalairmaroc.com/us-en/carry-on-baggage",
+   "pruef_art": "schnell",
+   "aktuell_bestaetigt": true,
+   "zuletzt_bestaetigt_anzeige": "10.12.2026, 13:15 Uhr",
+   "manuell_bestaetigt": "2026-11-29T12:00:00+01:00",
+   "manuell_von": "Recherche 29.11.2026 (pruefung.json, offizielle Seite oder Suchauszug der Airline Domain)",
+   "manuell_bestaetigt_anzeige": "29.11.2026",
+   "bestaetigt_art": "automatisch"
+  },
+  {
+   "name": "Ryanair",
+   "kategorie": "billig",
+   "trolley": {
+    "d": [
+     55,
+     40,
+     20
+    ],
+    "inc": false,
+    "kg": 10,
+    "n": "nur mit Priority oder Plus Tarif"
+   },
+   "tasche": {
+    "d": [
+     40,
+     30,
+     20
+    ]
+   },
+   "quelle": "https://help.ryanair.com/hc/en-gb/articles/12888036565521-Ryanair-s-Bag-Policy",
+   "zuletzt_geprueft": "2026-12-10T12:11:57+01:00",
+   "pruef_status": "OK",
+   "zuletzt_bestaetigt": "2026-12-10T12:11:57+01:00",
+   "korrekturen": [],
+   "pruef_quelle": "https://help.ryanair.com/hc/en-gb/articles/12888036565521-Ryanair-s-Bag-Policy",
+   "pruef_art": "schnell",
+   "aktuell_bestaetigt": true,
+   "zuletzt_bestaetigt_anzeige": "10.12.2026, 12:11 Uhr",
+   "manuell_bestaetigt": "2026-11-29T12:00:00+01:00",
+   "manuell_von": "Recherche 29.11.2026 (pruefung.json, offizielle Seite oder Suchauszug der Airline Domain)",
+   "manuell_bestaetigt_anzeige": "29.11.2026",
+   "bestaetigt_art": "automatisch"
+  },
+  {
+   "name": "SAS",
+   "kategorie": "europa",
+   "trolley": {
+    "d": [
+     55,
+     40,
+     23
+    ],
+    "inc": false,
+    "kg": 8,
+    "n": "im Economy Light Tarif innerhalb Europas gegen Gebühr"
+   },
+   "tasche": {
+    "d": [
+     40,
+     30,
+     15
+    ]
+   },
+   "quelle": "https://www.flysas.com/en/travel-info/ticket-types/regular",
+   "zuletzt_geprueft": "2026-12-10T13:53:02+01:00",
+   "pruef_status": "OK",
+   "zuletzt_bestaetigt": "2026-12-10T13:53:02+01:00",
+   "korrekturen": [],
+   "pruef_quelle": "https://www.flysas.com/en/travel-info/ticket-types/regular",
+   "aktuell_bestaetigt": true,
+   "zuletzt_bestaetigt_anzeige": "10.12.2026, 13:53 Uhr",
+   "manuell_bestaetigt": "2026-11-29T12:00:00+01:00",
+   "manuell_von": "Recherche 29.11.2026 (pruefung.json, offizielle Seite oder Suchauszug der Airline Domain)",
+   "manuell_bestaetigt_anzeige": "29.11.2026",
+   "bestaetigt_art": "automatisch",
+   "pruef_art": "voll"
+  },
+  {
+   "name": "Singapore Airlines",
+   "kategorie": "lang",
+   "trolley": {
+    "s": 115,
+    "inc": true,
+    "kg": 7
+   },
+   "tasche": {
+    "u": true
+   },
+   "quelle": "https://www.singaporeair.com/en_UK/sg/travel-info/baggage/cabin-baggage/",
+   "zuletzt_geprueft": "2026-12-09T23:00:31+01:00",
+   "pruef_status": "BLOCKIERT",
+   "zuletzt_bestaetigt": null,
+   "korrekturen": [],
+   "pruef_quelle": "https://www.singaporeair.com/en_UK/sg/travel-info/baggage/cabin-baggage/",
+   "aktuell_bestaetigt": true,
+   "zuletzt_bestaetigt_anzeige": null,
+   "manuell_bestaetigt": "2026-11-29T12:00:00+01:00",
+   "manuell_von": "Recherche 29.11.2026 (pruefung.json, offizielle Seite oder Suchauszug der Airline Domain)",
+   "manuell_bestaetigt_anzeige": "29.11.2026",
+   "bestaetigt_art": "von Hand"
+  },
+  {
+   "name": "Smartwings",
+   "kategorie": "ferien",
+   "trolley": {
+    "d": [
+     55,
+     40,
+     23
+    ],
+    "inc": true,
+    "kg": 8
+   },
+   "tasche": {
+    "u": true
+   },
+   "quelle": "https://www.smartwings.com/en/travel-fares-and-classes",
+   "zuletzt_geprueft": "2026-12-10T10:33:46+01:00",
+   "pruef_status": "BLOCKIERT",
+   "zuletzt_bestaetigt": null,
+   "korrekturen": [],
+   "pruef_quelle": "https://www.smartwings.com/en/travel-fares-and-classes",
+   "aktuell_bestaetigt": true,
+   "zuletzt_bestaetigt_anzeige": null,
+   "manuell_bestaetigt": "2026-11-29T12:00:00+01:00",
+   "manuell_von": "Recherche 29.11.2026 (pruefung.json, offizielle Seite oder Suchauszug der Airline Domain)",
+   "manuell_bestaetigt_anzeige": "29.11.2026",
+   "bestaetigt_art": "von Hand",
+   "pruef_art": "voll"
+  },
+  {
+   "name": "South African Airways",
+   "kategorie": "lang",
+   "trolley": {
+    "d": [
+     56,
+     36,
+     23
+    ],
+    "inc": true,
+    "kg": 8
+   },
+   "tasche": {
+    "d": [
+     40,
+     30,
+     10
+    ]
+   },
+   "quelle": "https://flysaa.com/manage-fly/baggage/hand-baggage",
+   "zuletzt_geprueft": "2026-12-10T13:15:15+01:00",
+   "pruef_status": "OK",
+   "zuletzt_bestaetigt": "2026-12-10T13:15:15+01:00",
+   "korrekturen": [],
+   "pruef_quelle": "https://www.flysaa.com/manage-fly/baggage/hand-baggage",
+   "pruef_art": "schnell",
+   "aktuell_bestaetigt": true,
+   "zuletzt_bestaetigt_anzeige": "10.12.2026, 13:15 Uhr",
+   "manuell_bestaetigt": "2026-11-29T12:00:00+01:00",
+   "manuell_von": "Recherche 29.11.2026 (pruefung.json, offizielle Seite oder Suchauszug der Airline Domain)",
+   "manuell_bestaetigt_anzeige": "29.11.2026",
+   "bestaetigt_art": "automatisch"
+  },
+  {
+   "name": "SunExpress",
+   "kategorie": "ferien",
+   "trolley": {
+    "d": [
+     55,
+     40,
+     23
+    ],
+    "inc": false,
+    "kg": 8,
+    "n": "im SunLight Tarif nur kleine Tasche bis 4 kg"
+   },
+   "tasche": {
+    "d": [
+     40,
+     30,
+     20
+    ],
+    "kg": 4
+   },
+   "quelle": "https://www.sunexpress.com/de-de/information/gepaeckinformationen/handgepaeck",
+   "zuletzt_geprueft": "2026-12-10T13:53:14+01:00",
+   "pruef_status": "OK",
+   "zuletzt_bestaetigt": "2026-12-10T13:53:14+01:00",
+   "korrekturen": [],
+   "pruef_quelle": "https://www.sunexpress.com/de-de/information/gepaeckinformationen/handgepaeck",
+   "aktuell_bestaetigt": true,
+   "zuletzt_bestaetigt_anzeige": "10.12.2026, 13:53 Uhr",
+   "manuell_bestaetigt": "2026-11-29T12:00:00+01:00",
+   "manuell_von": "Recherche 29.11.2026 (pruefung.json, offizielle Seite oder Suchauszug der Airline Domain)",
+   "manuell_bestaetigt_anzeige": "29.11.2026",
+   "bestaetigt_art": "automatisch",
+   "pruef_art": "voll"
+  },
+  {
+   "name": "Swiss",
+   "kategorie": "europa",
+   "trolley": {
+    "d": [
+     55,
+     40,
+     23
+    ],
+    "inc": false,
+    "kg": 8,
+    "n": "im Economy Basic Tarif gegen Gebühr"
+   },
+   "tasche": {
+    "d": [
+     40,
+     30,
+     15
+    ]
+   },
+   "quelle": "https://www.brusselsairlines.com/gb/en/extra-services/baggage/terms-and-conditions-baggage-sale",
+   "zuletzt_geprueft": "2026-12-10T13:53:24+01:00",
+   "pruef_status": "TEILWEISE",
+   "zuletzt_bestaetigt": null,
+   "korrekturen": [],
+   "pruef_quelle": "https://www.brusselsairlines.com/gb/en/extra-services/baggage/terms-and-conditions-baggage-sale",
+   "aktuell_bestaetigt": true,
+   "zuletzt_bestaetigt_anzeige": null,
+   "manuell_bestaetigt": "2026-11-29T12:00:00+01:00",
+   "manuell_von": "Recherche 29.11.2026 (pruefung.json, offizielle Seite oder Suchauszug der Airline Domain)",
+   "manuell_bestaetigt_anzeige": "29.11.2026",
+   "bestaetigt_art": "von Hand",
+   "pruef_art": "voll"
+  },
+  {
+   "name": "TAP Air Portugal",
+   "kategorie": "europa",
+   "trolley": {
+    "d": [
+     55,
+     40,
+     25
+    ],
+    "inc": true,
+    "kg": 10
+   },
+   "tasche": {
+    "d": [
+     40,
+     30,
+     15
+    ],
+    "kg": 2
+   },
+   "quelle": "https://www.flytap.com/en-us/information/baggage/hand-baggage",
+   "zuletzt_geprueft": "2026-12-10T11:38:59+01:00",
+   "pruef_status": "OK",
+   "zuletzt_bestaetigt": "2026-12-10T11:38:59+01:00",
+   "korrekturen": [],
+   "pruef_quelle": "https://www.flytap.com/en-us/information/baggage/hand-baggage",
+   "pruef_art": "schnell",
+   "aktuell_bestaetigt": true,
+   "zuletzt_bestaetigt_anzeige": "10.12.2026, 11:38 Uhr",
+   "manuell_bestaetigt": "2026-11-29T12:00:00+01:00",
+   "manuell_von": "Recherche 29.11.2026 (pruefung.json, offizielle Seite oder Suchauszug der Airline Domain)",
+   "manuell_bestaetigt_anzeige": "29.11.2026",
+   "bestaetigt_art": "automatisch"
+  },
+  {
+   "name": "Thai Airways",
+   "kategorie": "lang",
+   "trolley": {
+    "inc": true,
+    "kg": 7,
+    "s": 115
+   },
+   "tasche": {
+    "u": true
+   },
+   "quelle": "https://www.thaiairways.com/it-it/content/baggage/carry-on-baggage/",
+   "zuletzt_geprueft": "2026-12-10T13:15:17+01:00",
+   "pruef_status": "OK",
+   "zuletzt_bestaetigt": "2026-12-10T13:15:17+01:00",
+   "korrekturen": [],
+   "pruef_quelle": "https://www.thaiairways.com/it-it/content/baggage/carry-on-baggage/",
+   "pruef_art": "schnell",
+   "aktuell_bestaetigt": true,
+   "zuletzt_bestaetigt_anzeige": "10.12.2026, 13:15 Uhr",
+   "manuell_bestaetigt": "2026-11-29T12:00:00+01:00",
+   "manuell_von": "Recherche 29.11.2026 (pruefung.json, offizielle Seite oder Suchauszug der Airline Domain)",
+   "manuell_bestaetigt_anzeige": "29.11.2026",
+   "bestaetigt_art": "automatisch"
+  },
+  {
+   "name": "Transavia",
+   "kategorie": "billig",
+   "trolley": {
+    "d": [
+     55,
+     40,
+     25
+    ],
+    "inc": false,
+    "kg": 10,
+    "kgT": true,
+    "n": "gegen Aufpreis"
+   },
+   "tasche": {
+    "d": [
+     40,
+     30,
+     20
+    ]
+   },
+   "quelle": "https://www.transavia.com/help/en-eu/baggage/cabin-baggage/cabin-bag-fees",
+   "zuletzt_geprueft": "2026-12-10T13:20:53+01:00",
+   "pruef_status": "TEILWEISE",
+   "zuletzt_bestaetigt": null,
+   "korrekturen": [],
+   "pruef_quelle": "https://www.transavia.com/help/en-eu/baggage/cabin-baggage/cabin-bag-fees",
+   "aktuell_bestaetigt": true,
+   "zuletzt_bestaetigt_anzeige": null,
+   "manuell_bestaetigt": "2026-11-29T12:00:00+01:00",
+   "manuell_von": "Recherche 29.11.2026 (pruefung.json, offizielle Seite oder Suchauszug der Airline Domain)",
+   "manuell_bestaetigt_anzeige": "29.11.2026",
+   "bestaetigt_art": "von Hand",
+   "pruef_art": "voll"
+  },
+  {
+   "name": "TUI fly",
+   "kategorie": "ferien",
+   "trolley": {
+    "d": [
+     55,
+     40,
+     20
+    ],
+    "inc": false,
+    "kg": 10,
+    "n": "nur gebucht mit Priority Boarding"
+   },
+   "tasche": {
+    "u": true
+   },
+   "quelle": "https://www.tuifly.com/de/faqs",
+   "zuletzt_geprueft": "2026-12-10T13:15:20+01:00",
+   "pruef_status": "OK",
+   "zuletzt_bestaetigt": "2026-12-10T13:15:20+01:00",
+   "korrekturen": [],
+   "pruef_quelle": "https://www.tuifly.com/de/faqs",
+   "pruef_art": "schnell",
+   "aktuell_bestaetigt": true,
+   "zuletzt_bestaetigt_anzeige": "10.12.2026, 13:15 Uhr",
+   "manuell_bestaetigt_anzeige": null,
+   "bestaetigt_art": "automatisch"
+  },
+  {
+   "name": "Tunisair",
+   "kategorie": "ferien",
+   "trolley": {
+    "d": [
+     55,
+     40,
+     20
+    ],
+    "inc": true,
+    "kg": 8
+   },
+   "tasche": {
+    "u": true
+   },
+   "quelle": "https://www.tunisair.com/fr/guide-utilisateur/preparez-vos-bagages",
+   "zuletzt_geprueft": "2026-12-10T13:15:22+01:00",
+   "pruef_status": "OK",
+   "zuletzt_bestaetigt": "2026-12-10T13:15:22+01:00",
+   "korrekturen": [],
+   "pruef_quelle": "https://www.tunisair.com/fr/guide-utilisateur/preparez-vos-bagages",
+   "pruef_art": "schnell",
+   "aktuell_bestaetigt": true,
+   "zuletzt_bestaetigt_anzeige": "10.12.2026, 13:15 Uhr",
+   "manuell_bestaetigt": "2026-11-29T12:00:00+01:00",
+   "manuell_von": "Recherche 29.11.2026 (pruefung.json, offizielle Seite oder Suchauszug der Airline Domain)",
+   "manuell_bestaetigt_anzeige": "29.11.2026",
+   "bestaetigt_art": "automatisch"
+  },
+  {
+   "name": "Turkish Airlines",
+   "kategorie": "europa",
+   "trolley": {
+    "d": [
+     55,
+     40,
+     23
+    ],
+    "inc": true,
+    "kg": 8
+   },
+   "tasche": {
+    "d": [
+     40,
+     30,
+     15
+    ],
+    "kg": 4
+   },
+   "quelle": "https://www.turkishairlines.com/en-int/any-questions/carry-on-baggage/",
+   "zuletzt_geprueft": "2026-12-09T18:51:25+01:00",
+   "pruef_status": "BLOCKIERT",
+   "zuletzt_bestaetigt": null,
+   "korrekturen": [],
+   "pruef_quelle": "https://www.turkishairlines.com/en-int/any-questions/carry-on-baggage/",
+   "aktuell_bestaetigt": true,
+   "zuletzt_bestaetigt_anzeige": null,
+   "manuell_bestaetigt": "2026-11-29T12:00:00+01:00",
+   "manuell_von": "Recherche 29.11.2026 (pruefung.json, offizielle Seite oder Suchauszug der Airline Domain)",
+   "manuell_bestaetigt_anzeige": "29.11.2026",
+   "bestaetigt_art": "von Hand"
+  },
+  {
+   "name": "Vietnam Airlines",
+   "kategorie": "lang",
+   "trolley": {
+    "d": [
+     56,
+     36,
+     23
+    ],
+    "inc": true,
+    "kg": 12,
+    "kgT": true
+   },
+   "tasche": {
+    "d": [
+     40,
+     30,
+     15
+    ]
+   },
+   "quelle": "https://www.vietnamairlines.com/go/en/help-desk/common-topics/Baggage/hand-baggage-regulations",
+   "zuletzt_geprueft": "2026-12-10T13:15:26+01:00",
+   "pruef_status": "OK",
+   "zuletzt_bestaetigt": "2026-12-10T13:15:26+01:00",
+   "korrekturen": [],
+   "pruef_quelle": "https://www.vietnamairlines.com/go/en/help-desk/common-topics/Baggage/hand-baggage-regulations",
+   "pruef_art": "schnell",
+   "aktuell_bestaetigt": true,
+   "zuletzt_bestaetigt_anzeige": "10.12.2026, 13:15 Uhr",
+   "manuell_bestaetigt": "2026-11-29T12:00:00+01:00",
+   "manuell_von": "Recherche 29.11.2026 (pruefung.json, offizielle Seite oder Suchauszug der Airline Domain)",
+   "manuell_bestaetigt_anzeige": "29.11.2026",
+   "bestaetigt_art": "automatisch"
+  },
+  {
+   "name": "Vueling",
+   "kategorie": "billig",
+   "trolley": {
+    "d": [
+     55,
+     40,
+     20
+    ],
+    "inc": false,
+    "kg": null,
+    "n": "je nach Tarif, bitte Buchung prüfen",
+    "ku": true
+   },
+   "tasche": {
+    "d": [
+     40,
+     30,
+     20
+    ]
+   },
+   "quelle": "https://help.vueling.com/hc/es/articles/19798835176081-Equipaje-de-mano-Maletas-de-mano",
+   "zuletzt_geprueft": "2026-12-10T13:21:19+01:00",
+   "pruef_status": "OK",
+   "zuletzt_bestaetigt": "2026-12-10T13:21:19+01:00",
+   "korrekturen": [],
+   "pruef_quelle": "https://help.vueling.com/hc/es/articles/19798835176081-Equipaje-de-mano-Maletas-de-mano",
+   "pruef_art": "voll",
+   "aktuell_bestaetigt": true,
+   "zuletzt_bestaetigt_anzeige": "10.12.2026, 13:21 Uhr",
+   "manuell_bestaetigt_anzeige": null,
+   "bestaetigt_art": "automatisch"
+  },
+  {
+   "name": "Wizz Air",
+   "kategorie": "billig",
+   "trolley": {
+    "d": [
+     55,
+     40,
+     23
+    ],
+    "inc": false,
+    "kg": 10,
+    "n": "nur mit Priority"
+   },
+   "tasche": {
+    "d": [
+     40,
+     30,
+     20
+    ],
+    "kg": 10
+   },
+   "quelle": "https://www.wizzair.com/en-gb/help-centre/booking-information-and-services/baggage/baggage-allowance/cabin-baggage",
+   "zuletzt_geprueft": "2026-12-10T13:15:28+01:00",
+   "pruef_status": "OK",
+   "zuletzt_bestaetigt": "2026-12-10T13:15:28+01:00",
+   "korrekturen": [],
+   "pruef_quelle": "https://www.wizzair.com/en-gb/help-centre/booking-information-and-services/baggage/baggage-allowance/cabin-baggage",
+   "pruef_art": "schnell",
+   "aktuell_bestaetigt": true,
+   "zuletzt_bestaetigt_anzeige": "10.12.2026, 13:15 Uhr",
+   "manuell_bestaetigt": "2026-11-29T12:00:00+01:00",
+   "manuell_von": "Recherche 29.11.2026 (pruefung.json, offizielle Seite oder Suchauszug der Airline Domain)",
+   "manuell_bestaetigt_anzeige": "29.11.2026",
+   "bestaetigt_art": "automatisch"
+  }
+ ],
+ "aktualisiert": "2026-12-10T14:55:01+01:00",
+ "zuletzt_geprueft_gesamt": "2026-12-10T13:53:24+01:00",
+ "stand_anzeige": "10.12.2026, 13:53 Uhr",
+ "unsicher_anzahl": 1
+}

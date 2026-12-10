@@ -1,0 +1,13 @@
+# Zwischenspeicher und Rohdaten (nicht ins Repo)
+__pycache__/
+*.pyc
+*.tmp
+.handgepaeck.lock
+site/
+tools/*/roh/
+tools/*/robots_cache.json
+tools/*/verlauf.log
+tools/*/meldungen.log
+tools/*/berichte/*
+!tools/*/berichte/handgepaeck_LETZTER.md
+.DS_Store

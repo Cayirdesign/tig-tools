@@ -1,0 +1,10 @@
+{
+ "min_intervall_std": 1,
+ "max_airlines_pro_lauf": 8,
+ "auto_korrektur": false,
+ "zweite_lesung_min_abstand_min": 50,
+ "veroeffentlichen": true,
+ "takt_hinweis": "GitHub Actions alle 30 Min (Minute 7 und 37). Schnellpruefung ohne Browser fuer alle lesbaren Airlines je Lauf, Browser Pruefung hoechstens 8 Airlines je Lauf, je Airline hoechstens 1x pro Stunde, nach Schnell OK erst nach 6 Std.",
+ "zweite_lesung_alarm": true,
+ "hinweis": "GitHub Fassung: keine automatische Korrektur. Zwei gleiche abweichende Lesungen im Abstand von mindestens 50 Minuten loesen einen Alarm aus (Issue + optional ntfy), die Daten bleiben unveraendert, bis ein Mensch korrigiert."
+}

@@ -1,0 +1,3 @@
+{"zeit": "2026-12-10T04:06:17+01:00", "art": "system", "airline": null, "text": "Start Aenderungsprotokoll. Handpruefung vom 29.11.2026 (Checker Recherche) fuer 52 Airlines uebernommen, gilt bis 30.12.2026."}
+{"zeit": "2026-12-10T04:06:17+01:00", "art": "alarm", "airline": "EL AL", "text": "unsicher: Airline Seite blockt automatische Abrufe, Handpruefung fehlt. Wird im Checker mit 'zuletzt bestaetigt am' angezeigt, nicht geraten. Bitte von Hand pruefen."}
+{"zeit": "2026-12-10T11:07:55+01:00", "art": "status", "airline": "Brussels Airlines", "text": "TEILWEISE -> BLOCKIERT (Bot Schutz oder HTTP 403)", "quelle": "https://www.brusselsairlines.com/gb/en/extra-services/baggage/terms-and-conditions-baggage-sale"}

@@ -1,0 +1,664 @@
+<!-- Handgepäck Checker, Einbau Snippet für das CMS von tigreisen.de (Datenstand 29.11.2026, Fassung 30.11.2026 c).
+     In ein HTML Element der Seite /handgepaeck-checker einfügen, genau wie beim Brückentage Planer.
+     Titel, Beschreibung und Canonical bitte im SEO Bereich des CMS setzen (siehe EINBAU_ANLEITUNG). -->
+<script>(function(){if(document.getElementById('tighg-ld-1'))return;var s=document.createElement('script');s.type='application/ld+json';s.id='tighg-ld-1';s.text=JSON.stringify({"@context": "https://schema.org", "@type": "WebApplication", "name": "Handgepäck Checker", "url": "https://tigreisen.de/handgepaeck-checker", "applicationCategory": "TravelApplication", "operatingSystem": "Web", "inLanguage": "de", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "provider": {"@type": "TravelAgency", "name": "T.I.G. Reisecenter Düsseldorf", "url": "https://tigreisen.de/", "telephone": "+49 211 9446300", "address": {"@type": "PostalAddress", "streetAddress": "Münsterstr. 125", "postalCode": "40476", "addressLocality": "Düsseldorf", "addressCountry": "DE"}}});document.head.appendChild(s);})();</script>
+<script>(function(){if(document.getElementById('tighg-ld-2'))return;var s=document.createElement('script');s.type='application/ld+json';s.id='tighg-ld-2';s.text=JSON.stringify({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Wie groß darf Handgepäck sein?", "acceptedAnswer": {"@type": "Answer", "text": "Bei den meisten europäischen Airlines sind 55 x 40 x 23 cm für den Kabinentrolley üblich, dazu eine kleine Tasche von etwa 40 x 30 x 15 cm. Billigflieger wie Ryanair, Wizz Air und Transavia erlauben im günstigsten Tarif nur eine kleine Tasche von 40 x 30 x 20 cm."}}, {"@type": "Question", "name": "Zählen Rollen und Griffe zu den Handgepäck Maßen?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Die Airlines messen immer die Außenmaße inklusive Rollen, Griffen und Seitentaschen. Messen Sie deshalb den gepackten Koffer und nicht die Herstellerangabe des Innenraums."}}, {"@type": "Question", "name": "Welcher Handgepäck Koffer passt bei fast allen Airlines?", "acceptedAnswer": {"@type": "Answer", "text": "Ein Trolley mit 55 x 35 x 20 cm passt bei fast allen Airlines in unserer Übersicht, sofern der Tarif einen Kabinentrolley enthält. Wer nur die kostenlose kleine Tasche nutzen will, sollte 40 x 30 x 15 cm nicht überschreiten."}}, {"@type": "Question", "name": "Was passiert, wenn mein Handgepäck zu groß ist?", "acceptedAnswer": {"@type": "Answer", "text": "Am Gate wird zu großes Handgepäck meist in den Frachtraum gegeben. Bei Billigfliegern kostet das oft deutlich mehr als eine vorher gebuchte Gepäckoption. Prüfen Sie die Maße deshalb vor der Buchung."}}]});document.head.appendChild(s);})();</script>
+<style>
+#tighg{--navy:#1B6E8C;--blue:#2596BE;--sky:#EEF6FA;--line:#E2E2E2;--text:#545454;--ink:#333;--muted:#6B6B6B;--gold:#FFA500;--ok:#1E8E5A;--okbg:#E8F6EE;--warn:#B26B00;--warnbg:#FFF4E0;--no:#C0392B;--nobg:#FCEDEB;--radius:8px;
+  font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--text);font-size:16px;line-height:1.55;background:#fff}
+#tighg *{box-sizing:border-box}
+#tighg h1,#tighg h2,#tighg h3{color:var(--ink);line-height:1.25;text-transform:none;letter-spacing:normal;margin:0 0 .5em}
+#tighg a{color:var(--navy)}
+#tighg .quellen li{break-inside:avoid;margin:0 0 4px}@media(max-width:700px){#tighg .quellen{columns:1!important}}
+#tighg .wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+#tighg .hero{background:linear-gradient(135deg,#1B6E8C 0%,#2596BE 100%);color:#fff;padding:44px 0 90px}
+#tighg .hero h1{color:#fff;font-size:clamp(28px,4.2vw,44px);margin-bottom:12px}
+#tighg .hero p{max-width:720px;font-size:18px;opacity:.95;margin:0}
+#tighg .eyebrow{display:inline-block;background:rgba(255,255,255,.16);border-radius:99px;padding:4px 12px;font-size:13px;margin-bottom:14px}
+#tighg .app{display:grid;grid-template-columns:360px 1fr;gap:24px;margin-top:-60px;align-items:start}
+#tighg .card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:0 8px 30px rgba(27,110,140,.10);padding:22px}
+#tighg .side{position:sticky;top:16px}
+#tighg label{display:block;font-weight:600;color:var(--ink);font-size:14px;margin:0 0 6px}
+#tighg .seg{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;margin-bottom:18px}
+#tighg .seg button{border:0;background:#fff;padding:12px 8px;font:inherit;font-size:14px;cursor:pointer;color:var(--ink)}
+#tighg .seg button[aria-pressed="true"]{background:var(--navy);color:#fff;font-weight:600}
+#tighg .dims{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:6px}
+#tighg .field{position:relative}
+#tighg .field input{width:100%;border:1px solid #C9D6DC;border-radius:var(--radius);padding:12px 34px 12px 12px;font:inherit;font-size:18px;color:var(--ink);background:#fff;-moz-appearance:textfield}
+#tighg .field input:focus{outline:2px solid var(--blue);border-color:var(--blue)}
+#tighg .field span{position:absolute;right:10px;top:50%;transform:translateY(-50%);color:var(--muted);font-size:13px;pointer-events:none}
+#tighg .field small{display:block;text-align:center;color:var(--muted);font-size:12px;margin-top:3px}
+#tighg .hint{font-size:13px;color:var(--muted);margin:4px 0 16px}
+#tighg .presets{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 18px}
+#tighg .chip{border:1px solid #C9D6DC;background:#fff;border-radius:99px;padding:6px 11px;font:inherit;font-size:13px;cursor:pointer;color:var(--ink)}
+#tighg .chip:hover,#tighg .chip.on{border-color:var(--navy);background:var(--sky)}
+#tighg .btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;border-radius:var(--radius);padding:11px 16px;font:inherit;font-size:15px;font-weight:600;cursor:pointer;text-decoration:none;border:1px solid var(--navy)}
+#tighg .btn-primary{background:var(--navy);color:#fff}
+#tighg .btn-primary:hover{background:#155A73}
+#tighg .btn-outline{background:#fff;color:var(--navy)}
+#tighg .btn-sm{padding:7px 11px;font-size:13px}
+#tighg .row{display:flex;flex-wrap:wrap;gap:8px}
+#tighg .summary{display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:center;margin-bottom:16px}
+#tighg .ring{width:110px;height:110px;border-radius:50%;display:grid;place-items:center;background:conic-gradient(var(--ok) calc(var(--p)*1%),#E6EEF1 0)}
+#tighg .ring div{width:84px;height:84px;border-radius:50%;background:#fff;display:grid;place-items:center;text-align:center;line-height:1.1}
+#tighg .ring b{font-size:26px;color:var(--ink)}
+#tighg .ring small{font-size:11px;color:var(--muted)}
+#tighg .summary h2{font-size:22px;margin-bottom:4px}
+#tighg .counts{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+#tighg .pill{border-radius:99px;padding:4px 10px;font-size:13px;font-weight:600}
+#tighg .p-ok{background:var(--okbg);color:var(--ok)}#tighg .p-warn{background:var(--warnbg);color:var(--warn)}#tighg .p-no{background:var(--nobg);color:var(--no)}
+#tighg .tip{background:var(--sky);border-left:4px solid var(--blue);border-radius:6px;padding:12px 14px;margin:0 0 16px;font-size:15px}
+#tighg .tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:12px}
+#tighg .tools input[type=search]{flex:1 1 200px;border:1px solid #C9D6DC;border-radius:var(--radius);padding:9px 12px;font:inherit;font-size:15px}
+#tighg .tools select{border:1px solid #C9D6DC;border-radius:var(--radius);padding:9px 10px;font:inherit;font-size:14px;background:#fff}
+#tighg .list{display:grid;gap:8px}
+#tighg .al{border:1px solid var(--line);border-radius:var(--radius);display:grid;grid-template-columns:8px 1fr auto;overflow:hidden;background:#fff}
+#tighg .al .bar{background:var(--line)}
+#tighg .al.ok .bar{background:var(--ok)}#tighg .al.warn .bar{background:var(--gold)}#tighg .al.no .bar{background:var(--no)}
+#tighg .al .main{padding:11px 14px;min-width:0}
+#tighg .al .nm{font-weight:700;color:var(--ink);font-size:16px}
+#tighg .al .cat{font-size:12px;color:var(--muted);margin-left:6px;font-weight:400}
+#tighg .al .why{font-size:14px;margin-top:2px}
+#tighg .al .rule{font-size:13px;color:var(--muted);margin-top:4px}
+#tighg .al .st{padding:11px 14px;font-weight:700;font-size:14px;white-space:nowrap;align-self:center}
+#tighg .al.ok .st{color:var(--ok)}#tighg .al.warn .st{color:var(--warn)}#tighg .al.no .st{color:var(--no)}
+#tighg .viz{display:flex;gap:4px;margin-top:6px;flex-wrap:wrap}
+#tighg .viz i{font-style:normal;font-size:12px;border-radius:4px;padding:1px 6px;background:#F2F5F6;color:var(--ink)}
+#tighg .viz i.over{background:var(--nobg);color:var(--no);font-weight:700}
+#tighg .empty{padding:20px;text-align:center;color:var(--muted)}
+#tighg section.txt{max-width:820px;margin:48px auto 0}
+#tighg section.txt h2{font-size:26px;margin-top:8px}
+#tighg details{border:1px solid var(--line);border-radius:var(--radius);padding:12px 16px;margin-bottom:8px}
+#tighg summary{cursor:pointer;font-weight:600;color:var(--ink)}
+#tighg table.cmp{width:100%;border-collapse:collapse;font-size:14px}
+#tighg table.cmp th,#tighg table.cmp td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:left;vertical-align:top}
+#tighg table.cmp th{background:var(--sky);color:var(--ink);position:sticky;top:0}
+#tighg .tablewrap{max-height:520px;overflow:auto;border:1px solid var(--line);border-radius:var(--radius)}
+#tighg .cta{background:var(--navy);color:#fff;border-radius:var(--radius);padding:26px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;margin:40px auto 0;max-width:1120px}
+#tighg .cta h2{color:#fff;font-size:22px;margin:0 0 4px}
+#tighg .cta .btn-light{background:#fff;color:var(--navy);border-color:#fff}
+#tighg .cta .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.7)}
+#tighg .embed{background:#F7FAFB;border:1px dashed #B9CBD3;border-radius:var(--radius);padding:16px;margin-top:12px}
+#tighg .embed code{display:block;white-space:pre-wrap;word-break:break-all;font-size:12px;background:#fff;border:1px solid var(--line);border-radius:6px;padding:10px;margin:8px 0}
+#tighg footer.ft{margin:40px 0 0;padding:18px 0;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+#tighg footer.ft .wrap{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between}
+#tighg .toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 16px;border-radius:8px;font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:9}
+#tighg .toast.on{opacity:1}
+#tighg.embedded .hero,#tighg.embedded section.txt,#tighg.embedded .cta,#tighg.embedded .shareRow{display:none}
+#tighg.embedded .app{margin-top:12px}
+#tighg .mini{display:none}
+#tighg .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media (max-width:900px){
+  #tighg .app{grid-template-columns:1fr;margin-top:-56px}
+  #tighg .side{position:static}
+  #tighg .mini{display:flex;justify-content:space-between;align-items:center;gap:10px;background:var(--navy);color:#fff;text-decoration:none;border-radius:var(--radius);padding:12px 14px;margin:0 0 14px;font-weight:600}
+  #tighg .mini span{font-weight:400;font-size:14px;opacity:.9;white-space:nowrap}
+  #tighg .hero{padding:30px 0 76px}
+  #tighg .hero p{font-size:16px}
+}
+@media (max-width:520px){
+  #tighg .wrap{padding:0 12px}
+  #tighg .card{padding:16px}
+  #tighg .summary{grid-template-columns:1fr;justify-items:start}
+  #tighg .ring{width:92px;height:92px}#tighg .ring div{width:70px;height:70px}
+  #tighg .al{grid-template-columns:6px 1fr}
+  #tighg .al .st{grid-column:2;padding:0 14px 10px;white-space:normal}
+  #tighg .field input{font-size:17px;padding-right:28px}
+}
+@media print{#tighg .side,#tighg .tools,#tighg .cta,#tighg section.txt,#tighg .hero{display:none}#tighg .app{display:block;margin:0}}
+/* Feinschliff 30.11.2026: Bewegung, FAQ, Maßanzeige. Alles hängt an #tighg, Keyframes mit Präfix tighg */
+#tighg{--e-out:cubic-bezier(.22,1,.36,1);--e-io:cubic-bezier(.76,0,.24,1)}
+#tighg ::selection{background:#CFE6F0;color:var(--ink)}
+#tighg .hero .eyebrow{animation:tighg-up .8s var(--e-out) both}
+#tighg .hero h1{animation:tighg-upt .9s var(--e-out) both}
+#tighg .hero p{animation:tighg-up .9s .12s var(--e-out) both}
+#tighg .app{animation:tighg-upt .9s .1s var(--e-out) both}
+@keyframes tighg-up{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@keyframes tighg-upt{from{transform:translateY(18px)}to{transform:none}}
+/* Umschalter mit gleitender Fläche */
+#tighg .seg{position:relative;isolation:isolate}
+#tighg .seg::before{content:"";position:absolute;top:0;bottom:0;left:0;width:50%;background:var(--navy);transition:transform .42s var(--e-out);z-index:0}
+#tighg .seg[data-m="s"]::before{transform:translateX(100%)}
+#tighg .seg button{position:relative;z-index:1;background:transparent;transition:color .3s var(--e-out),transform .12s var(--e-out)}
+#tighg .seg button[aria-pressed="true"]{background:transparent;color:#fff}
+#tighg .field input{transition:border-color .2s var(--e-out),box-shadow .2s var(--e-out)}
+#tighg .field input:focus{box-shadow:0 0 0 4px rgba(37,150,190,.15)}
+/* Maßanzeige: Koffer füllt sich, Balken wachsen */
+#tighg .hg-gauge{display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;align-items:center;margin:0 0 18px;padding:12px;border:1px solid var(--line);border-radius:var(--radius);background:#F7FAFB}
+#tighg .hg-gauge svg{display:block;width:44px;height:64px;overflow:visible}
+#tighg .hg-g-fill{fill:var(--ok);transform-box:fill-box;transform-origin:50% 100%;transform:scaleY(0);transition:transform .8s var(--e-out),fill .3s}
+#tighg .hg-gauge.hg-over .hg-g-fill{fill:var(--no)}
+#tighg .hg-g-rows{display:grid;gap:6px;min-width:0}
+#tighg .hg-g-row{display:grid;grid-template-columns:58px minmax(0,1fr) 62px;gap:8px;align-items:center;font-size:12px;color:var(--muted);line-height:1.3}
+#tighg .hg-g-track{position:relative;height:8px;border-radius:99px;background:#E1EAEE}
+#tighg .hg-g-bar{position:absolute;top:0;left:0;bottom:0;width:100%;border-radius:99px;background:var(--ok);transform-origin:0 50%;transform:scaleX(0);transition:transform .8s var(--e-out),background-color .3s}
+#tighg .hg-g-row.hg-over .hg-g-bar{background:var(--no)}
+#tighg .hg-g-mark{position:absolute;top:-4px;bottom:-4px;left:80%;width:2px;margin-left:-1px;border-radius:2px;background:var(--ink);opacity:.5}
+#tighg .hg-g-row em{font-style:normal;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--ink)}
+#tighg .hg-g-row.hg-over em{color:var(--no);font-weight:700}
+#tighg .hg-g-cap{grid-column:1/-1;margin:2px 0 0;font-size:12px;color:var(--muted);line-height:1.4;min-height:2.8em}
+/* Ergebnis: Karte springt rein, Zähler, Häkchen */
+#tighg .summary.hg-pop{animation:tighg-pop .55s var(--e-out)}
+@keyframes tighg-pop{from{opacity:.35;transform:translateY(10px) scale(.97)}to{opacity:1;transform:none}}
+#tighg .ring b,#tighg .pill b{font-variant-numeric:tabular-nums}
+#tighg .pill b{font-weight:inherit}
+#tighg .pill b,#tighg .ring b{display:inline-block;min-width:2ch;text-align:center}
+#tighg .al.hg-in{animation:tighg-row .5s var(--d,0ms) var(--e-out) both}
+@keyframes tighg-row{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+#tighg .al .st{display:flex;align-items:center;gap:6px}
+#tighg .hg-ico{flex:0 0 18px;width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+#tighg .hg-ico path{stroke-dasharray:30;stroke-dashoffset:0}
+#tighg .al.hg-in .hg-ico{animation:tighg-ico .45s calc(var(--d,0ms) + 120ms) var(--e-out) both}
+#tighg .al.hg-in .hg-ico path{animation:tighg-draw .5s calc(var(--d,0ms) + 220ms) var(--e-out) both}
+@keyframes tighg-ico{from{opacity:0;transform:scale(.4)}to{opacity:1;transform:none}}
+@keyframes tighg-draw{from{stroke-dashoffset:30}to{stroke-dashoffset:0}}
+#tighg .al.hg-rv{opacity:0;transform:translateY(14px);transition:opacity .5s var(--e-out),transform .5s var(--e-out)}
+#tighg .al.hg-rv.hg-in2{opacity:1;transform:none}
+#tighg .tip:not([hidden]){animation:tighg-up .5s var(--e-out) both}
+/* Sprungknopf am Handy (statt Link mit Raute) */
+#tighg button,#tighg input,#tighg select{text-transform:none;letter-spacing:normal}
+#tighg details,#tighg summary{background:transparent}
+#tighg .seg button{border-radius:0;box-shadow:none}
+#tighg button.mini{width:100%;border:0;font:inherit;font-weight:600;text-align:left;cursor:pointer;transition:transform .12s var(--e-out)}
+#tighg #ergebnis{scroll-margin-top:90px}
+/* Knöpfe und Hover */
+#tighg .btn{position:relative;overflow:hidden;transition:transform .2s var(--e-out),background-color .2s var(--e-out),box-shadow .25s var(--e-out)}
+#tighg .btn-primary::after,#tighg .btn-light::after{content:"";position:absolute;top:0;bottom:0;left:0;width:60%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.45),transparent);transform:translateX(-120%);pointer-events:none}
+#tighg .btn-primary::after{background:linear-gradient(100deg,transparent,rgba(255,255,255,.22),transparent)}
+#tighg .chip{transition:transform .2s var(--e-out),border-color .2s var(--e-out),background-color .2s var(--e-out)}
+#tighg .btn:active,#tighg .chip:active,#tighg .seg button:active,#tighg button.mini:active{transform:scale(.97);transition-duration:.1s}
+#tighg .toast{transform:translate(-50%,10px);transition:opacity .25s var(--e-out),transform .3s var(--e-out)}
+#tighg .toast.on{transform:translate(-50%,0)}
+@media (hover:hover){
+  #tighg .al{transition:transform .3s var(--e-out),box-shadow .3s var(--e-out)}
+  #tighg .al:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(27,110,140,.12)}
+  #tighg .chip:hover{transform:translateY(-1px)}
+  #tighg .btn:hover{transform:translateY(-1px);box-shadow:0 6px 16px rgba(27,110,140,.18)}
+  #tighg .btn-primary:hover::after,#tighg .btn-light:hover::after{transform:translateX(220%);transition:transform .8s var(--e-out)}
+  #tighg table.cmp tbody tr td{transition:background-color .2s var(--e-out)}
+  #tighg table.cmp tbody tr:hover td{background:#F4F9FB}
+  #tighg .quellen a{transition:color .2s var(--e-out)}
+  #tighg .quellen a:hover{color:var(--blue)}
+}
+/* Einblenden beim Scrollen (nur mit JS, Klasse rv setzt das Skript) */
+#tighg .hg-rv{opacity:0;transform:translateY(24px);transition:opacity .75s var(--e-out),transform .75s var(--e-out)}
+#tighg .hg-rv.hg-in{opacity:1;transform:none}
+/* Feinschliff 2: FAQ und Quellen als weiche Karten (Stil wie Zimmerli FAQ). Höhe per grid rows, 360 ms */
+#tighg{--e-soft:cubic-bezier(.4,0,.2,1);--cline:#E3EAEE;--sh1:0 1px 2px rgba(16,42,56,.04),0 4px 14px rgba(27,110,140,.05);--sh2:0 2px 4px rgba(16,42,56,.04),0 12px 30px rgba(27,110,140,.11)}
+#tighg .hg-faq{display:grid;gap:10px;margin:0 0 8px;border:0}
+#tighg .hg-faq-i,#tighg .hg-src{background:#fff;border:1px solid var(--cline);border-radius:16px;box-shadow:var(--sh1);transition:border-color .3s var(--e-soft),box-shadow .3s var(--e-soft),background-color .3s var(--e-soft)}
+#tighg .hg-faq-i.hg-rv,#tighg .hg-src.hg-rv{transition:opacity .75s var(--e-out),transform .75s var(--e-out),border-color .3s var(--e-soft),box-shadow .3s var(--e-soft),background-color .3s var(--e-soft)}
+#tighg .hg-faq-i.hg-open,#tighg .hg-src.hg-open{background:#F6FAFC;border-color:rgba(37,150,190,.38);box-shadow:var(--sh2)}
+#tighg .hg-src{margin:14px 0 0}
+#tighg .hg-faq-h{margin:0;font-size:inherit;line-height:inherit;font-weight:inherit}
+#tighg .hg-faq-q,#tighg .hg-src-q{display:flex;width:100%;align-items:center;justify-content:space-between;gap:18px;margin:0;padding:18px 18px 18px 22px;border:0;border-radius:16px;background:transparent;box-shadow:none;font:inherit;font-size:17px;font-weight:600;line-height:1.4;letter-spacing:-.005em;text-align:left;text-transform:none;color:var(--ink);cursor:pointer;-webkit-tap-highlight-color:transparent;transition:color .25s var(--e-soft)}
+#tighg .hg-src-q{font-size:16px}
+#tighg .hg-src-q small{font-weight:400;color:var(--muted);font-size:14px}
+#tighg .hg-faq-q:hover,#tighg .hg-faq-q:focus,#tighg .hg-faq-q:active,#tighg .hg-src-q:hover,#tighg .hg-src-q:focus,#tighg .hg-src-q:active{background:transparent;color:var(--navy);box-shadow:none}
+#tighg .hg-faq-q:focus-visible,#tighg .hg-src-q:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+#tighg .hg-faq-i.hg-open .hg-faq-q,#tighg .hg-src.hg-open .hg-src-q{color:var(--navy)}
+#tighg .hg-faq-ar{flex:0 0 36px;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:var(--sky);color:var(--navy);transition:background-color .3s var(--e-soft),color .3s var(--e-soft),box-shadow .3s var(--e-soft),transform .3s var(--e-soft)}
+#tighg .hg-faq-ar svg{display:block;width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;transition:transform .36s var(--e-soft)}
+#tighg .hg-faq-i.hg-open .hg-faq-ar,#tighg .hg-src.hg-open .hg-faq-ar{background:var(--navy);color:#fff;box-shadow:0 4px 12px rgba(27,110,140,.28)}
+#tighg .hg-faq-i.hg-open .hg-faq-ar svg,#tighg .hg-src.hg-open .hg-faq-ar svg{transform:rotate(180deg)}
+@media (hover:hover){
+  #tighg .hg-faq-i:hover,#tighg .hg-src:hover{border-color:#C9DDE6;box-shadow:var(--sh2)}
+  #tighg .hg-faq-q:hover .hg-faq-ar,#tighg .hg-src-q:hover .hg-faq-ar{background:#DCEEF5;transform:scale(1.06)}
+  #tighg .hg-faq-i.hg-open .hg-faq-q:hover .hg-faq-ar,#tighg .hg-src.hg-open .hg-src-q:hover .hg-faq-ar{background:#155A73}
+}
+#tighg .hg-faq-a{display:grid;grid-template-rows:1fr}
+#tighg .hg-faq-in{min-height:0;overflow:hidden}
+#tighg .hg-faq-in p{margin:0;padding:0 22px 20px;max-width:70ch;font-size:15.5px;line-height:1.65;color:var(--text)}
+#tighg .hg-src .quellen{margin:0;padding:2px 22px 20px 40px;list-style:disc}
+#tighg.hg-js .hg-faq-a{grid-template-rows:0fr;transition:grid-template-rows .36s var(--e-soft)}
+#tighg.hg-js .hg-faq-in{opacity:0;transform:translateY(-6px);visibility:hidden;transition:opacity .2s var(--e-soft),transform .36s var(--e-soft),visibility 0s .36s}
+#tighg.hg-js .hg-open>.hg-faq-a{grid-template-rows:1fr}
+#tighg.hg-js .hg-open>.hg-faq-a>.hg-faq-in{opacity:1;transform:none;visibility:visible;transition:opacity .3s .06s var(--e-soft),transform .36s var(--e-soft),visibility 0s}
+@media (max-width:520px){
+  #tighg .hg-faq-q,#tighg .hg-src-q{padding:15px 14px 15px 18px;font-size:16px;gap:14px}
+  #tighg .hg-faq-ar{flex-basis:32px;width:32px;height:32px}
+  #tighg .hg-faq-in p{padding:0 18px 18px}
+  #tighg .hg-src .quellen{padding:2px 18px 18px 34px}
+}
+/* Feinschliff 2: alle Boxen mit weicheren Rundungen und feinen Schatten */
+#tighg{--radius:12px}
+#tighg .card{border-radius:18px;border-color:var(--cline);box-shadow:0 1px 2px rgba(16,42,56,.04),0 10px 32px rgba(27,110,140,.10)}
+#tighg .seg{padding:4px;background:#F3F7F9;border-color:var(--cline)}
+#tighg .seg::before{top:4px;bottom:4px;left:4px;width:calc(50% - 4px);border-radius:9px;box-shadow:0 2px 8px rgba(27,110,140,.25)}
+#tighg .seg button{border-radius:9px}
+#tighg .al{border-color:var(--cline);box-shadow:0 1px 2px rgba(16,42,56,.03)}
+#tighg .tip{border:1px solid #D3E8F1;border-left:1px solid #D3E8F1;border-radius:14px;box-shadow:inset 4px 0 0 var(--blue);padding:13px 16px 13px 18px}
+#tighg .hg-gauge{border-radius:14px;border-color:var(--cline)}
+#tighg .tablewrap{border-radius:16px;border-color:var(--cline);box-shadow:var(--sh1)}
+#tighg .cta{border-radius:20px;box-shadow:0 14px 40px rgba(27,110,140,.22)}
+#tighg .embed{border-radius:16px}
+#tighg .embed code{border-radius:10px}
+#tighg .viz i{border-radius:6px}
+#tighg .toast{border-radius:12px}
+@media (prefers-reduced-motion:reduce){
+  #tighg *,#tighg *::before,#tighg *::after{animation:none!important;transition-duration:.01ms!important;transition-delay:0s!important;scroll-behavior:auto!important}
+  #tighg .hg-rv,#tighg .al.hg-rv{opacity:1;transform:none}
+}
+@media print{#tighg .hg-rv,#tighg .al.hg-rv{opacity:1!important;transform:none!important}#tighg .hg-gauge{display:none}#tighg.hg-js .hg-faq-a{grid-template-rows:1fr}#tighg.hg-js .hg-faq-in{opacity:1;visibility:visible}}
+</style>
+<div id="tighg">
+<script>document.getElementById('tighg').className+=' hg-js';</script>
+  <header class="hero">
+    <div class="wrap">
+      <span class="eyebrow">Kostenloser Service vom T.I.G. Reisecenter Düsseldorf</span>
+      <h1>Handgepäck Maße: Passt mein Koffer?</h1>
+      <p>Maße und Gewicht eingeben und sofort sehen, bei welchen von 55 Airlines Ihr Koffer oder Rucksack ins Handgepäck darf, ob Sie dafür einen höheren Tarif brauchen und wie viele Zentimeter zu viel sind.</p>
+    </div>
+  </header>
+
+  <div class="wrap">
+    <div class="app">
+      <aside class="side card" aria-label="Eingabe">
+        <label>Was möchten Sie prüfen?</label>
+        <div class="seg" role="group" aria-label="Gepäckart">
+          <button type="button" id="mTrolley" aria-pressed="true">Kabinentrolley</button>
+          <button type="button" id="mSmall" aria-pressed="false">Kleine Tasche / Rucksack</button>
+        </div>
+
+        <label for="dL">Außenmaße inklusive Rollen und Griffe</label>
+        <div class="dims">
+          <div class="field"><input id="dL" type="number" inputmode="decimal" min="1" max="200" step="0.5" value="55" aria-label="Höhe in cm"><span>cm</span><small>Höhe</small></div>
+          <div class="field"><input id="dB" type="number" inputmode="decimal" min="1" max="200" step="0.5" value="40" aria-label="Breite in cm"><span>cm</span><small>Breite</small></div>
+          <div class="field"><input id="dH" type="number" inputmode="decimal" min="1" max="200" step="0.5" value="23" aria-label="Tiefe in cm"><span>cm</span><small>Tiefe</small></div>
+        </div>
+        <p class="hint">Die Reihenfolge ist egal, der Checker dreht den Koffer automatisch passend.</p>
+        <div class="hg-gauge" id="tighgGauge" aria-hidden="true">
+          <svg viewBox="0 0 44 64" focusable="false"><path d="M16 12V7a3 3 0 0 1 3-3h6a3 3 0 0 1 3 3v5" fill="none" stroke="#1B6E8C" stroke-width="2.5"/><rect x="4" y="12" width="36" height="44" rx="6" fill="#EEF6FA"/><rect class="hg-g-fill" id="tighgFill" x="8" y="16" width="28" height="36" rx="3"/><rect x="4" y="12" width="36" height="44" rx="6" fill="none" stroke="#1B6E8C" stroke-width="2.5"/><path d="M16 20v28M28 20v28" stroke="#fff" stroke-opacity=".55" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="60" r="3" fill="#1B6E8C"/><circle cx="32" cy="60" r="3" fill="#1B6E8C"/></svg>
+          <div class="hg-g-rows">
+            <div class="hg-g-row"><span>Längste</span><div class="hg-g-track"><i class="hg-g-bar"></i><b class="hg-g-mark"></b></div><em>0 / 0</em></div>
+            <div class="hg-g-row"><span>Mittlere</span><div class="hg-g-track"><i class="hg-g-bar"></i><b class="hg-g-mark"></b></div><em>0 / 0</em></div>
+            <div class="hg-g-row"><span>Kürzeste</span><div class="hg-g-track"><i class="hg-g-bar"></i><b class="hg-g-mark"></b></div><em>0 / 0</em></div>
+          </div>
+          <p class="hg-g-cap" id="tighgCap"></p>
+        </div>
+
+        <label for="kg">Gewicht gepackt (optional)</label>
+        <div class="field" style="margin-bottom:16px"><input id="kg" type="number" inputmode="decimal" min="0" max="40" step="0.5" placeholder="z. B. 7,5" aria-label="Gewicht in kg"><span>kg</span></div>
+
+        <label>Schnellwahl typischer Größen</label>
+        <div class="presets" id="presets"></div>
+
+        <button type="button" class="mini" id="miniRes" aria-controls="ergebnis"></button>
+        <div class="row shareRow">
+          <button class="btn btn-outline btn-sm" type="button" id="share">Ergebnis teilen</button>
+          <button class="btn btn-outline btn-sm" type="button" onclick="window.print()">Drucken</button>
+        </div>
+      </aside>
+
+      <main class="card" id="ergebnis" aria-live="polite">
+        <div class="summary">
+          <div class="ring" id="ring" style="--p:0"><div><b id="ringN">0</b><small id="ringT">von 0</small></div></div>
+          <div>
+            <h2 id="sumH">Ergebnis</h2>
+            <div id="sumP" style="font-size:15px"></div>
+            <div class="counts" id="counts"></div>
+          </div>
+        </div>
+        <div class="tip" id="tip" hidden></div>
+
+        <div class="tools">
+          <label class="sr" for="q">Airline suchen</label>
+          <input type="search" id="q" placeholder="Airline suchen, z. B. Eurowings">
+          <label class="sr" for="cat">Kategorie</label>
+          <select id="cat">
+            <option value="">Alle Airlines</option>
+            <option value="ferien">Ferienflieger</option>
+            <option value="billig">Billigflieger</option>
+            <option value="europa">Linienflug Europa</option>
+            <option value="lang">Langstrecke</option>
+          </select>
+          <label class="sr" for="show">Anzeigen</label>
+          <select id="show">
+            <option value="">Alle Ergebnisse</option>
+            <option value="ok">Nur passt</option>
+            <option value="warn">Nur mit Bedingung</option>
+            <option value="no">Nur passt nicht</option>
+          </select>
+        </div>
+        <div class="list" id="list"></div>
+        <p style="font-size:12px;color:var(--muted);margin:14px 0 0">Datenstand: <span id="stand"></span>, jede Angabe mit Quelle auf der offiziellen Airline Seite (siehe unten). Angaben für die Economy Class ohne Gewähr. Die Airlines ändern ihre Regeln häufig, maßgeblich ist immer Ihre Buchungsbestätigung. Fehler entdeckt? <a href="https://tigreisen.de/reiseanfragen" target="_blank" rel="noopener">Schreiben Sie uns</a>.</p>
+
+        <div class="embed">
+          <strong style="color:var(--ink)">Für Ihre Website, Ihren Blog oder Ihr Forum</strong>
+          <div style="font-size:14px">Sie schreiben über Flugreisen? Binden Sie den Checker kostenlos ein oder verlinken Sie ihn. Ihre Leser sehen immer die aktuellen Maße, ohne dass Sie Ihren Artikel ändern müssen.</div>
+          <code id="embedCode"></code>
+          <button class="btn btn-outline btn-sm" type="button" id="copyEmbed">Code kopieren</button>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="cta">
+      <div><h2>Koffer passt? Dann fehlt nur noch die Reise.</h2><div>Das Team vom T.I.G. Reisecenter in Düsseldorf findet Flug und Hotel mit dem passenden Gepäck gleich dabei.</div></div>
+      <div class="row"><a class="btn btn-light" href="https://tigreisen.de/reiseanfragen" target="_blank" rel="noopener">Reise anfragen</a><a class="btn btn-ghost" href="tel:+492119446300">Beratung: 0211 / 9 44 63 00</a></div>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <section class="txt">
+      <h2>Handgepäck Maße aller wichtigen Airlines im Vergleich</h2>
+      <p>Eine einheitliche Regel für Handgepäck gibt es nicht. Lufthansa, Condor und Turkish Airlines erlauben meist einen Trolley mit 55 x 40 x 23 cm plus kleine Tasche. Billigflieger wie Ryanair, Wizz Air und Transavia lassen im günstigsten Tarif dagegen nur eine kleine Tasche mit 40 x 30 x 20 cm zu, der Trolley kostet extra. Genau das zeigt der Checker oben auf einen Blick: grün heißt passt im günstigsten Tarif, orange heißt passt mit Bedingung, rot heißt zu groß oder zu schwer.</p>
+      <div class="tablewrap"><table class="cmp" id="cmp"><thead><tr><th>Airline</th><th>Kabinentrolley</th><th>Kleine Tasche</th><th>Gewicht</th></tr></thead><tbody></tbody></table></div>
+
+      <h2 style="margin-top:36px">So messen Sie Ihr Handgepäck richtig</h2>
+      <p>Gemessen werden immer die Außenmaße des gepackten Koffers: inklusive Rollen, Teleskopgriff, Tragegriff und gefüllter Außentaschen. Die Herstellerangabe bezieht sich oft nur auf den Korpus und ist dann zwei bis drei Zentimeter kleiner. Am einfachsten stellen Sie den Koffer an eine Wand und messen mit einem Zollstock. Weiche Taschen und Rucksäcke dürfen sich im Messrahmen am Gate etwas zusammendrücken lassen, feste Hartschalenkoffer nicht.</p>
+
+      <h2 style="margin-top:28px">Quellen und Datenstand</h2>
+      <p>Stand 29.11.2026: Alle 55 Airline Angaben wurden einzeln auf der offiziellen Seite der Airline geprüft (Economy Class, günstigster Tarif). Wo eine Airline einen Wert nicht nennt, steht im Checker „keine geprüfte Angabe“ oder „Gewicht nicht geprüft“. Wir prüfen die Angaben zweimal im Jahr.</p>
+      <div class="hg-src" id="tighgSrc"><div class="hg-faq-h"><button type="button" class="hg-src-q" id="tighg-sq" aria-expanded="true" aria-controls="tighg-sa"><span><span class="hg-src-t">Alle Quellen anzeigen</span> <small>(55 Airlines)</small></span><span class="hg-faq-ar" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></div><div class="hg-faq-a" id="tighg-sa" role="region" aria-labelledby="tighg-sq"><div class="hg-faq-in"><ul class="quellen" style="font-size:13px;columns:2;column-gap:28px"><li><strong>Air Dolomiti</strong>: <a href="https://www.airdolomiti.eu/baggage/hand-luggage" target="_blank" rel="noopener nofollow">airdolomiti.eu</a></li><li><strong>Air Europa</strong>: <a href="https://www.aireuropa.com/uk/en/aea/travel-information/baggage/carry-on-luggage.html" target="_blank" rel="noopener nofollow">aireuropa.com</a></li><li><strong>Air France</strong>: <a href="https://wwws.airfrance.de/information/bagages/bagage-cabine-soute" target="_blank" rel="noopener nofollow">wwws.airfrance.de</a> <small>(Teilangaben, nicht geprüfte Werte sind markiert)</small></li><li><strong>Air Serbia</strong>: <a href="https://airserbia.com/en-IL/hand-baggage" target="_blank" rel="noopener nofollow">airserbia.com</a></li><li><strong>American Airlines</strong>: <a href="https://www.aa.com/web/i18n/travel-info/baggage/carry-on-baggage.html" target="_blank" rel="noopener nofollow">aa.com</a> <small>(Teilangaben, nicht geprüfte Werte sind markiert)</small></li><li><strong>Austrian Airlines</strong>: <a href="https://www.austrian.com/at/de/plan/tariffs/economy-basic" target="_blank" rel="noopener nofollow">austrian.com</a></li><li><strong>British Airways</strong>: <a href="https://www.britishairways.com/content/en/us/information/baggage-essentials" target="_blank" rel="noopener nofollow">britishairways.com</a> <small>(Teilangaben, nicht geprüfte Werte sind markiert)</small></li><li><strong>Brussels Airlines</strong>: <a href="https://www.brusselsairlines.com/gb/en/extra-services/baggage/terms-and-conditions-baggage-sale" target="_blank" rel="noopener nofollow">brusselsairlines.com</a></li><li><strong>Bulgaria Air</strong>: <a href="https://air.bg/en/baggage-policy" target="_blank" rel="noopener nofollow">air.bg</a></li><li><strong>Condor</strong>: <a href="https://www.condor.com/de-de/informationen-services/gepaeck/handgepaeck/" target="_blank" rel="noopener nofollow">condor.com</a></li><li><strong>Corendon Airlines</strong>: <a href="https://www.corendonairlines.com/baggage-allowance/hand-luggage" target="_blank" rel="noopener nofollow">corendonairlines.com</a></li><li><strong>Croatia Airlines</strong>: <a href="https://www.croatiaairlines.com/Baggage/Hand-baggage" target="_blank" rel="noopener nofollow">croatiaairlines.com</a></li><li><strong>Delta Air Lines</strong>: <a href="https://www.delta.com/us/en/baggage/carry-on-baggage" target="_blank" rel="noopener nofollow">delta.com</a> <small>(Teilangaben, nicht geprüfte Werte sind markiert)</small></li><li><strong>Discover Airlines</strong>: <a href="https://www.discover-airlines.com/de/de/book/baggage/carry-on-baggage" target="_blank" rel="noopener nofollow">discover-airlines.com</a></li><li><strong>easyJet</strong>: <a href="https://www.easyjet.com/de/hilfe/vorbereitung-fur-den-flug/gepack-fur-kinder" target="_blank" rel="noopener nofollow">easyjet.com</a> <small>(Teilangaben, nicht geprüfte Werte sind markiert)</small></li><li><strong>Edelweiss</strong>: <a href="https://www.flyedelweiss.com/de/de/prepare/baggage/free-baggage/hand-baggage.html" target="_blank" rel="noopener nofollow">flyedelweiss.com</a></li><li><strong>Egyptair</strong>: <a href="https://www.egyptair.com/en/fly/baggage/Pages/carry-on-baggage.aspx" target="_blank" rel="noopener nofollow">egyptair.com</a></li><li><strong>EL AL</strong>: <a href="https://www.elal.com/eng/baggage/hand-baggage" target="_blank" rel="noopener nofollow">elal.com</a> <small>(Teilangaben, nicht geprüfte Werte sind markiert)</small></li><li><strong>Emirates</strong>: <a href="https://www.emirates.com/us/english/help/faq-topics/baggage-and-lost-property/faq/what-is-my-allowance-for-cabin-baggage/" target="_blank" rel="noopener nofollow">emirates.com</a> <small>(Teilangaben, nicht geprüfte Werte sind markiert)</small></li><li><strong>Ethiopian Airlines</strong>: <a href="https://www.ethiopianairlines.com/de/information/baggage-information/carry-on-baggage" target="_blank" rel="noopener nofollow">ethiopianairlines.com</a> <small>(Teilangaben, nicht geprüfte Werte sind markiert)</small></li><li><strong>Etihad Airways</strong>: <a href="https://www.etihad.com/en/help/faq/baggage" target="_blank" rel="noopener nofollow">etihad.com</a> <small>(Teilangaben, nicht geprüfte Werte sind markiert)</small></li><li><strong>Eurowings</strong>: <a href="https://www.eurowings.com/de/faq/gepaeck/handgepaeck.html" target="_blank" rel="noopener nofollow">eurowings.com</a></li><li><strong>EVA Air</strong>: <a href="https://www.evaair.com/en-us/fly-prepare/baggage/free-baggage/carry-on-baggage/" target="_blank" rel="noopener nofollow">evaair.com</a> <small>(Teilangaben, nicht geprüfte Werte sind markiert)</small></li><li><strong>Finnair</strong>: <a href="https://www.finnair.com/en/baggage-on-finnair-flights/carry-on-baggage" target="_blank" rel="noopener nofollow">finnair.com</a> <small>(Teilangaben, nicht geprüfte Werte sind markiert)</small></li><li><strong>Iberia</strong>: <a href="https://iberia.com/gb/luggage/hand-luggage" target="_blank" rel="noopener nofollow">iberia.com</a></li><li><strong>Icelandair</strong>: <a href="https://www.icelandair.com/support/pre-flight/vacation-packages-faqs/" target="_blank" rel="noopener nofollow">icelandair.com</a> <small>(Teilangaben, nicht geprüfte Werte sind markiert)</small></li><li><strong>KLM</strong>: <a href="https://www.klm.com/information/baggage/hand-baggage-allowance" target="_blank" rel="noopener nofollow">klm.com</a> <small>(Teilangaben, nicht geprüfte Werte sind markiert)</small></li><li><strong>KM Malta Airlines</strong>: <a href="https://kmmaltairlines.com/en/baggage-information/cabin-baggage-allowance" target="_blank" rel="noopener nofollow">kmmaltairlines.com</a></li><li><strong>LATAM</strong>: <a href="https://www.latamairlines.com/gb/en/experience/prepare-your-trip/baggage/carry-on" target="_blank" rel="noopener nofollow">latamairlines.com</a></li><li><strong>LOT Polish Airlines</strong>: <a href="https://www.lot.com/pl/en/help-center/baggage/what-is-the-limit-of-the-carry-on-baggage" target="_blank" rel="noopener nofollow">lot.com</a> <small>(Teilangaben, nicht geprüfte Werte sind markiert)</small></li><li><strong>Lufthansa</strong>: <a href="https://www.lufthansa.com/de/de/prepare-for-your-trip/travel-classes/economy-basic" target="_blank" rel="noopener nofollow">lufthansa.com</a></li><li><strong>Luxair</strong>: <a href="https://luxair.lu/sites/default/files/LG-LGIT-structure-fare_ENG.pdf" target="_blank" rel="noopener nofollow">luxair.lu</a></li><li><strong>Malaysia Airlines</strong>: <a href="https://www.malaysiaairlines.com/content/dam/mh/kr/en/korean-customer-protection/updated-files/MH_Conditions_of_Carriage.pdf" target="_blank" rel="noopener nofollow">malaysiaairlines.com</a></li><li><strong>Norwegian</strong>: <a href="https://www.norwegian.com/en/booking/helpful-booking-info/fare-rules/lowfareplus/" target="_blank" rel="noopener nofollow">norwegian.com</a></li><li><strong>Oman Air</strong>: <a href="https://www.omanair.com/en/faqs-baggage" target="_blank" rel="noopener nofollow">omanair.com</a> <small>(Teilangaben, nicht geprüfte Werte sind markiert)</small></li><li><strong>Pegasus Airlines</strong>: <a href="https://www.flypgs.com/en/press-room/announcement/about-check-in-and-boarding-closure-times-and-cabin-baggage-requirements" target="_blank" rel="noopener nofollow">flypgs.com</a></li><li><strong>Qantas</strong>: <a href="https://www.qantas.com/en-ca/baggage/allowances-and-fees" target="_blank" rel="noopener nofollow">qantas.com</a></li><li><strong>Qatar Airways</strong>: <a href="https://www.qatarairways.com/tradeportal/en/bookingnticketing/Baggage-info.html" target="_blank" rel="noopener nofollow">qatarairways.com</a> <small>(Teilangaben, nicht geprüfte Werte sind markiert)</small></li><li><strong>Royal Air Maroc</strong>: <a href="https://www.royalairmaroc.com/us-en/carry-on-baggage" target="_blank" rel="noopener nofollow">royalairmaroc.com</a></li><li><strong>Ryanair</strong>: <a href="https://help.ryanair.com/hc/en-gb/articles/12888036565521-Ryanair-s-Bag-Policy" target="_blank" rel="noopener nofollow">help.ryanair.com</a></li><li><strong>SAS</strong>: <a href="https://www.flysas.com/en/travel-info/ticket-types/regular" target="_blank" rel="noopener nofollow">flysas.com</a></li><li><strong>Singapore Airlines</strong>: <a href="https://www.singaporeair.com/en_UK/sg/travel-info/baggage/cabin-baggage/" target="_blank" rel="noopener nofollow">singaporeair.com</a></li><li><strong>Smartwings</strong>: <a href="https://www.smartwings.com/en/travel-fares-and-classes" target="_blank" rel="noopener nofollow">smartwings.com</a></li><li><strong>South African Airways</strong>: <a href="https://flysaa.com/manage-fly/baggage/hand-baggage" target="_blank" rel="noopener nofollow">flysaa.com</a></li><li><strong>SunExpress</strong>: <a href="https://www.sunexpress.com/de-de/information/gepaeckinformationen/handgepaeck" target="_blank" rel="noopener nofollow">sunexpress.com</a></li><li><strong>Swiss</strong>: <a href="https://www.brusselsairlines.com/gb/en/extra-services/baggage/terms-and-conditions-baggage-sale" target="_blank" rel="noopener nofollow">brusselsairlines.com</a></li><li><strong>TAP Air Portugal</strong>: <a href="https://www.flytap.com/en-us/information/baggage/hand-baggage" target="_blank" rel="noopener nofollow">flytap.com</a></li><li><strong>Thai Airways</strong>: <a href="https://www.thaiairways.com/it-it/content/baggage/carry-on-baggage/" target="_blank" rel="noopener nofollow">thaiairways.com</a></li><li><strong>Transavia</strong>: <a href="https://www.transavia.com/help/en-eu/baggage/cabin-baggage/cabin-bag-fees" target="_blank" rel="noopener nofollow">transavia.com</a></li><li><strong>TUI fly</strong>: <a href="https://www.tuifly.com/de/faqs" target="_blank" rel="noopener nofollow">tuifly.com</a> <small>(Teilangaben, nicht geprüfte Werte sind markiert)</small></li><li><strong>Tunisair</strong>: <a href="https://www.tunisair.com/fr/guide-utilisateur/preparez-vos-bagages" target="_blank" rel="noopener nofollow">tunisair.com</a></li><li><strong>Turkish Airlines</strong>: <a href="https://www.turkishairlines.com/en-int/any-questions/carry-on-baggage/" target="_blank" rel="noopener nofollow">turkishairlines.com</a></li><li><strong>Vietnam Airlines</strong>: <a href="https://www.vietnamairlines.com/go/en/help-desk/common-topics/Baggage/hand-baggage-regulations" target="_blank" rel="noopener nofollow">vietnamairlines.com</a></li><li><strong>Vueling</strong>: <a href="https://help.vueling.com/hc/es/articles/19798835176081-Equipaje-de-mano-Maletas-de-mano" target="_blank" rel="noopener nofollow">help.vueling.com</a> <small>(Teilangaben, nicht geprüfte Werte sind markiert)</small></li><li><strong>Wizz Air</strong>: <a href="https://www.wizzair.com/en-gb/help-centre/booking-information-and-services/baggage/baggage-allowance/cabin-baggage" target="_blank" rel="noopener nofollow">wizzair.com</a></li></ul></div></div></div>
+
+      <h2 style="margin-top:28px">Häufige Fragen</h2>
+      <div class="hg-faq" id="tighgFaq">
+        <div class="hg-faq-i"><h3 class="hg-faq-h"><button type="button" class="hg-faq-q" id="tighg-fq1" aria-expanded="true" aria-controls="tighg-fa1"><span>Wie groß darf Handgepäck sein?</span><span class="hg-faq-ar" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h3><div class="hg-faq-a" id="tighg-fa1" role="region" aria-labelledby="tighg-fq1"><div class="hg-faq-in"><p>Bei den meisten europäischen Airlines sind 55 x 40 x 23 cm für den Kabinentrolley üblich, dazu eine kleine Tasche von etwa 40 x 30 x 15 cm. Billigflieger wie Ryanair, Wizz Air und Transavia erlauben im günstigsten Tarif nur eine kleine Tasche von 40 x 30 x 20 cm.</p></div></div></div>
+        <div class="hg-faq-i"><h3 class="hg-faq-h"><button type="button" class="hg-faq-q" id="tighg-fq2" aria-expanded="true" aria-controls="tighg-fa2"><span>Zählen Rollen und Griffe zu den Handgepäck Maßen?</span><span class="hg-faq-ar" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h3><div class="hg-faq-a" id="tighg-fa2" role="region" aria-labelledby="tighg-fq2"><div class="hg-faq-in"><p>Ja. Die Airlines messen immer die Außenmaße inklusive Rollen, Griffen und Seitentaschen. Messen Sie deshalb den gepackten Koffer und nicht die Herstellerangabe des Innenraums.</p></div></div></div>
+        <div class="hg-faq-i"><h3 class="hg-faq-h"><button type="button" class="hg-faq-q" id="tighg-fq3" aria-expanded="true" aria-controls="tighg-fa3"><span>Welcher Handgepäck Koffer passt bei fast allen Airlines?</span><span class="hg-faq-ar" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h3><div class="hg-faq-a" id="tighg-fa3" role="region" aria-labelledby="tighg-fq3"><div class="hg-faq-in"><p>Ein Trolley mit 55 x 35 x 20 cm passt bei fast allen Airlines in unserer Übersicht, sofern der Tarif einen Kabinentrolley enthält. Wer nur die kostenlose kleine Tasche nutzen will, sollte 40 x 30 x 15 cm nicht überschreiten.</p></div></div></div>
+        <div class="hg-faq-i"><h3 class="hg-faq-h"><button type="button" class="hg-faq-q" id="tighg-fq4" aria-expanded="true" aria-controls="tighg-fa4"><span>Was passiert, wenn mein Handgepäck zu groß ist?</span><span class="hg-faq-ar" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h3><div class="hg-faq-a" id="tighg-fa4" role="region" aria-labelledby="tighg-fq4"><div class="hg-faq-in"><p>Am Gate wird zu großes Handgepäck meist in den Frachtraum gegeben. Bei Billigfliegern kostet das oft deutlich mehr als eine vorher gebuchte Gepäckoption. Prüfen Sie die Maße deshalb vor der Buchung, oder lassen Sie sich im <a href="https://tigreisen.de/reiseanfragen">Reisebüro beraten</a>, welcher Tarif zu Ihrem Gepäck passt.</p></div></div></div>
+      </div>
+      <p style="margin-top:20px">Noch auf der Suche nach dem passenden Reiseziel? Schauen Sie in unsere <a href="https://tigreisen.de/fruehbucher">Frühbucher Angebote</a>, die Angebote für einen <a href="https://tigreisen.de/tuerkei">Urlaub in der Türkei</a> oder planen Sie mit dem <a href="https://tigreisen.de/brueckentage-planer">Brückentage Planer</a> Ihre freien Tage.</p>
+    </section>
+  </div>
+
+  <footer class="ft"><div class="wrap">
+    <span>T.I.G. Reisecenter, Münsterstr. 125, 40476 Düsseldorf, Tel. <a href="tel:+492119446300">+49 (0)211 / 9 44 63 00</a></span>
+    <span>Handgepäck Checker · Angaben ohne Gewähr · <a href="https://tigreisen.de/" target="_blank" rel="noopener">tigreisen.de</a></span>
+  </div></footer>
+  <div class="toast" id="toast"></div>
+</div>
+
+<script>
+(function(){
+  var STAND = '29.11.2026';
+  /* t = Kabinentrolley, p = kleine Tasche (persönlicher Gegenstand)
+     d = Maße in cm, s = Summe L+B+H, inc = im günstigsten Tarif enthalten, kg = Gewichtsgrenze (null = keine Angabe)
+     p: null = keine extra Tasche erlaubt, {d:null} = erlaubt ohne festgelegte Maße
+     kgT = Grenze gilt für beide Stücke zusammen */
+  var A = [
+    ["Air Dolomiti","europa",{"d":[55,40,23],"inc":false,"kg":8,"n":"im Economy Basic Tarif gegen Gebühr"},{"d":[40,30,15]},"https://www.airdolomiti.eu/baggage/hand-luggage"],
+    ["Air Europa","europa",{"d":[55,35,25],"inc":true,"kg":10},{"d":[40,30,15]},"https://www.aireuropa.com/uk/en/aea/travel-information/baggage/carry-on-luggage.html"],
+    ["Air France","europa",{"d":[55,35,25],"inc":false,"kg":12,"kgT":true,"n":"im Basic Tarif gegen Gebühr"},{"u":true},"https://wwws.airfrance.de/information/bagages/bagage-cabine-soute"],
+    ["Air Serbia","europa",{"d":[55,40,20],"inc":true,"kg":8},{"u":true},"https://airserbia.com/en-IL/hand-baggage"],
+    ["American Airlines","lang",{"d":[56,36,23],"inc":true,"kg":null,"ku":true},{"d":[45,35,20]},"https://www.aa.com/web/i18n/travel-info/baggage/carry-on-baggage.html"],
+    ["Austrian Airlines","europa",{"d":[55,40,23],"inc":false,"kg":8,"n":"nicht im Economy Basic Tarif"},{"d":[40,30,15]},"https://www.austrian.com/at/de/plan/tariffs/economy-basic"],
+    ["British Airways","europa",{"d":[56,45,25],"inc":true,"kg":null,"ku":true},{"u":true},"https://www.britishairways.com/content/en/us/information/baggage-essentials"],
+    ["Brussels Airlines","europa",{"d":[55,40,23],"inc":false,"kg":8,"n":"nicht im Economy Basic Tarif"},{"d":[40,30,15]},"https://www.brusselsairlines.com/gb/en/extra-services/baggage/terms-and-conditions-baggage-sale"],
+    ["Bulgaria Air","europa",{"d":[55,40,23],"inc":true,"kg":12,"kgT":true},{"d":[40,30,15]},"https://air.bg/en/baggage-policy"],
+    ["Condor","ferien",{"d":[55,40,23],"inc":false,"kg":8,"n":"im Economy Zero Tarif gegen Gebühr"},{"d":[40,30,15]},"https://www.condor.com/de-de/informationen-services/gepaeck/handgepaeck/"],
+    ["Corendon Airlines","ferien",{"d":[55,40,25],"inc":false,"kg":10,"n":"im Promo und Lite Tarif nur kleine Tasche"},{"d":[40,30,20],"kg":4},"https://www.corendonairlines.com/baggage-allowance/hand-luggage"],
+    ["Croatia Airlines","europa",{"d":[55,40,23],"inc":true,"kg":8},{"d":[40,30,10],"kg":4},"https://www.croatiaairlines.com/Baggage/Hand-baggage"],
+    ["Delta Air Lines","lang",{"d":[56,35,23],"inc":true,"kg":null,"ku":true},{"u":true},"https://www.delta.com/us/en/baggage/carry-on-baggage"],
+    ["Discover Airlines","ferien",{"d":[55,40,23],"inc":false,"kg":8,"n":"im Economy Basic Tarif gegen Gebühr"},{"d":[40,30,15]},"https://www.discover-airlines.com/de/de/book/baggage/carry-on-baggage"],
+    ["easyJet","billig",{"d":[56,45,25],"inc":false,"kg":null,"n":"je nach Tarif, bitte Buchung prüfen","ku":true},{"u":true},"https://www.easyjet.com/de/hilfe/vorbereitung-fur-den-flug/gepack-fur-kinder"],
+    ["Edelweiss","ferien",{"d":[55,40,23],"inc":true,"kg":8},{"d":[40,30,15]},"https://www.flyedelweiss.com/de/de/prepare/baggage/free-baggage/hand-baggage.html"],
+    ["Egyptair","lang",{"d":[56,36,23],"inc":true,"kg":7},{"u":true},"https://www.egyptair.com/en/fly/baggage/Pages/carry-on-baggage.aspx"],
+    ["EL AL","lang",{"d":[56,45,25],"inc":true,"kg":null,"ku":true},{"d":[38,30,18]},"https://www.elal.com/eng/baggage/hand-baggage"],
+    ["Emirates","lang",{"d":[55,38,22],"inc":true,"kg":null,"ku":true},{"u":true},"https://www.emirates.com/us/english/help/faq-topics/baggage-and-lost-property/faq/what-is-my-allowance-for-cabin-baggage/"],
+    ["Ethiopian Airlines","lang",{"d":[55,40,23],"inc":true,"kg":7},{"u":true},"https://www.ethiopianairlines.com/de/information/baggage-information/carry-on-baggage"],
+    ["Etihad Airways","lang",{"d":[56,36,23],"inc":true,"kg":7},{"u":true},"https://www.etihad.com/en/help/faq/baggage"],
+    ["Eurowings","billig",{"d":[55,40,23],"inc":false,"kg":8,"n":"im Basic Tarif gegen Gebühr"},{"d":[40,30,25]},"https://www.eurowings.com/de/faq/gepaeck/handgepaeck.html"],
+    ["EVA Air","lang",{"d":[56,36,23],"inc":true,"kg":null,"ku":true},{"u":true},"https://www.evaair.com/en-us/fly-prepare/baggage/free-baggage/carry-on-baggage/"],
+    ["Finnair","europa",{"d":[55,40,23],"inc":true,"kg":8,"kgT":true},{"u":true},"https://www.finnair.com/en/baggage-on-finnair-flights/carry-on-baggage"],
+    ["Iberia","europa",{"d":[56,40,25],"inc":true,"kg":10},{"d":[40,30,15]},"https://iberia.com/gb/luggage/hand-luggage"],
+    ["Icelandair","europa",{"d":[55,40,20],"inc":true,"kg":10},{"u":true},"https://www.icelandair.com/support/pre-flight/vacation-packages-faqs/"],
+    ["KLM","europa",{"d":[55,35,25],"inc":false,"kg":12,"kgT":true,"n":"im Basic Tarif gegen Gebühr"},{"u":true},"https://www.klm.com/information/baggage/hand-baggage-allowance"],
+    ["KM Malta Airlines","europa",{"d":[55,40,25],"inc":false,"kg":10,"n":"erst ab Plus Tarif enthalten"},{"d":[40,34,18]},"https://kmmaltairlines.com/en/baggage-information/cabin-baggage-allowance"],
+    ["LATAM","lang",{"d":[55,35,25],"inc":false,"kg":12,"n":"im Basic Tarif gegen Gebühr"},{"d":[45,35,20]},"https://www.latamairlines.com/gb/en/experience/prepare-your-trip/baggage/carry-on"],
+    ["LOT Polish Airlines","europa",{"d":[55,40,23],"inc":true,"kg":8},{"u":true},"https://www.lot.com/pl/en/help-center/baggage/what-is-the-limit-of-the-carry-on-baggage"],
+    ["Lufthansa","europa",{"d":[55,40,23],"inc":false,"kg":8,"n":"im Economy Basic Tarif gegen Gebühr"},{"d":[40,30,15]},"https://www.lufthansa.com/de/de/prepare-for-your-trip/travel-classes/economy-basic"],
+    ["Luxair","europa",{"d":[55,40,23],"inc":true,"kg":8},{"d":[40,30,20]},"https://luxair.lu/sites/default/files/LG-LGIT-structure-fare_ENG.pdf"],
+    ["Malaysia Airlines","lang",{"d":[56,36,23],"inc":true,"kg":7},{"u":true},"https://www.malaysiaairlines.com/content/dam/mh/kr/en/korean-customer-protection/updated-files/MH_Conditions_of_Carriage.pdf"],
+    ["Norwegian","billig",{"d":[55,40,23],"inc":false,"kg":10,"kgT":true,"n":"im LowFare Tarif nur kleine Tasche"},{"d":[40,30,20]},"https://www.norwegian.com/en/booking/helpful-booking-info/fare-rules/lowfareplus/"],
+    ["Oman Air","lang",{"s":115,"inc":true,"kg":7},{"u":true},"https://www.omanair.com/en/faqs-baggage"],
+    ["Pegasus Airlines","billig",{"d":[55,40,20],"inc":false,"kg":8,"n":"nicht im Light Tarif"},{"u":true},"https://www.flypgs.com/en/press-room/announcement/about-check-in-and-boarding-closure-times-and-cabin-baggage-requirements"],
+    ["Qantas","lang",{"inc":true,"kg":7,"s":115},{"u":true},"https://www.qantas.com/en-ca/baggage/allowances-and-fees"],
+    ["Qatar Airways","lang",{"d":[50,37,25],"inc":true,"kg":7},{"u":true},"https://www.qatarairways.com/tradeportal/en/bookingnticketing/Baggage-info.html"],
+    ["Royal Air Maroc","lang",{"d":[55,40,25],"inc":true,"kg":10},{"u":true},"https://www.royalairmaroc.com/us-en/carry-on-baggage"],
+    ["Ryanair","billig",{"d":[55,40,20],"inc":false,"kg":10,"n":"nur mit Priority oder Plus Tarif"},{"d":[40,30,20]},"https://help.ryanair.com/hc/en-gb/articles/12888036565521-Ryanair-s-Bag-Policy"],
+    ["SAS","europa",{"d":[55,40,23],"inc":false,"kg":8,"n":"im Economy Light Tarif innerhalb Europas gegen Gebühr"},{"d":[40,30,15]},"https://www.flysas.com/en/travel-info/ticket-types/regular"],
+    ["Singapore Airlines","lang",{"s":115,"inc":true,"kg":7},{"u":true},"https://www.singaporeair.com/en_UK/sg/travel-info/baggage/cabin-baggage/"],
+    ["Smartwings","ferien",{"d":[55,40,23],"inc":true,"kg":8},{"u":true},"https://www.smartwings.com/en/travel-fares-and-classes"],
+    ["South African Airways","lang",{"d":[56,36,23],"inc":true,"kg":8},{"d":[40,30,10]},"https://flysaa.com/manage-fly/baggage/hand-baggage"],
+    ["SunExpress","ferien",{"d":[55,40,23],"inc":false,"kg":8,"n":"im SunLight Tarif nur kleine Tasche bis 4 kg"},{"d":[40,30,20],"kg":4},"https://www.sunexpress.com/de-de/information/gepaeckinformationen/handgepaeck"],
+    ["Swiss","europa",{"d":[55,40,23],"inc":false,"kg":8,"n":"im Economy Basic Tarif gegen Gebühr"},{"d":[40,30,15]},"https://www.brusselsairlines.com/gb/en/extra-services/baggage/terms-and-conditions-baggage-sale"],
+    ["TAP Air Portugal","europa",{"d":[55,40,25],"inc":true,"kg":10},{"d":[40,30,15],"kg":2},"https://www.flytap.com/en-us/information/baggage/hand-baggage"],
+    ["Thai Airways","lang",{"inc":true,"kg":7,"s":115},{"u":true},"https://www.thaiairways.com/it-it/content/baggage/carry-on-baggage/"],
+    ["Transavia","billig",{"d":[55,40,25],"inc":false,"kg":10,"kgT":true,"n":"gegen Aufpreis"},{"d":[40,30,20]},"https://www.transavia.com/help/en-eu/baggage/cabin-baggage/cabin-bag-fees"],
+    ["TUI fly","ferien",{"d":[55,40,20],"inc":false,"kg":10,"n":"nur gebucht mit Priority Boarding"},{"u":true},"https://www.tuifly.com/de/faqs"],
+    ["Tunisair","ferien",{"d":[55,40,20],"inc":true,"kg":8},{"u":true},"https://www.tunisair.com/fr/guide-utilisateur/preparez-vos-bagages"],
+    ["Turkish Airlines","europa",{"d":[55,40,23],"inc":true,"kg":8},{"d":[40,30,15],"kg":4},"https://www.turkishairlines.com/en-int/any-questions/carry-on-baggage/"],
+    ["Vietnam Airlines","lang",{"d":[56,36,23],"inc":true,"kg":12,"kgT":true},{"d":[40,30,15]},"https://www.vietnamairlines.com/go/en/help-desk/common-topics/Baggage/hand-baggage-regulations"],
+    ["Vueling","billig",{"d":[55,40,20],"inc":false,"kg":null,"n":"je nach Tarif, bitte Buchung prüfen","ku":true},{"d":[40,30,20]},"https://help.vueling.com/hc/es/articles/19798835176081-Equipaje-de-mano-Maletas-de-mano"],
+    ["Wizz Air","billig",{"d":[55,40,23],"inc":false,"kg":10,"n":"nur mit Priority"},{"d":[40,30,20],"kg":10},"https://www.wizzair.com/en-gb/help-centre/booking-information-and-services/baggage/baggage-allowance/cabin-baggage"]
+  ];
+  var CAT = {ferien:'Ferienflieger',billig:'Billigflieger',europa:'Linienflug Europa',lang:'Langstrecke'};
+  var PRE = [
+    {n:'Trolley 55 x 40 x 23',m:'t',d:[55,40,23]},{n:'Trolley 55 x 40 x 20',m:'t',d:[55,40,20]},{n:'Trolley 55 x 35 x 25',m:'t',d:[55,35,25]},
+    {n:'Kleiner Trolley 50 x 40 x 20',m:'t',d:[50,40,20]},{n:'Rucksack 40 x 30 x 20',m:'s',d:[40,30,20]},{n:'Tasche 40 x 30 x 15',m:'s',d:[40,30,15]},{n:'Laptoptasche 40 x 30 x 10',m:'s',d:[40,30,10]}
+  ];
+  var $ = function(id){return document.getElementById(id)};
+  var root = $('tighg');
+  var mode = 't';
+  var f = function(n){return (Math.round(n*10)/10).toString().replace('.',',')};
+  var dimTxt = function(d){return d.map(f).join(' x ')+' cm'};
+  var ruleTxt = function(r){ if(!r) return 'nicht erlaubt'; if(r.u) return 'keine geprüfte Angabe'; if(r.s) return 'max. '+r.s+' cm (Summe L + B + H)'; if(!r.d) return 'erlaubt, ohne feste Maße'; return dimTxt(r.d); };
+  var sortD = function(d){return d.slice().sort(function(a,b){return b-a})};
+
+  /* ---------- Feinschliff: Bewegung ---------- */
+  var RM = !!(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches);
+  function haeufig(sel){ var m={}, best=null; A.forEach(function(x){ var r=sel(x); if(r&&r.d){ var k=sortD(r.d).join('x'); m[k]=(m[k]||0)+1; if(!best||m[k]>m[best]) best=k; } }); return {d:best.split('x').map(Number), n:m[best]}; }
+  var REF = {t:haeufig(function(x){return x[2]}), s:haeufig(function(x){return x[3]})};
+  var ICO = {ok:'<svg class="hg-ico" viewBox="0 0 20 20" aria-hidden="true"><path d="M4.5 10.5l3.6 3.6L15.5 6"/></svg>',
+    warn:'<svg class="hg-ico" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3.2L17.6 16.5H2.4z"/><path d="M10 8.2v3.6M10 14.2v.1"/></svg>',
+    no:'<svg class="hg-ico" viewBox="0 0 20 20" aria-hidden="true"><path d="M5.5 5.5l9 9M14.5 5.5l-9 9"/></svg>'};
+  var shown = {good:0, ok:0, warn:0, no:0}, tw = null, lastKey = '', fxQuiet = false, rowIO = null, lastAnim = 0;
+  function tween(to, n){
+    if (tw) cancelAnimationFrame(tw);
+    var from = {good:shown.good, ok:shown.ok, warn:shown.warn, no:shown.no}, t0 = null, dur = RM ? 0 : 750;
+    function paint(k){
+      ['good','ok','warn','no'].forEach(function(p){ shown[p] = from[p] + (to[p]-from[p])*k; });
+      $('ringN').textContent = Math.round(shown.good);
+      $('ring').style.setProperty('--p', (shown.good/n*100).toFixed(2));
+      var cn = root.querySelectorAll('#counts b'); if (cn.length===3){ cn[0].textContent=Math.round(shown.ok); cn[1].textContent=Math.round(shown.warn); cn[2].textContent=Math.round(shown.no); }
+    }
+    if (!dur){ paint(1); return; }
+    function step(ts){ if(t0===null) t0=ts; var k=Math.min(1,(ts-t0)/dur); paint(1-Math.pow(1-k,3)); if(k<1) tw=requestAnimationFrame(step); else tw=null; }
+    tw = requestAnimationFrame(step);
+  }
+  function gauge(d){
+    var ref = REF[mode], a = sortD(d), b = ref.d, rows = root.querySelectorAll('#tighgGauge .hg-g-row'), anyOver = false, maxR = 0;
+    for (var i=0;i<3;i++){
+      var r = a[i]/b[i]; maxR = Math.max(maxR, r); if (a[i] > b[i]) anyOver = true;
+      rows[i].classList.toggle('hg-over', a[i] > b[i]);
+      rows[i].querySelector('.hg-g-bar').style.transform = 'scaleX(' + (Math.min(r,1.25)/1.25).toFixed(4) + ')';
+      rows[i].querySelector('em').textContent = f(a[i]) + ' / ' + f(b[i]);
+    }
+    var vol = Math.min(1, (a[0]*a[1]*a[2])/(b[0]*b[1]*b[2]));
+    $('tighgFill').style.transform = 'scaleY(' + Math.max(.04, vol).toFixed(4) + ')';
+    var g = $('tighgGauge'); g.classList.toggle('hg-over', anyOver); 
+    $('tighgCap').textContent = 'Strich = häufigstes Maß ' + (mode==='t' ? 'Kabinentrolley ' : 'kleine Tasche ') + dimTxt(b) + ' (' + ref.n + ' Airlines)';
+  }
+  function fx(r, c, n){
+    gauge(r.d);
+    tween({good:c.ok, ok:c.ok, warn:c.warn, no:c.no}, n);
+    var key = mode + r.d.join('x') + '|' + r.kg + '|' + c.ok + '|' + c.warn;
+    if (key !== lastKey && !RM){ var s = root.querySelector('.summary'); s.classList.remove('hg-pop'); void s.offsetWidth; s.classList.add('hg-pop'); }
+    lastKey = key;
+    var rows = root.querySelectorAll('#list .al');
+    if (rowIO) { rowIO.disconnect(); rowIO = null; }
+    if (RM || fxQuiet) return;
+    var jetzt = Date.now(), ruhig = jetzt - lastAnim < 450; lastAnim = jetzt;
+    if (ruhig) return; /* schnelles Tippen: Zeilen nicht erneut einblenden, kein Flackern */
+    [].forEach.call(rows, function(el, i){ if (i < 12){ el.style.setProperty('--d', (i*28) + 'ms'); el.classList.add('hg-in'); } });
+    if (rows.length > 12 && 'IntersectionObserver' in window){
+      rowIO = new IntersectionObserver(function(es){ es.forEach(function(e){ if (e.isIntersecting){ e.target.classList.add('hg-in2'); rowIO && rowIO.unobserve(e.target); } }); }, {rootMargin:'0px 0px -5% 0px'});
+      [].forEach.call(rows, function(el, i){ if (i >= 12){ var b = el.getBoundingClientRect(); if (b.top > innerHeight){ el.classList.add('hg-rv'); rowIO.observe(el); } } });
+    }
+  }
+
+  function fitBox(item, rule){ // gibt Überstand je Seite zurück
+    if (rule.s){ var sum=item[0]+item[1]+item[2]; return {ok: sum<=rule.s, over: Math.max(0,sum-rule.s), sum:true}; }
+    var a=sortD(item), b=sortD(rule.d), ov=[0,0,0], ok=true;
+    for (var i=0;i<3;i++){ ov[i]=Math.max(0,a[i]-b[i]); if(ov[i]>0) ok=false; }
+    return {ok:ok, ov:ov, a:a, b:b};
+  }
+  function weightCheck(kg, lim, label){
+    if (kg==null || isNaN(kg) || lim==null || lim===undefined) return null;
+    return kg>lim ? (f(kg-lim)+' kg zu schwer'+(label?' ('+label+')':'')) : null;
+  }
+
+  function evalAirline(x, item, kg){
+    var name=x[0], t=x[2], p=x[3], res={name:name,cat:x[1],t:t,p:p,q:x[4]};
+    if (mode==='t'){
+      var ft=fitBox(item,t);
+      var fp = p && p.d ? fitBox(item,{d:p.d}) : null;
+      if (fp && fp.ok){ // passt sogar als kostenlose kleine Tasche
+        var w=weightCheck(kg,p.kg||(t.kgT?t.kg:null));
+        if (w){ res.s='warn'; res.lab='Maße ok, Gewicht prüfen'; res.why='Passt sogar als kleine Tasche, aber '+w+'.'; }
+        else { res.s='ok'; res.lab='Passt, sogar kostenlos'; res.why='Ihr Gepäck ist so klein, dass es als kleine Tasche unter den Sitz darf.'; }
+        res.fit=fp; return res;
+      }
+      if (ft.ok){
+        var w2=weightCheck(kg,t.kg);
+        if (w2){ res.s='no'; res.lab='Zu schwer'; res.why='Maße passen, aber '+w2+' (erlaubt '+f(t.kg)+' kg'+(t.kgT?' für alles zusammen':'')+').'; }
+        else if (t.inc){ res.s='ok'; res.lab='Passt'; res.why='Im günstigsten Economy Tarif als Kabinentrolley erlaubt.'; }
+        else { res.s='warn'; res.lab='Passt mit Aufpreis'; res.why='Die Maße passen, der Trolley ist aber '+(t.n||'nicht in jedem Tarif enthalten')+'.'; }
+      } else {
+        res.s='no'; res.lab='Zu groß';
+        res.why = ft.sum ? ('Die Summe der Seiten ist '+f(ft.over)+' cm zu groß.') : ('Zu groß um '+ft.ov.filter(function(v){return v>0}).map(function(v){return f(v)+' cm'}).join(' und ')+'.');
+      }
+      res.fit=ft; return res;
+    } else {
+      if (p && p.u){ var fu=fitBox(item,t); res.s= fu.ok?'warn':'no'; res.lab= fu.ok?'Bei Airline prüfen':'Zu groß'; res.why= fu.ok ? 'Für die kleine Tasche liegt keine geprüfte Angabe vor. Als Kabinentrolley würde sie passen'+(t.inc?'.':', '+(t.n||'nicht in jedem Tarif')+'.') : 'Keine geprüfte Angabe zur kleinen Tasche und für den Trolley zu groß.'; res.fit=fu; return res; }
+      if (p===null){
+        var f2=fitBox(item,t);
+        if (f2.ok && t.inc){ res.s='warn'; res.lab='Nur als einziges Stück'; res.why='Keine extra Tasche erlaubt. Ihre Tasche zählt als Ihr einziges Handgepäck.'; }
+        else if (f2.ok){ res.s='warn'; res.lab='Nur mit Aufpreis'; res.why='Keine kostenlose kleine Tasche, Handgepäck '+(t.n||'nicht in jedem Tarif')+'.'; }
+        else { res.s='no'; res.lab='Zu groß'; res.why='Keine extra Tasche erlaubt und für den Trolley zu groß.'; }
+        res.fit=f2; return res;
+      }
+      if (!p.d){ var w3=weightCheck(kg,p.kg); res.s= w3?'no':'warn'; res.lab= w3?'Zu schwer':'Wahrscheinlich ok'; res.why= w3 ? w3+'.' : 'Kleine Tasche erlaubt, die Airline nennt aber keine festen Maße.'; return res; }
+      var f3=fitBox(item,{d:p.d}), w4=weightCheck(kg,p.kg||(t.kgT?t.kg:null));
+      if (f3.ok && !w4){ res.s='ok'; res.lab='Passt, kostenlos'; res.why='Als kleine Tasche unter dem Vordersitz erlaubt'+(p.n?', aber '+p.n:'')+'.'; if(p.n) res.s='warn'; }
+      else if (f3.ok){ res.s='no'; res.lab='Zu schwer'; res.why='Maße passen, aber '+w4+'.'; }
+      else {
+        var f4=fitBox(item,t);
+        if (f4.ok){ res.s='warn'; res.lab='Nur als Trolley'; res.why='Zu groß für die kleine Tasche ('+ruleTxt(p)+'). Zählt dann als Kabinentrolley'+(t.inc?'.':', '+(t.n||'nicht in jedem Tarif')+'.'); }
+        else { res.s='no'; res.lab='Zu groß'; res.why='Zu groß um '+f3.ov.filter(function(v){return v>0}).map(function(v){return f(v)+' cm'}).join(' und ')+'.'; }
+      }
+      res.fit=f3; return res;
+    }
+  }
+
+  function read(){
+    var d=[+$('dL').value,+$('dB').value,+$('dH').value];
+    var kgv=$('kg').value.replace(',','.'); var kg= kgv==='' ? null : +kgv;
+    return {d:d, kg:kg, valid:d.every(function(v){return v>0 && v<300})};
+  }
+
+  function render(){
+    var r=read(), list=$('list');
+    if(!r.valid){ list.innerHTML='<div class="empty">Bitte alle drei Maße in Zentimetern eingeben.</div>'; return; }
+    var res=A.map(function(x){return evalAirline(x,r.d,r.kg)});
+    var c={ok:0,warn:0,no:0}; res.forEach(function(x){c[x.s]++});
+    var n=res.length, good=c.ok;
+        $('ringT').textContent='von '+n;
+    var what = mode==='t' ? 'Ihr Trolley' : 'Ihre Tasche';
+    $('sumH').textContent = good===n ? what+' passt bei allen '+n+' Airlines' : (good+c.warn===0 ? what+' ist für das Handgepäck zu groß' : what+' passt bei '+good+' von '+n+' Airlines');
+    $('sumP').textContent = dimTxt(sortD(r.d)) + (r.kg!=null?' · '+f(r.kg)+' kg':'') + (mode==='t'?' · geprüft als Kabinentrolley':' · geprüft als kleine Tasche');
+    $('miniRes').innerHTML='Passt bei '+good+' von '+n+' Airlines<span>Ergebnis ansehen ↓</span>';
+    $('counts').innerHTML='<span class="pill p-ok"><b>'+Math.round(shown.ok)+'</b> passt</span><span class="pill p-warn"><b>'+Math.round(shown.warn)+'</b> mit Bedingung</span><span class="pill p-no"><b>'+Math.round(shown.no)+'</b> passt nicht</span>';
+    // Tipp: welche Kürzung bringt am meisten
+    var tip=$('tip'); tip.hidden=true;
+    if (c.no>0){
+      var best=null;
+      [[0,1],[0,2],[1,2],[1,3],[2,3],[2,5]].forEach(function(z){
+        var axis=z[0], cut=z[1], d2=sortD(r.d); d2[axis]=Math.max(1,d2[axis]-cut);
+        var g=A.filter(function(x){return evalAirline(x,d2,r.kg).s==='ok'}).length;
+        if(g>good && (!best || g-good>best.gain || (g-good===best.gain && cut<best.cut))) best={axis:axis,cut:cut,gain:g-good};
+      });
+      if(best){ var nm=['die längste','die mittlere','die kürzeste'][best.axis]; tip.innerHTML='<strong>Tipp:</strong> Wäre '+nm+' Seite nur '+best.cut+' cm kürzer, passt '+(mode==='t'?'Ihr Trolley':'Ihre Tasche')+' bei <strong>'+best.gain+(best.gain===1?' weiteren Airline':' weiteren Airlines')+'</strong>. Oft reicht es schon, die Außentasche nicht ganz zu füllen.'; tip.hidden=false; }
+    }
+    var q=$('q').value.trim().toLowerCase(), cat=$('cat').value, sh=$('show').value;
+    var order={ok:0,warn:1,no:2};
+    var out=res.filter(function(x){return (!q||x.name.toLowerCase().indexOf(q)>-1)&&(!cat||x.cat===cat)&&(!sh||x.s===sh)})
+      .sort(function(a,b){return order[a.s]-order[b.s]||a.name.localeCompare(b.name,'de')});
+    if(!out.length){ list.innerHTML='<div class="empty">Keine Airline passt zu diesem Filter.</div>'; fx(r,c,n); return; }
+    list.innerHTML=out.map(function(x){
+      var viz='';
+      if(x.fit && x.fit.a){ var lab=['Längste Seite','Mittlere','Kürzeste']; viz='<div class="viz">'+x.fit.a.map(function(v,i){return '<i class="'+(x.fit.ov[i]>0?'over':'')+'">'+lab[i]+' '+f(v)+' / '+f(x.fit.b[i])+'</i>'}).join('')+'</div>'; }
+      return '<div class="al '+x.s+'"><div class="bar"></div><div class="main"><div class="nm">'+x.name+'<span class="cat">'+CAT[x.cat]+'</span></div><div class="why">'+x.why+'</div>'+viz+
+        '<div class="rule">Trolley: '+ruleTxt(x.t)+(x.t.kg?', '+f(x.t.kg)+' kg'+(x.t.kgT?' gesamt':''):(x.t.ku?', Gewicht nicht geprüft':', ohne Gewichtsgrenze'))+' · Kleine Tasche: '+ruleTxt(x.p)+' · <a href="'+x.q+'" target="_blank" rel="noopener nofollow">Quelle</a></div></div><div class="st">'+ICO[x.s]+x.lab+'</div></div>';
+    }).join('');
+    fx(r,c,n);
+    // Link für Teilen nur intern merken, die Adressleiste bleibt unverändert sauber
+    var u=new URLSearchParams(); u.set('m',mode); u.set('d',r.d.join('x')); if(r.kg!=null) u.set('kg',r.kg);
+    shareUrl='https://tigreisen.de/handgepaeck-checker?'+u.toString();
+    [].forEach.call(document.querySelectorAll('#tighg .chip'),function(b){var p=PRE[+b.dataset.i];b.classList.toggle('on',p.m===mode&&p.d.join()===r.d.join())});
+  }
+
+  function setMode(m){ mode=m; root.querySelector('.seg').setAttribute('data-m',m); $('mTrolley').setAttribute('aria-pressed',m==='t'); $('mSmall').setAttribute('aria-pressed',m==='s'); render(); }
+  $('mTrolley').onclick=function(){setMode('t')}; $('mSmall').onclick=function(){setMode('s')};
+  ['dL','dB','dH','kg','q'].forEach(function(id){$(id).addEventListener('input',function(){fxQuiet=(id==='q');render();fxQuiet=false;})});
+  ['cat','show'].forEach(function(id){$(id).addEventListener('change',render)});
+  $('presets').innerHTML=PRE.map(function(p,i){return '<button class="chip" type="button" data-i="'+i+'">'+p.n+'</button>'}).join('');
+  $('presets').addEventListener('click',function(e){var b=e.target.closest('.chip'); if(!b) return; var p=PRE[+b.dataset.i]; $('dL').value=p.d[0];$('dB').value=p.d[1];$('dH').value=p.d[2]; setMode(p.m);});
+
+  function toast(t){var el=$('toast'); el.textContent=t; el.classList.add('on'); setTimeout(function(){el.classList.remove('on')},1800);}
+  function copy(t,msg){ if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(function(){toast(msg)});} else {var ta=document.createElement('textarea');ta.value=t;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');toast(msg)}catch(e){};ta.remove();} }
+  var shareUrl='https://tigreisen.de/handgepaeck-checker';
+  $('share').onclick=function(){ var url=shareUrl; if(navigator.share){navigator.share({title:'Handgepäck Checker',text:'Passt mein Koffer? Ergebnis für 55 Airlines',url:url}).catch(function(){})} else copy(url,'Link kopiert'); };
+  var EMB='<iframe src="https://tigreisen.de/handgepaeck-checker?embed=1" width="100%" height="900" style="border:0" title="Handgepäck Checker" loading="lazy"></iframe>\n<p>Quelle: <a href="https://tigreisen.de/handgepaeck-checker">Handgepäck Checker für 55 Airlines vom T.I.G. Reisecenter Düsseldorf</a></p>';
+  $('embedCode').textContent=EMB; $('copyEmbed').onclick=function(){copy(EMB,'Code kopiert')};
+
+  // Vergleichstabelle (SEO Text und Übersicht)
+  $('cmp').querySelector('tbody').innerHTML=A.map(function(x){var t=x[2],p=x[3];return '<tr><td><strong>'+x[0]+'</strong><br><small>'+CAT[x[1]]+'</small></td><td>'+ruleTxt(t)+(t.inc?'':'<br><small>'+(t.n||'nicht in jedem Tarif')+'</small>')+'</td><td>'+ruleTxt(p)+'</td><td>'+(t.kg?f(t.kg)+' kg'+(t.kgT?' gesamt':''):'keine Angabe')+(p&&p.kg?'<br><small>Tasche '+f(p.kg)+' kg</small>':'')+'</td></tr>'}).join('');
+  $('stand').textContent=STAND;
+
+  // Startwerte aus URL
+  var sp=new URLSearchParams(location.search), isEmbed=sp.get('embed')==='1';
+  if(isEmbed) root.classList.add('embedded');
+  if(sp.get('d')){ var dd=sp.get('d').split('x').map(Number); if(dd.length===3&&dd.every(function(v){return v>0})){$('dL').value=dd[0];$('dB').value=dd[1];$('dH').value=dd[2];} }
+  if(sp.get('kg')) $('kg').value=sp.get('kg');
+  mode = sp.get('m')==='s' ? 's' : 't';
+  setMode(mode);
+
+  /* Sprungknopf "Ergebnis ansehen": scrollIntoView statt Raute Link */
+  $('miniRes').addEventListener('click', function(){ $('ergebnis').scrollIntoView({behavior: RM ? 'auto' : 'smooth', block:'start'}); });
+
+  /* FAQ: nur eine Frage offen, Tastatur mit Pfeilen, Pos1, Ende */
+  var fq = [].slice.call(root.querySelectorAll('.hg-faq-q'));
+  function faqSet(b, o){ b.closest('.hg-faq-i').classList.toggle('hg-open', o); b.setAttribute('aria-expanded', o ? 'true' : 'false'); }
+  fq.forEach(function(b, i){
+    faqSet(b, false);
+    b.addEventListener('click', function(){ var o = b.getAttribute('aria-expanded') !== 'true'; fq.forEach(function(x){ if (x !== b) faqSet(x, false); }); faqSet(b, o); });
+    b.addEventListener('keydown', function(e){ var j = null, k = e.key;
+      if (k === 'ArrowDown') j = (i+1) % fq.length; else if (k === 'ArrowUp') j = (i-1+fq.length) % fq.length; else if (k === 'Home') j = 0; else if (k === 'End') j = fq.length-1;
+      if (j !== null){ e.preventDefault(); fq[j].focus(); } });
+  });
+
+  /* Quellen: weich auf und zu */
+  var sq = $('tighg-sq'), st = sq.querySelector('.hg-src-t');
+  function srcSet(o){ sq.closest('.hg-src').classList.toggle('hg-open', o); sq.setAttribute('aria-expanded', o ? 'true' : 'false'); st.textContent = o ? 'Quellen ausblenden' : 'Alle Quellen anzeigen'; }
+  srcSet(false);
+  sq.addEventListener('click', function(){ var o = sq.getAttribute('aria-expanded') !== 'true'; srcSet(o);
+    if (!o && sq.getBoundingClientRect().top < 0) sq.scrollIntoView({behavior: RM ? 'auto' : 'smooth', block:'center'}); });
+
+  /* Sanftes Einblenden beim Scrollen, beim Hochscrollen wieder aus */
+  if (!RM && 'IntersectionObserver' in window){
+    var rvEl = [].slice.call(root.querySelectorAll('.cta, section.txt > h2, section.txt > p, section.txt > .tablewrap, section.txt > .hg-src, .hg-faq-i, .embed, footer.ft'));
+    var io = new IntersectionObserver(function(es){
+      var k = 0;
+      es.forEach(function(e){
+        if (e.isIntersecting){ e.target.style.transitionDelay = (Math.min(k++, 4)*80) + 'ms'; e.target.classList.add('hg-in'); (function(t){ setTimeout(function(){ if (t.classList.contains('hg-in')) t.style.transitionDelay = ''; }, 1100); })(e.target); }
+        else if (e.boundingClientRect.top > 0){ e.target.style.transitionDelay = '0ms'; e.target.classList.remove('hg-in'); }
+      });
+    }, {rootMargin:'0px 0px -8% 0px'});
+    rvEl.forEach(function(el){ if (el.getBoundingClientRect().top > innerHeight){ el.classList.add('hg-rv'); io.observe(el); } });
+  }
+})();
+</script>
