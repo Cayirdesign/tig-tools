@@ -2,6 +2,7 @@
 
 Neueste oben. Vollstaendig: aenderungsprotokoll.jsonl (wird nie geloescht).
 
+- 2026-12-12 18:06 · Status geaendert · Egyptair: OK -> BLOCKIERT (Bot Schutz oder HTTP 200)
 - 2026-12-12 17:03 · Status geaendert · Ryanair: OK -> BLOCKIERT (Bot Schutz oder HTTP 403)
 - 2026-12-12 17:02 · Status geaendert · Corendon Airlines: OK -> BLOCKIERT (Bot Schutz oder HTTP 403)
 - 2026-12-12 15:48 · Status geaendert · SunExpress: OK -> BLOCKIERT (Bot Schutz oder HTTP 403)
