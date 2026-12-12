@@ -2,6 +2,12 @@
 
 Neueste oben. Vollstaendig: aenderungsprotokoll.jsonl (wird nie geloescht).
 
+- 2026-12-12 10:05 · Status geaendert · Swiss: TEILWEISE -> BLOCKIERT (Bot Schutz oder HTTP 403)
+- 2026-12-11 10:10 · Status geaendert · Swiss: BLOCKIERT -> TEILWEISE (Seite zeigt keinen abweichenden Wert, aber nicht alle unsere Werte: Kleine Tasche Masse)
+- 2026-12-11 04:09 · Status geaendert · Swiss: TEILWEISE -> BLOCKIERT (Bot Schutz oder HTTP 403)
+- 2026-12-11 04:08 · Status geaendert · Brussels Airlines: BLOCKIERT -> TEILWEISE (Seite zeigt keinen abweichenden Wert, aber nicht alle unsere Werte: Kleine Tasche Masse)
+- 2026-12-10 21:57 · Status geaendert · Brussels Airlines: TEILWEISE -> BLOCKIERT (Bot Schutz oder HTTP 403)
+- 2026-12-10 17:35 · Status geaendert · Brussels Airlines: BLOCKIERT -> TEILWEISE (Seite zeigt keinen abweichenden Wert, aber nicht alle unsere Werte: Kleine Tasche Masse)
 - 2026-12-10 11:07 · Status geaendert · Brussels Airlines: TEILWEISE -> BLOCKIERT (Bot Schutz oder HTTP 403)
 - 2026-12-10 04:06 · Alarm · EL AL: unsicher: Airline Seite blockt automatische Abrufe, Handpruefung fehlt. Wird im Checker mit 'zuletzt bestaetigt am' angezeigt, nicht geraten. Bitte von Hand pruefen.
 - 2026-12-10 04:06 · System · -: Start Aenderungsprotokoll. Handpruefung vom 29.11.2026 (Checker Recherche) fuer 52 Airlines uebernommen, gilt bis 30.12.2026.
