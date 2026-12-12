@@ -2561,7 +2561,7 @@
      "laptop bag",
      "handbagage"
     ],
-    "selektor": "#maincontent",
+    "selektor": null,
     "selektor_text": "Home\n Information\n Luggage info\n Handgepäck\nHandgepäck\nWas können Sie mit an Bord nehmen? \n\nSind Sie bereit für Ihr nächstes Abenteuer, wissen aber nicht, wie v"
    },
    "modus": "chrome",

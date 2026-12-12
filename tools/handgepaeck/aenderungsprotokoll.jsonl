@@ -18,3 +18,5 @@
 {"zeit": "2026-12-12T15:38:11+01:00", "art": "status", "airline": "Icelandair", "text": "OK -> BLOCKIERT (Bot Schutz oder HTTP 403)", "quelle": "https://www.icelandair.com/support/pre-flight/vacation-packages-faqs/"}
 {"zeit": "2026-12-12T15:38:35+01:00", "art": "status", "airline": "Brussels Airlines", "text": "TEILWEISE -> BLOCKIERT (Bot Schutz oder HTTP 403)", "quelle": "https://www.brusselsairlines.com/gb/en/extra-services/baggage/terms-and-conditions-baggage-sale"}
 {"zeit": "2026-12-12T15:38:59+01:00", "art": "status", "airline": "KM Malta Airlines", "text": "OK -> BLOCKIERT (Bot Schutz oder HTTP 403)", "quelle": "https://kmmaltairlines.com/en/baggage-information/cabin-baggage-allowance"}
+{"zeit": "2026-12-12T15:47:38+01:00", "art": "status", "airline": "SAS", "text": "OK -> BLOCKIERT (Bot Schutz oder HTTP 403)", "quelle": "https://www.flysas.com/en/travel-info/ticket-types/regular"}
+{"zeit": "2026-12-12T15:48:01+01:00", "art": "status", "airline": "SunExpress", "text": "OK -> BLOCKIERT (Bot Schutz oder HTTP 403)", "quelle": "https://www.sunexpress.com/de-de/information/gepaeckinformationen/handgepaeck"}
