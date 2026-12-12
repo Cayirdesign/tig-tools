@@ -618,8 +618,8 @@
      "laptop bag",
      "handbagage"
     ],
-    "selektor": null,
-    "selektor_text": "Weight Restrictions\n\nEach passenger over the age of two may only carry 1 carry-on bag (cabin baggage) at a time. The cabin baggage must not weigh more than 10 k"
+    "selektor": "#anchor1",
+    "selektor_text": "Weight Restrictions Each passenger over the age of two may only carry 1 carry-on bag (cabin baggage) at a time. The cabin baggage must not weigh more than 10 kg"
    },
    "modus": "chrome",
    "unsere_werte": {
@@ -645,7 +645,7 @@
    "kandidaten": [],
    "hinweis": [],
    "im_tool": true,
-   "kalibriert": "2026-12-05T13:59:33+01:00"
+   "kalibriert": "2026-12-13T00:01:57+01:00"
   },
   {
    "name": "Croatia Airlines",
@@ -2276,8 +2276,8 @@
      "laptop bag",
      "handbagage"
     ],
-    "selektor": null,
-    "selektor_text": "Ryanair’s Bag Policy\n\nAll fares include one small personal bag (40 x 30 x 20 cm) that must fit under the seat. Additional options include Priority boarding with"
+    "selektor": "#page-container > div > article",
+    "selektor_text": "Ryanair’s Bag Policy All fares include one small personal bag (40 x 30 x 20 cm) that must fit under the seat. Additional options include Priority boarding with "
    },
    "modus": "chrome",
    "unsere_werte": {
@@ -2302,7 +2302,7 @@
    "kandidaten": [],
    "hinweis": [],
    "im_tool": true,
-   "kalibriert": "2026-12-05T14:10:43+01:00"
+   "kalibriert": "2026-12-13T00:02:08+01:00"
   },
   {
    "name": "SAS",
