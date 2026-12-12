@@ -2,6 +2,12 @@
 
 Neueste oben. Vollstaendig: aenderungsprotokoll.jsonl (wird nie geloescht).
 
+- 2026-12-12 15:38 · Status geaendert · KM Malta Airlines: OK -> BLOCKIERT (Bot Schutz oder HTTP 403)
+- 2026-12-12 15:38 · Status geaendert · Brussels Airlines: TEILWEISE -> BLOCKIERT (Bot Schutz oder HTTP 403)
+- 2026-12-12 15:38 · Status geaendert · Icelandair: OK -> BLOCKIERT (Bot Schutz oder HTTP 403)
+- 2026-12-12 15:37 · Status geaendert · Eurowings: OK -> BLOCKIERT (Bot Schutz oder HTTP 403)
+- 2026-12-12 15:37 · Status geaendert · Vueling: OK -> BLOCKIERT (Bot Schutz oder HTTP 403)
+- 2026-12-12 15:37 · Status geaendert · Transavia: TEILWEISE -> BLOCKIERT (Bot Schutz oder HTTP 403)
 - 2026-12-12 14:17 · Status geaendert · Lufthansa: OK -> BLOCKIERT (Bot Schutz oder HTTP 403)
 - 2026-12-12 14:17 · Status geaendert · Edelweiss: OK -> BLOCKIERT (Bot Schutz oder HTTP 403)
 - 2026-12-12 14:16 · Status geaendert · Discover Airlines: TEILWEISE -> BLOCKIERT (Bot Schutz oder HTTP 403)

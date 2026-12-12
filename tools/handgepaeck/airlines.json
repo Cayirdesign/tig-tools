@@ -1252,7 +1252,7 @@
      "laptop bag",
      "handbagage"
     ],
-    "selektor": "#site > main",
+    "selektor": null,
     "selektor_text": "Häufige Fragen rund um deine Reise mit uns\nGepäck\nHandgepäck\nGepäck\nAufgabegepäck\nHandgepäck\nSport- und Sondergepäck\nGepäckbeschädigung\nGepäckverlust\nEntschädig"
    },
    "modus": "chrome",
@@ -1594,7 +1594,7 @@
      "laptop bag",
      "handbagage"
     ],
-    "selektor": "#site > main > div:nth-of-type(2) > div > section",
+    "selektor": null,
     "selektor_text": "CABIN BAGGAGE\nGet to know our Cabin Baggage Allowance\n\nFind out more about what cabin baggage you can carry on your flight. Please read through to the end for a"
    },
    "modus": "chrome",
@@ -2796,7 +2796,7 @@
      "laptop bag",
      "handbagage"
     ],
-    "selektor": "#main-content",
+    "selektor": null,
     "selektor_text": "Help center Baggage Cabin baggage What are the cabin bag fees? You can purchase an additional cabin bag while booking your flight or later, before check-in and "
    },
    "modus": "chrome",
@@ -3089,7 +3089,7 @@
      "laptop bag",
      "handbagage"
     ],
-    "selektor": "#main-content > div:nth-of-type(2) > article",
+    "selektor": null,
     "selektor_text": "Equipaje de mano (Maletas de mano)\n\nCondiciones del equipaje que puedes llevar contigo en el avión dependiendo de tu tarifa:\n\nTarifa Fly Light\n\n \n\n\t\n\nTarifa Fly"
    },
    "modus": "chrome",
