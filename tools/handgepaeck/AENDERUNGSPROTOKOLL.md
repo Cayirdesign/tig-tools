@@ -2,6 +2,7 @@
 
 Neueste oben. Vollstaendig: aenderungsprotokoll.jsonl (wird nie geloescht).
 
+- 2026-12-12 22:43 · Status geaendert · Vueling: BLOCKIERT -> OK
 - 2026-12-12 21:29 · Status geaendert · British Airways: BLOCKIERT -> OK
 - 2026-12-12 18:06 · Status geaendert · Egyptair: OK -> BLOCKIERT (Bot Schutz oder HTTP 200)
 - 2026-12-12 17:03 · Status geaendert · Ryanair: OK -> BLOCKIERT (Bot Schutz oder HTTP 403)

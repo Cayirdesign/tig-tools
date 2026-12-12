@@ -24,3 +24,4 @@
 {"zeit": "2026-12-12T17:03:29+01:00", "art": "status", "airline": "Ryanair", "text": "OK -> BLOCKIERT (Bot Schutz oder HTTP 403)", "quelle": "https://help.ryanair.com/hc/en-gb/articles/12888036565521-Ryanair-s-Bag-Policy"}
 {"zeit": "2026-12-12T18:06:00+01:00", "art": "status", "airline": "Egyptair", "text": "OK -> BLOCKIERT (Bot Schutz oder HTTP 200)", "quelle": "https://www.egyptair.com/en/fly/baggage/Pages/carry-on-baggage.aspx"}
 {"zeit": "2026-12-12T21:29:26+01:00", "art": "status", "airline": "British Airways", "text": "BLOCKIERT -> OK", "quelle": "https://www.britishairways.com/content/en/us/information/baggage-essentials"}
+{"zeit": "2026-12-12T22:43:22+01:00", "art": "status", "airline": "Vueling", "text": "BLOCKIERT -> OK", "quelle": "https://help.vueling.com/hc/es/articles/19798835176081-Equipaje-de-mano-Maletas-de-mano"}
