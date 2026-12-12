@@ -2,6 +2,11 @@
 
 Neueste oben. Vollstaendig: aenderungsprotokoll.jsonl (wird nie geloescht).
 
+- 2026-12-12 14:17 · Status geaendert · Lufthansa: OK -> BLOCKIERT (Bot Schutz oder HTTP 403)
+- 2026-12-12 14:17 · Status geaendert · Edelweiss: OK -> BLOCKIERT (Bot Schutz oder HTTP 403)
+- 2026-12-12 14:16 · Status geaendert · Discover Airlines: TEILWEISE -> BLOCKIERT (Bot Schutz oder HTTP 403)
+- 2026-12-12 14:16 · Status geaendert · Austrian Airlines: OK -> BLOCKIERT (Bot Schutz oder HTTP 403)
+- 2026-12-12 14:15 · Status geaendert · Smartwings: BLOCKIERT -> OK
 - 2026-12-12 10:05 · Status geaendert · Swiss: TEILWEISE -> BLOCKIERT (Bot Schutz oder HTTP 403)
 - 2026-12-11 10:10 · Status geaendert · Swiss: BLOCKIERT -> TEILWEISE (Seite zeigt keinen abweichenden Wert, aber nicht alle unsere Werte: Kleine Tasche Masse)
 - 2026-12-11 04:09 · Status geaendert · Swiss: TEILWEISE -> BLOCKIERT (Bot Schutz oder HTTP 403)

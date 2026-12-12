@@ -912,7 +912,7 @@
      "laptop bag",
      "handbagage"
     ],
-    "selektor": "#container-72f1f7b65e > div > div:nth-of-type(1) > div > div > div:nth-of-type(3) > div",
+    "selektor": null,
     "selektor_text": "Was als Handgepäck mit auf den Flieger darf\n\nTragen Sie, was Ihnen besonders wertvoll ist, im Handgepäck bei sich. Damit Sie es in der Gepäckablage oder unter d"
    },
    "modus": "chrome",
@@ -2447,8 +2447,8 @@
      "laptop bag",
      "handbagage"
     ],
-    "selektor": null,
-    "selektor_text": null
+    "selektor": "body > div:nth-of-type(3) > div:nth-of-type(1) > main",
+    "selektor_text": "Smartwings Travel Information Travel fares and classes Travel fares and classes Travel fares and classes SERVICES AND BENEFITS LITE PLUS Smart Tip FLEX BUSINESS"
    },
    "modus": "chrome",
    "unsere_werte": {
@@ -2467,7 +2467,8 @@
    },
    "kandidaten": [],
    "hinweis": [],
-   "im_tool": true
+   "im_tool": true,
+   "kalibriert": "2026-12-12T14:15:12+01:00"
   },
   {
    "name": "South African Airways",
