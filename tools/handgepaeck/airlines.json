@@ -617,7 +617,7 @@
      "laptop bag",
      "handbagage"
     ],
-    "selektor": "#anchor1",
+    "selektor": null,
     "selektor_text": "Weight Restrictions\n\nEach passenger over the age of two may only carry 1 carry-on bag (cabin baggage) at a time. The cabin baggage must not weigh more than 10 k"
    },
    "modus": "chrome",
@@ -2275,7 +2275,7 @@
      "laptop bag",
      "handbagage"
     ],
-    "selektor": "#page-container > div > article",
+    "selektor": null,
     "selektor_text": "Ryanair’s Bag Policy\n\nAll fares include one small personal bag (40 x 30 x 20 cm) that must fit under the seat. Additional options include Priority boarding with"
    },
    "modus": "chrome",

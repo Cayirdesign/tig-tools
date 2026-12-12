@@ -20,3 +20,5 @@
 {"zeit": "2026-12-12T15:38:59+01:00", "art": "status", "airline": "KM Malta Airlines", "text": "OK -> BLOCKIERT (Bot Schutz oder HTTP 403)", "quelle": "https://kmmaltairlines.com/en/baggage-information/cabin-baggage-allowance"}
 {"zeit": "2026-12-12T15:47:38+01:00", "art": "status", "airline": "SAS", "text": "OK -> BLOCKIERT (Bot Schutz oder HTTP 403)", "quelle": "https://www.flysas.com/en/travel-info/ticket-types/regular"}
 {"zeit": "2026-12-12T15:48:01+01:00", "art": "status", "airline": "SunExpress", "text": "OK -> BLOCKIERT (Bot Schutz oder HTTP 403)", "quelle": "https://www.sunexpress.com/de-de/information/gepaeckinformationen/handgepaeck"}
+{"zeit": "2026-12-12T17:02:05+01:00", "art": "status", "airline": "Corendon Airlines", "text": "OK -> BLOCKIERT (Bot Schutz oder HTTP 403)", "quelle": "https://www.corendonairlines.com/baggage-allowance/hand-luggage"}
+{"zeit": "2026-12-12T17:03:29+01:00", "art": "status", "airline": "Ryanair", "text": "OK -> BLOCKIERT (Bot Schutz oder HTTP 403)", "quelle": "https://help.ryanair.com/hc/en-gb/articles/12888036565521-Ryanair-s-Bag-Policy"}
