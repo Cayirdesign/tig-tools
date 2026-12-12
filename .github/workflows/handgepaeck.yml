@@ -61,6 +61,10 @@ jobs:
           key: robots-${{ github.run_id }}
           restore-keys: robots-
 
+      - name: Selbsttest Selbstkorrektur (kuenstliche Abweichung in Temp Kopie, Live Daten bleiben unberuehrt)
+        if: github.event_name != 'schedule'
+        run: python tools/handgepaeck/test_selbstkorrektur.py
+
       - name: Pruefen (Schnellpruefung, Browser Pruefung, Abschluss)
         if: github.event_name != 'push'
         env:

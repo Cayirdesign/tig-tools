@@ -22,6 +22,9 @@ BEREICH = {
     "trolley": {"d": [(45, 60), (30, 45), (15, 30)], "kg": (5, 15)},
     "tasche": {"d": [(25, 46), (20, 36), (10, 25)], "kg": (2, 10)},
 }
+# Schutz der automatischen Korrektur (Alpay 12.12.2026): unplausible Werte nie automatisch, nur Alarm.
+SCHUTZ = {"cm_min": 10, "cm_max": 80, "sprung_max": 0.30}
+
 STANDARD_CONFIG = {
     "min_intervall_std": 6,
     "max_airlines_pro_lauf": 20,
@@ -95,6 +98,44 @@ def _kandidat(feld, eintrag, werte):
     return None
 
 
+def _fmt(wert):
+    if isinstance(wert, (list, tuple)):
+        return "x".join("%g" % v for v in wert) + " cm"
+    return "%g kg" % wert if isinstance(wert, (int, float)) else str(wert)
+
+
+def pruefe_plausibel(feld, ziel_alt, kand, config=None):
+    """Schutz vor Fehlkorrekturen. Gibt (True, "") oder (False, Grund) zurueck.
+    Masse: jede Seite zwischen cm_min und cm_max; Gewicht im BEREICH; Sprung je Wert hoechstens sprung_max."""
+    c = dict(SCHUTZ)
+    c.update({k[7:]: v for k, v in (config or {}).items() if k.startswith("schutz_")})
+    teil = "trolley" if feld.startswith("Trolley") else "tasche"
+    ziel_alt = ziel_alt if isinstance(ziel_alt, dict) else {}
+    if "Masse" in feld:
+        neu = sorted((float(v) for v in kand), reverse=True)
+        if len(neu) != 3:
+            return False, "keine drei Masse"
+        for v in neu:
+            if v < c["cm_min"] or v > c["cm_max"]:
+                return False, "unplausibler Wert %g cm (erlaubt %g bis %g cm)" % (v, c["cm_min"], c["cm_max"])
+        alt = sorted((float(v) for v in (ziel_alt.get("d") or [])), reverse=True)
+        if len(alt) == 3:
+            for a, n in zip(alt, neu):
+                if a > 0 and abs(n - a) / a > c["sprung_max"]:
+                    return False, "Sprung %g -> %g cm groesser als %d%%" % (a, n, round(c["sprung_max"] * 100))
+        return True, ""
+    if "Gewicht" in feld:
+        lo, hi = BEREICH[teil]["kg"]
+        n = float(kand)
+        if not lo <= n <= hi:
+            return False, "unplausibles Gewicht %g kg (erlaubt %g bis %g kg)" % (n, lo, hi)
+        a = ziel_alt.get("kg")
+        if isinstance(a, (int, float)) and a > 0 and abs(n - a) / a > c["sprung_max"]:
+            return False, "Sprung %g -> %g kg groesser als %d%%" % (a, n, round(c["sprung_max"] * 100))
+        return True, ""
+    return False, "unbekanntes Feld"
+
+
 def aktualisiere(z, e, stand_airline, config):
     """Pflegt den Eintrag nach einer Pruefung. Gibt Ereignisse zurueck."""
     ereignisse = []
@@ -127,21 +168,27 @@ def aktualisiere(z, e, stand_airline, config):
         kand_json = list(kand) if isinstance(kand, tuple) else kand
         if alt_v and alt_v["wert"] == kand_json:
             abstand = (jetzt - dt.datetime.fromisoformat(alt_v["zeit"])).total_seconds() / 60
-            if abstand >= config.get("zweite_lesung_min_abstand_min", 50) and alarm_modus:
-                # GitHub Fassung: Alarm statt Korrektur. Werte bleiben, Abweichung wird vermerkt und gemeldet.
+            teil = "trolley" if feld.startswith("Trolley") else "tasche"
+            grund = ""
+            if abstand >= config.get("zweite_lesung_min_abstand_min", 50) and not alarm_modus:
+                ok, grund = pruefe_plausibel(feld, eintrag.get(teil), kand, config)
+            if abstand >= config.get("zweite_lesung_min_abstand_min", 50) and (alarm_modus or grund):
+                # Alarm statt Korrektur (Alarm Modus oder Schutz greift). Werte bleiben, Abweichung wird gemeldet.
                 offen = eintrag.setdefault("offene_abweichungen", [])
-                if not any(o["feld"] == feld and o["neu"] == kand_json for o in offen):
+                if not any(o["feld"] == feld and o["neu"] == kand_json and not o.get("erledigt") for o in offen):
                     offen.append({"feld": feld, "alt": p["alt"], "neu": kand_json, "seit": alt_v["zeit"],
-                                  "bestaetigt": e["zeit"], "quelle": e.get("end_url") or e.get("url")})
-                    ereignisse.append({"art": "abweichung_bestaetigt", "feld": feld, "alt": p["alt"], "neu": kand})
+                                  "bestaetigt": e["zeit"], "quelle": e.get("end_url") or e.get("url"),
+                                  "grund": grund or "Alarm Modus (auto_korrektur aus)"})
+                    ereignisse.append({"art": "abweichung_bestaetigt", "feld": feld, "alt": p["alt"], "neu": kand,
+                                       "grund": grund})
                 # schon gemeldet: kein neues Ereignis, Alarm steht in offene_abweichungen
                 continue
             if abstand >= config.get("zweite_lesung_min_abstand_min", 50):
-                teil = "trolley" if feld.startswith("Trolley") else "tasche"
                 ziel = eintrag.get(teil)
                 if not isinstance(ziel, dict):
                     ziel = {}
                 vorher = json.dumps(ziel, ensure_ascii=False)
+                alt_anzeige = _fmt(ziel.get("d") if "Masse" in feld else ziel.get("kg"))
                 if "Masse" in feld:
                     ziel["d"] = list(kand)
                     ziel.pop("u", None)
@@ -152,7 +199,11 @@ def aktualisiere(z, e, stand_airline, config):
                                                "neu": kand, "quelle": e.get("end_url") or e.get("url"),
                                                "vorher": vorher, "lesungen": [alt_v["zeit"], e["zeit"]]})
                 vorschlaege.pop(feld, None)
-                ereignisse.append({"art": "korrigiert", "feld": feld, "alt": p["alt"], "neu": kand})
+                for o in eintrag.get("offene_abweichungen", []):
+                    if o.get("feld") == feld and not o.get("erledigt"):
+                        o["erledigt"] = jetzt_iso()  # Eintrag bleibt als Verlauf erhalten
+                ereignisse.append({"art": "korrigiert", "feld": feld, "alt": p["alt"], "neu": kand,
+                                   "alt_anzeige": alt_anzeige, "neu_anzeige": _fmt(kand)})
                 continue
             ereignisse.append({"art": "warte_zweite_lesung", "feld": feld, "alt": p["alt"], "neu": kand})
         else:

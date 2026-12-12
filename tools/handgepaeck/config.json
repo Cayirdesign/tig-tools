@@ -1,10 +1,13 @@
 {
  "min_intervall_std": 1,
  "max_airlines_pro_lauf": 8,
- "auto_korrektur": false,
+ "auto_korrektur": true,
+ "schutz_cm_min": 10,
+ "schutz_cm_max": 80,
+ "schutz_sprung_max": 0.3,
  "zweite_lesung_min_abstand_min": 50,
  "veroeffentlichen": true,
  "takt_hinweis": "GitHub Actions alle 30 Min (Minute 7 und 37). Schnellpruefung ohne Browser fuer alle lesbaren Airlines je Lauf, Browser Pruefung hoechstens 8 Airlines je Lauf, je Airline hoechstens 1x pro Stunde, nach Schnell OK erst nach 6 Std.",
  "zweite_lesung_alarm": true,
- "hinweis": "GitHub Fassung: keine automatische Korrektur. Zwei gleiche abweichende Lesungen im Abstand von mindestens 50 Minuten loesen einen Alarm aus (Issue + optional ntfy), die Daten bleiben unveraendert, bis ein Mensch korrigiert."
+ "hinweis": "Selbstkorrektur an (Alpay 12.12.2026, wie Mac Waechter): zwei gleiche abweichende Lesungen im Abstand von mindestens 50 Minuten aktualisieren handgepaeck.json automatisch, Eintrag im Aenderungsprotokoll, Push 'alt -> neu' ueber NTFY_TOPIC. Schutz: Masse unter 10 cm oder ueber 80 cm, Gewicht ausserhalb des ueblichen Bereichs oder Spruenge ueber 30 Prozent werden NICHT korrigiert, nur Alarm (Issue + ntfy). Zurueck zum reinen Alarm: auto_korrektur auf false."
 }

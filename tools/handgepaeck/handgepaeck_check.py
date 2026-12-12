@@ -572,6 +572,15 @@ def push(titel, text, prio=4, link=None):
     return _melden_push(titel, text, prio, link)
 
 
+def korrektur_meldung(k):
+    """Titel und Text fuer den Push einer automatischen Korrektur (alt -> neu)."""
+    alt, neu = k.get("alt_anzeige") or k["alt"], k.get("neu_anzeige") or k["neu"]
+    titel = "TIG Handgepaeck korrigiert: %s" % k["name"]
+    text = "%s %s: %s -> %s. Zwei gleiche Lesungen (mind. 50 Min Abstand), handgepaeck.json automatisch " \
+           "aktualisiert, Widget zeigt den neuen Wert. Quelle %s" % (k["name"], k["feld"], alt, neu, k.get("quelle") or "-")
+    return titel, text
+
+
 def zeile(e):
     if e["status"] == "ABWEICHUNG":
         f = [p for p in e["punkte"] if p["status"] == "abweichend"]
@@ -693,12 +702,17 @@ def main():
                     st["werte_fp"], st["werte_teile"] = _fp, _teile
                 for x in ev or []:
                     if x["art"] == "korrigiert":
-                        protokoll.eintrag("korrektur", a["name"], "%s: alt %s, neu %s (zwei gleiche Lesungen)" % (
-                            x["feld"], x["alt"], x["neu"]), quelle=e.get("end_url") or e.get("url"))
+                        protokoll.eintrag("korrektur", a["name"], "%s: %s -> %s (zwei gleiche Lesungen, mind. 50 Min "
+                                          "Abstand, handgepaeck.json automatisch aktualisiert)" % (
+                            x["feld"], x.get("alt_anzeige") or x["alt"], x.get("neu_anzeige") or x["neu"]),
+                            quelle=e.get("end_url") or e.get("url"), alt=x.get("alt_anzeige") or x["alt"],
+                            neu=x.get("neu_anzeige") or x["neu"])
                     elif x["art"] == "abweichung_bestaetigt":
                         protokoll.eintrag("alarm", a["name"], "%s: alt %s, Seite zeigt %s, zwei gleiche Lesungen im Abstand "
-                                          "von mindestens 50 Min. NICHT automatisch korrigiert, bitte von Hand pruefen "
-                                          "und in handgepaeck.json uebernehmen." % (x["feld"], x["alt"], x["neu"]),
+                                          "von mindestens 50 Min. NICHT automatisch korrigiert%s, bitte von Hand pruefen "
+                                          "und in handgepaeck.json uebernehmen." % (
+                                              x["feld"], x["alt"], x["neu"],
+                                              (" (Schutz: %s)" % x["grund"]) if x.get("grund") else ""),
                                           quelle=e.get("end_url") or e.get("url"))
                     elif x["art"] in ("unsicher", "erste_lesung", "warte_zweite_lesung"):
                         protokoll.eintrag("unsicher", a["name"], "%s: alt %s, Seite zeigt %s (%s), nichts geaendert" % (
@@ -764,15 +778,19 @@ def main():
     open(os.path.join(BERICHTE, "handgepaeck_%s.md" % stempel), "w", encoding="utf-8").write("\n".join(md) + "\n")
     open(os.path.join(BERICHTE, "handgepaeck_LETZTER.md"), "w", encoding="utf-8").write("\n".join(md) + "\n")
 
+    # Selbstkorrektur: jede Korrektur bekommt einen eigenen Push "alt -> neu" (nie im Sammelpush versteckt).
     for k in korrekturen:
-        meldungen.append({"name": k["name"], "status": "KORRIGIERT", "url": k.get("quelle") or "",
-                          "info": "handgepaeck.json automatisch korrigiert (2 gleiche Lesungen): %s alt %s, neu %s" % (
-                              k["feld"], k["alt"], k["neu"])})
+        titel, text = korrektur_meldung(k)
+        if not args.ohne_push:
+            log("Push Korrektur: %s" % push(titel, text, 4, k.get("quelle")))
+        print(text)
     for k in bestaetigt:
         meldungen.append({"name": k["name"], "status": "ABWEICHUNG BESTAETIGT", "url": k.get("quelle") or "",
                           "end_url": k.get("quelle") or "",
                           "info": "zwei gleiche Lesungen (mind. 50 Min Abstand): %s alt %s, Seite zeigt %s. "
-                                  "Nicht automatisch korrigiert, bitte von Hand pruefen." % (k["feld"], k["alt"], k["neu"])})
+                                  "Nicht automatisch korrigiert%s, bitte von Hand pruefen." % (
+                                      k["feld"], k["alt"], k["neu"],
+                                      (" (Schutz: %s)" % k["grund"]) if k.get("grund") else "")})
     if meldungen:
         text = "\n".join(zeile(e) for e in meldungen)
         if not args.ohne_push:
