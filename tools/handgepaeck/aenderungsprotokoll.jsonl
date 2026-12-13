@@ -27,3 +27,4 @@
 {"zeit": "2026-12-12T22:43:22+01:00", "art": "status", "airline": "Vueling", "text": "BLOCKIERT -> OK", "quelle": "https://help.vueling.com/hc/es/articles/19798835176081-Equipaje-de-mano-Maletas-de-mano"}
 {"zeit": "2026-12-13T00:02:02+01:00", "art": "status", "airline": "Corendon Airlines", "text": "BLOCKIERT -> OK", "quelle": "https://www.corendonairlines.com/baggage-allowance/hand-luggage"}
 {"zeit": "2026-12-13T00:02:12+01:00", "art": "status", "airline": "Ryanair", "text": "BLOCKIERT -> OK", "quelle": "https://help.ryanair.com/hc/en-gb/articles/12888036565521-Ryanair-s-Bag-Policy"}
+{"zeit": "2026-12-13T01:00:37+01:00", "art": "status", "airline": "Egyptair", "text": "BLOCKIERT -> OK", "quelle": "https://www.egyptair.com/en/fly/baggage/Pages/carry-on-baggage.aspx"}
