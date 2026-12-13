@@ -618,7 +618,7 @@
      "laptop bag",
      "handbagage"
     ],
-    "selektor": "#anchor1",
+    "selektor": null,
     "selektor_text": "Weight Restrictions Each passenger over the age of two may only carry 1 carry-on bag (cabin baggage) at a time. The cabin baggage must not weigh more than 10 kg"
    },
    "modus": "chrome",
