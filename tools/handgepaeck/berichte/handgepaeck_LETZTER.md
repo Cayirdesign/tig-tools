@@ -1,9 +1,8 @@
-# Handgepaeck Pruefung 14.12.2026 23:54
+# Handgepaeck Pruefung 15.12.2026 00:20
 
 Unsere Angaben: handgepaeck.json (angelegt aus https://cayirdesign.de/uebergabe/tig-handgepaeck-701c3e1b/Checker_Vorschau.html, Stand Seite 29.11.2026)
-Ergebnis: BLOCKIERT 1, OK 2, WEG 1
+Ergebnis: BLOCKIERT 2, NICHT_LESBAR 1
 
-- Corendon Airlines: BLOCKIERT (Bot Schutz oder HTTP 403)
-- Oman Air: OK (Trolley Summe 115 cm Summe, Trolley Gewicht 7 kg)
-- Smartwings: OK (Trolley Masse 55x40x23 cm, Trolley Gewicht 8 kg)
-- Royal Jordanian: Gepaeck Seite weg (https://rj.com/en/info-and-tips/baggage-information/carry-on-pieces). Ersatz Kandidaten: https://www.rj.com/en/info-and-tips/baggage-information/carry-on-pieces. Bitte pruefen, nicht automatisch uebernommen.
+- EL AL: NICHT_LESBAR (Seite geladen, aber keine Masse oder Gewichte gefunden)
+- LOT Polish Airlines: BLOCKIERT (Bot Schutz oder HTTP 200)
+- Singapore Airlines: BLOCKIERT (Bot Schutz oder HTTP 404)

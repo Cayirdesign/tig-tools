@@ -40,3 +40,4 @@
 {"zeit": "2026-12-14T22:26:20+01:00", "art": "status", "airline": "Corendon Airlines", "text": "BLOCKIERT -> OK", "quelle": "https://www.corendonairlines.com/baggage-allowance/hand-luggage"}
 {"zeit": "2026-12-14T22:26:49+01:00", "art": "status", "airline": "Pegasus Airlines", "text": "OK -> BLOCKIERT (Bot Schutz oder HTTP 403)", "quelle": "https://www.flypgs.com/en/press-room/announcement/about-check-in-and-boarding-closure-times-and-cabin-baggage-requirements"}
 {"zeit": "2026-12-14T23:53:43+01:00", "art": "status", "airline": "Corendon Airlines", "text": "OK -> BLOCKIERT (Bot Schutz oder HTTP 403)", "quelle": "https://www.corendonairlines.com/baggage-allowance/hand-luggage"}
+{"zeit": "2026-12-15T00:20:00+01:00", "art": "status", "airline": "EL AL", "text": "BLOCKIERT -> NICHT_LESBAR (Seite geladen, aber keine Masse oder Gewichte gefunden)", "quelle": "https://www.elal.com/eng/pagenotfound?requestUrl=https:%2F%2Fwww.elal.com%2Feng%2Fpagenotfound"}
