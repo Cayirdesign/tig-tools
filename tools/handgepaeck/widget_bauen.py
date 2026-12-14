@@ -68,6 +68,18 @@ GP_JS = r"""
 CSS_GP = "#tighg .gp{white-space:nowrap}#tighg .gp-ok{color:#1d7a46}#tighg .gp-hand{color:inherit}#tighg .gp-pruef{color:#a15c00;white-space:normal}"
 
 
+NEU_DATENSTAND = (
+    '<p>Alle Airline Angaben stammen von den offiziellen Seiten der Airlines (Economy Class, günstigster Tarif). '
+    'Unser Daten Wächter prüft sie alle 30 Minuten automatisch und aktualisiert sie bei Änderungen.'
+    '<span id="tighgStand2" style="display:none"> Zuletzt geprüft: <span></span>.</span> '
+    'Wo eine Airline einen Wert nicht nennt, steht im Checker „keine geprüfte Angabe“ oder „Gewicht nicht geprüft“.</p>\n'
+    '<script>(function(){function go(){var a=document.getElementById(\'stand\'),b=document.getElementById(\'tighgStand2\');'
+    'if(!a||!b)return false;function s(){var t=(a.textContent||\'\').trim();if(t){b.firstElementChild.textContent=t;b.style.display=\'\';}}'
+    's();if(window.MutationObserver)new MutationObserver(s).observe(a,{childList:true,characterData:true,subtree:true});return true;}'
+    'if(!go())document.addEventListener(\'DOMContentLoaded\',go);})();</script>'
+)
+
+
 def main():
     import argparse
     ap = argparse.ArgumentParser()
@@ -108,6 +120,12 @@ def main():
     assert alt_stand in html, "Datenstand Satz nicht gefunden"
     html = html.replace(alt_stand, 'Zuletzt geprüft: <span id="stand"></span>. Unser Daten Wächter vergleicht die Angaben '
                         'regelmäßig mit den offiziellen Airline Seiten, jede Angabe')
+    # Datenstand Absatz (seit 14.12.2026): kein festes Datum mehr, "Zuletzt geprueft" kommt live aus #stand
+    alt_p = ('<p>Stand 29.11.2026: Alle 55 Airline Angaben wurden einzeln auf der offiziellen Seite der Airline geprüft '
+             '(Economy Class, günstigster Tarif). Wo eine Airline einen Wert nicht nennt, steht im Checker „keine geprüfte Angabe“ '
+             'oder „Gewicht nicht geprüft“. Wir prüfen die Angaben zweimal im Jahr.</p>')
+    assert html.count(alt_p) == 1, "Datenstand Absatz nicht gefunden"
+    html = html.replace(alt_p, NEU_DATENSTAND)
     html = html.replace("var STAND = '", GP_JS.replace("__G__", json.dumps(g, ensure_ascii=False)) + "  var STAND = '", 1)
     if z.get("stand_anzeige"):
         html = re.sub(r"var STAND = '[^']*';", "var STAND = '%s';" % z["stand_anzeige"], html, count=1)

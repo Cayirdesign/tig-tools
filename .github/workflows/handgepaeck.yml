@@ -2,6 +2,9 @@ name: Handgepaeck Waechter
 
 # Alle 30 Minuten (Minute 7 und 37, nicht zur vollen Stunde, da sind GitHub Server am vollsten).
 # Handstart: Reiter "Actions" > "Handgepaeck Waechter" > "Run workflow".
+# GitHub startet den Zeitplan real nur alle 1 bis 2,5 Std. Deshalb startet zusaetzlich der Mac
+# (LaunchAgent de.cayirdesign.tig-takt-handgepaeck, Minute 22 und 52) per "gh workflow run ... -f takt=true".
+# Der Zeitplan bleibt als Reserve, die Takt Sperre unten verhindert Doppellaeufe.
 on:
   schedule:
     - cron: "7,37 * * * *"
@@ -9,6 +12,10 @@ on:
     inputs:
       erzwingen:
         description: "Alle Airlines sofort voll pruefen (nur fuer Tests, dauert ca. 20 Min)"
+        type: boolean
+        default: false
+      takt:
+        description: "Start vom 30 Min Takt Ausloeser (Mac). Laeuft nur, wenn die letzte Pruefung mind. 20 Min her ist"
         type: boolean
         default: false
   push:
@@ -33,7 +40,45 @@ env:
   PYTHONUNBUFFERED: "1"
 
 jobs:
+  # Takt Sperre: Zeitplan (schedule) und Mac Ausloeser (takt=true) pruefen nur, wenn die letzte
+  # Pruefung mindestens 20 Min her ist. So gibt es keinen Doppellauf, wenn beide kurz nacheinander starten.
+  # Handstart ohne takt und Push laufen immer.
+  takt:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    outputs:
+      laufen: ${{ steps.p.outputs.laufen }}
+    steps:
+      - id: p
+        name: Abstand zur letzten Pruefung (mind. 20 Min)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EREIGNIS: ${{ github.event_name }}
+          TAKT: ${{ inputs.takt }}
+          REPO: ${{ github.repository }}
+        run: |
+          if [ "$EREIGNIS" != "schedule" ] && [ "$TAKT" != "true" ]; then
+            echo "laufen=true" >> "$GITHUB_OUTPUT"; echo "Handstart oder Push: laeuft immer"; exit 0
+          fi
+          export T=$(gh api "repos/$REPO/contents/tools/handgepaeck/handgepaeck.json?ref=main" -H "Accept: application/vnd.github.raw" | python3 -c "import json,sys; print(json.load(sys.stdin).get('zuletzt_geprueft_gesamt',''))" || true)
+          python3 - <<'PY'
+          import os, datetime as dt
+          t = os.environ.get("T", "").strip()
+          laufen = "true"
+          try:
+              alt = (dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(t)).total_seconds() / 60
+              print("Letzte Pruefung %s, vor %.1f Min" % (t, alt))
+              if alt < 20:
+                  laufen = "false"
+          except Exception as e:
+              print("Zeitpunkt unklar (%s), Pruefung laeuft" % e)
+          print("laufen =", laufen)
+          open(os.environ["GITHUB_OUTPUT"], "a").write("laufen=%s\n" % laufen)
+          PY
+
   pruefen:
+    needs: takt
+    if: needs.takt.outputs.laufen == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     environment:
