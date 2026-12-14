@@ -2,6 +2,7 @@
 
 Neueste oben. Vollstaendig: aenderungsprotokoll.jsonl (wird nie geloescht).
 
+- 2026-12-14 23:53 · Status geaendert · Corendon Airlines: OK -> BLOCKIERT (Bot Schutz oder HTTP 403)
 - 2026-12-14 22:26 · Status geaendert · Pegasus Airlines: OK -> BLOCKIERT (Bot Schutz oder HTTP 403)
 - 2026-12-14 22:26 · Status geaendert · Corendon Airlines: BLOCKIERT -> OK
 - 2026-12-14 13:23 · Status geaendert · Smartwings: BLOCKIERT -> OK
