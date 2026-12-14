@@ -618,7 +618,7 @@
      "laptop bag",
      "handbagage"
     ],
-    "selektor": null,
+    "selektor": "#anchor1",
     "selektor_text": "Weight Restrictions Each passenger over the age of two may only carry 1 carry-on bag (cabin baggage) at a time. The cabin baggage must not weigh more than 10 kg"
    },
    "modus": "chrome",
@@ -645,7 +645,7 @@
    "kandidaten": [],
    "hinweis": [],
    "im_tool": true,
-   "kalibriert": "2026-12-13T00:01:57+01:00"
+   "kalibriert": "2026-12-14T22:26:14+01:00"
   },
   {
    "name": "Croatia Airlines",
@@ -2057,7 +2057,7 @@
      "laptop bag",
      "handbagage"
     ],
-    "selektor": "body > div:nth-of-type(5) > section > div > article",
+    "selektor": null,
     "selektor_text": "About Check-in and Boarding Closure Times and Cabin Baggage Requirements Last Modified : 24 May 2024 About Check-in and Boarding Closure Times and Cabin Baggage"
    },
    "modus": "chrome",
