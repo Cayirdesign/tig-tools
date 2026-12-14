@@ -33,3 +33,5 @@
 {"zeit": "2026-12-13T04:45:43+01:00", "art": "status", "airline": "Vueling", "text": "OK -> BLOCKIERT (Bot Schutz oder HTTP 403)", "quelle": "https://help.vueling.com/hc/es/articles/19798835176081-Equipaje-de-mano-Maletas-de-mano"}
 {"zeit": "2026-12-13T13:38:09+01:00", "art": "status", "airline": "Ryanair", "text": "BLOCKIERT -> OK", "quelle": "https://help.ryanair.com/hc/en-gb/articles/12888036565521-Ryanair-s-Bag-Policy"}
 {"zeit": "2026-12-13T13:38:22+01:00", "art": "status", "airline": "Vueling", "text": "BLOCKIERT -> OK", "quelle": "https://help.vueling.com/hc/es/articles/19798835176081-Equipaje-de-mano-Maletas-de-mano"}
+{"zeit": "2026-12-14T04:17:11+01:00", "art": "status", "airline": "Pegasus Airlines", "text": "OK -> BLOCKIERT (Bot Schutz oder HTTP 403)", "quelle": "https://www.flypgs.com/en/press-room/announcement/about-check-in-and-boarding-closure-times-and-cabin-baggage-requirements"}
+{"zeit": "2026-12-14T04:18:02+01:00", "art": "status", "airline": "Smartwings", "text": "OK -> BLOCKIERT (Bot Schutz oder HTTP 403)", "quelle": "https://www.smartwings.com/en/travel-fares-and-classes"}

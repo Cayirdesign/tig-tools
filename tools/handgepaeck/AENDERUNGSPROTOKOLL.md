@@ -2,6 +2,8 @@
 
 Neueste oben. Vollstaendig: aenderungsprotokoll.jsonl (wird nie geloescht).
 
+- 2026-12-14 04:18 · Status geaendert · Smartwings: OK -> BLOCKIERT (Bot Schutz oder HTTP 403)
+- 2026-12-14 04:17 · Status geaendert · Pegasus Airlines: OK -> BLOCKIERT (Bot Schutz oder HTTP 403)
 - 2026-12-13 13:38 · Status geaendert · Vueling: BLOCKIERT -> OK
 - 2026-12-13 13:38 · Status geaendert · Ryanair: BLOCKIERT -> OK
 - 2026-12-13 04:45 · Status geaendert · Vueling: OK -> BLOCKIERT (Bot Schutz oder HTTP 403)
