@@ -18,6 +18,10 @@ on:
         description: "Start vom 30 Min Takt Ausloeser (Mac). Laeuft nur, wenn die letzte Pruefung mind. 20 Min her ist"
         type: boolean
         default: false
+      test_deploy_fehler:
+        description: "Nur Test: 1. Deploy Versuch absichtlich scheitern lassen (prueft den automatischen 2. Versuch)"
+        type: boolean
+        default: false
   push:
     branches: [main]
     paths:
@@ -30,6 +34,7 @@ permissions:
   issues: write     # Alarm als Issue (GitHub schickt dazu eine E-Mail)
   pages: write      # Daten auf GitHub Pages veroeffentlichen
   id-token: write
+  actions: read     # Veroeffentlichen: pruefen, ob das Pages Artefakt in der Artefaktliste sichtbar ist
 
 concurrency:
   group: handgepaeck-waechter
@@ -81,9 +86,8 @@ jobs:
     if: needs.takt.outputs.laufen == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 30
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+    outputs:
+      pages_artefakt: ${{ steps.upload.outcome == 'success' }}
     steps:
       - uses: actions/checkout@v4
 
@@ -155,23 +159,80 @@ jobs:
           retention-days: 30
           if-no-files-found: ignore
 
-      - uses: actions/configure-pages@v5
+      - uses: actions/configure-pages@v6
         if: always()
-      - uses: actions/upload-pages-artifact@v3
+      - id: upload
         if: always()
+        uses: actions/upload-pages-artifact@v5
         with:
           path: site
-      - id: deploy
-        if: always()
-        uses: actions/deploy-pages@v4
 
-      - name: Alarm, wenn der Lauf selbst scheitert
-        if: failure() && github.event_name != 'push'
+  # Veroeffentlichen als eigener Job (Fix 15.12.2026).
+  # Ursache der Fehllaeufe: deploy-pages fragte 0,3 bis 2 s nach dem Hochladen die Artefaktliste ab,
+  # die GitHub API zeigte das frische Artefakt "github-pages" da noch nicht ("Found 0/1 artifact(s)").
+  # Jetzt: eigener Job (startet spaeter), wartet bis das Artefakt sichtbar ist, Deploy mit 2. Versuch
+  # nach 30 s. Ein Deploy Fehler markiert die Pruefung nicht mehr als fehlgeschlagen.
+  veroeffentlichen:
+    needs: pruefen
+    if: always() && needs.pruefen.outputs.pages_artefakt == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy1.outputs.page_url || steps.deploy2.outputs.page_url }}
+    steps:
+      - name: Warten, bis das Pages Artefakt in der Liste sichtbar ist (max. 2 Min)
         env:
           GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          RUN: ${{ github.run_id }}
         run: |
+          for i in $(seq 1 24); do
+            N=$(gh api "repos/$REPO/actions/runs/$RUN/artifacts?name=github-pages" -q '.total_count' 2>/dev/null || echo 0)
+            echo "Versuch $i: ${N} Artefakt(e) github-pages sichtbar"
+            [ "${N:-0}" -ge 1 ] && sleep 3 && exit 0
+            sleep 5
+          done
+          echo "::warning::Artefakt nach 2 Min noch nicht sichtbar, Deploy wird trotzdem versucht"
+      - id: deploy1
+        uses: actions/deploy-pages@v5
+        continue-on-error: true
+        with:
+          artifact_name: ${{ inputs.test_deploy_fehler && 'test-gibt-es-nicht' || 'github-pages' }}
+      - name: 30 s warten vor dem 2. Versuch
+        if: steps.deploy1.outcome == 'failure'
+        run: |
+          echo "::warning::1. Deploy Versuch gescheitert, 2. Versuch in 30 s"
+          sleep 30
+      - id: deploy2
+        if: steps.deploy1.outcome == 'failure'
+        uses: actions/deploy-pages@v5
+      - name: Ergebnis
+        if: always()
+        run: echo "Deploy Versuch 1 ${{ steps.deploy1.outcome }}, Versuch 2 ${{ steps.deploy2.outcome || 'nicht noetig' }}"
+
+  # Alarm nur bei echtem Fehler: Pruefung gescheitert oder Deploy auch im 2. Versuch gescheitert.
+  # Issue Kommentar (GitHub schickt dazu eine E-Mail) plus Push (NTFY_TOPIC). Kein Alarm, wenn der 2. Versuch klappt.
+  alarm:
+    needs: [pruefen, veroeffentlichen]
+    if: always() && github.event_name != 'push' && (needs.pruefen.result == 'failure' || needs.veroeffentlichen.result == 'failure')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Alarm, wenn der Lauf selbst scheitert
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          P: ${{ needs.pruefen.result }}
+          V: ${{ needs.veroeffentlichen.result }}
+        run: |
+          W="Pruefung: $P, Veroeffentlichen (2 Versuche): $V"
+          if [ -n "$NTFY_TOPIC" ]; then
+            curl -s -m 15 -H "Title: TIG Handgepaeck Waechter Fehler" -H "Priority: high" -H "Click: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" -d "Lauf gescheitert nach automatischem Neuversuch. $W" "https://ntfy.sh/$NTFY_TOPIC" >/dev/null || true
+          fi
           T="Waechter Lauf fehlgeschlagen"
           N=$(gh issue list --state open --label alarm --search "$T" --json number,title -q ".[] | select(.title==\"$T\") | .number" | head -1)
-          B="Lauf: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          B="$W. Lauf: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
           gh label create alarm --color B60205 --force >/dev/null 2>&1 || true
           if [ -n "$N" ]; then gh issue comment "$N" --body "$B"; else gh issue create --title "$T" --label alarm --body "$B"; fi
