@@ -2687,8 +2687,8 @@
      "laptop bag",
      "handbagage"
     ],
-    "selektor": null,
-    "selektor_text": "Additional information about the personal item\n\nIn addition to your hand baggage, you may take one personal item free of charge, which must fit under the seat i"
+    "selektor": "#main-content > div > div > div > div:nth-of-type(8) > div > div:nth-of-type(2) > article:nth-of-type(1)",
+    "selektor_text": "Additional information about the personal item In addition to your hand baggage, you may take one personal item free of charge, which must fit under the seat in"
    },
    "modus": "chrome",
    "unsere_werte": {
@@ -2713,7 +2713,7 @@
    "kandidaten": [],
    "hinweis": [],
    "im_tool": true,
-   "kalibriert": "2026-12-05T14:12:47+01:00"
+   "kalibriert": "2026-12-15T09:23:13+01:00"
   },
   {
    "name": "Thai Airways",

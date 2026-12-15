@@ -2,6 +2,9 @@
 
 Neueste oben. Vollstaendig: aenderungsprotokoll.jsonl (wird nie geloescht).
 
+- 2026-12-15 09:25 · Alarm · TAP Air Portugal: wieder bestaetigt, Alarm aufgehoben
+- 2026-12-15 09:23 · Gepaeckangaben auf der Airline Seite geaendert · TAP Air Portugal: Zahlen im Gepaeck Abschnitt der Airline Seite geaendert, Ergebnis der Pruefung: OK
+- 2026-12-15 09:23 · Status geaendert · TAP Air Portugal: NICHT_LESBAR -> OK
 - 2026-12-15 07:55 · Alarm · TAP Air Portugal: unsicher: Status NICHT_LESBAR. Wird im Checker mit 'zuletzt bestaetigt am' angezeigt, nicht geraten. Bitte von Hand pruefen.
 - 2026-12-15 07:53 · Status geaendert · EL AL: BLOCKIERT -> NICHT_LESBAR (Seite geladen, aber keine Masse oder Gewichte gefunden)
 - 2026-12-15 07:53 · Gepaeckangaben auf der Airline Seite geaendert · TAP Air Portugal: Zahlen im Gepaeck Abschnitt der Airline Seite geaendert, Ergebnis der Pruefung: NICHT_LESBAR
