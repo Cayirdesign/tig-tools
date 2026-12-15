@@ -2,6 +2,8 @@
 
 Neueste oben. Vollstaendig: aenderungsprotokoll.jsonl (wird nie geloescht).
 
+- 2026-12-15 13:54 · Gepaeckangaben auf der Airline Seite geaendert · EL AL: Zahlen im Gepaeck Abschnitt der Airline Seite geaendert, Ergebnis der Pruefung: TEILWEISE
+- 2026-12-15 13:54 · Status geaendert · EL AL: NICHT_LESBAR -> TEILWEISE (Seite zeigt keinen abweichenden Wert, aber nicht alle unsere Werte: Trolley Masse)
 - 2026-12-15 09:25 · Alarm · TAP Air Portugal: wieder bestaetigt, Alarm aufgehoben
 - 2026-12-15 09:23 · Gepaeckangaben auf der Airline Seite geaendert · TAP Air Portugal: Zahlen im Gepaeck Abschnitt der Airline Seite geaendert, Ergebnis der Pruefung: OK
 - 2026-12-15 09:23 · Status geaendert · TAP Air Portugal: NICHT_LESBAR -> OK
