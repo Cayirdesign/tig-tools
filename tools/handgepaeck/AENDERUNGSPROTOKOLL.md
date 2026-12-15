@@ -2,6 +2,7 @@
 
 Neueste oben. Vollstaendig: aenderungsprotokoll.jsonl (wird nie geloescht).
 
+- 2026-12-15 23:26 · Status geaendert · EL AL: NICHT_LESBAR -> BLOCKIERT (Bot Schutz oder HTTP 247)
 - 2026-12-15 21:28 · Gepaeckangaben auf der Airline Seite geaendert · EL AL: Zahlen im Gepaeck Abschnitt der Airline Seite geaendert, Ergebnis der Pruefung: NICHT_LESBAR
 - 2026-12-15 21:28 · Status geaendert · EL AL: BLOCKIERT -> NICHT_LESBAR (Seite geladen, aber keine Masse oder Gewichte gefunden)
 - 2026-12-15 15:24 · Status geaendert · EL AL: TEILWEISE -> BLOCKIERT (Bot Schutz oder HTTP 247)
