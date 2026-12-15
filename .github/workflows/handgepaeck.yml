@@ -22,6 +22,10 @@ on:
         description: "Nur Test: 1. Deploy Versuch absichtlich scheitern lassen (prueft den automatischen 2. Versuch)"
         type: boolean
         default: false
+      test_waechter:
+        description: "Nur Test: beide Deploy Versuche scheitern im 1. Durchgang (prueft den Mac Selbstheil Waechter: Neustart der fehlgeschlagenen Jobs). Kein Alarm Issue"
+        type: boolean
+        default: false
   push:
     branches: [main]
     paths:
@@ -198,7 +202,7 @@ jobs:
         uses: actions/deploy-pages@v5
         continue-on-error: true
         with:
-          artifact_name: ${{ inputs.test_deploy_fehler && 'test-gibt-es-nicht' || 'github-pages' }}
+          artifact_name: ${{ (inputs.test_deploy_fehler || (inputs.test_waechter && github.run_attempt == '1')) && 'test-gibt-es-nicht' || 'github-pages' }}
       - name: 30 s warten vor dem 2. Versuch
         if: steps.deploy1.outcome == 'failure'
         run: |
@@ -207,6 +211,8 @@ jobs:
       - id: deploy2
         if: steps.deploy1.outcome == 'failure'
         uses: actions/deploy-pages@v5
+        with:
+          artifact_name: ${{ (inputs.test_waechter && github.run_attempt == '1') && 'test-gibt-es-nicht' || 'github-pages' }}
       - name: Ergebnis
         if: always()
         run: echo "Deploy Versuch 1 ${{ steps.deploy1.outcome }}, Versuch 2 ${{ steps.deploy2.outcome || 'nicht noetig' }}"
@@ -215,7 +221,7 @@ jobs:
   # Issue Kommentar (GitHub schickt dazu eine E-Mail) plus Push (NTFY_TOPIC). Kein Alarm, wenn der 2. Versuch klappt.
   alarm:
     needs: [pruefen, veroeffentlichen]
-    if: always() && github.event_name != 'push' && (needs.pruefen.result == 'failure' || needs.veroeffentlichen.result == 'failure')
+    if: always() && github.event_name != 'push' && !inputs.test_waechter && (needs.pruefen.result == 'failure' || needs.veroeffentlichen.result == 'failure')
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
