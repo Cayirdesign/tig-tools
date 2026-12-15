@@ -2687,7 +2687,7 @@
      "laptop bag",
      "handbagage"
     ],
-    "selektor": "#main-content > div > div > div > div:nth-of-type(8) > div > div:nth-of-type(2) > article:nth-of-type(1)",
+    "selektor": null,
     "selektor_text": "Additional information about the personal item\n\nIn addition to your hand baggage, you may take one personal item free of charge, which must fit under the seat i"
    },
    "modus": "chrome",
