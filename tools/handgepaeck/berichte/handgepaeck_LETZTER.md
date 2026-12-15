@@ -1,13 +1,13 @@
-# Handgepaeck Pruefung 15.12.2026 12:25
+# Handgepaeck Pruefung 15.12.2026 12:56
 
 Unsere Angaben: handgepaeck.json (angelegt aus https://cayirdesign.de/uebergabe/tig-handgepaeck-701c3e1b/Checker_Vorschau.html, Stand Seite 29.11.2026)
-Ergebnis: NICHT_LESBAR 1, OK 6, WEG 1
+Ergebnis: BLOCKIERT 8
 
-- British Airways: OK (Trolley Masse 56x45x25 cm)
-- TUI fly: OK (Trolley Masse 55x40x20 cm, Trolley Gewicht 10 kg)
-- TAP Air Portugal: OK (Trolley Masse 55x40x25 cm, Trolley Gewicht 10 kg, Kleine Tasche Masse 40x30x15 cm, Kleine Tasche Gewicht 2 kg)
-- EL AL: NICHT_LESBAR (Seite geladen, aber keine Masse oder Gewichte gefunden)
-- Oman Air: OK (Trolley Summe 115 cm Summe, Trolley Gewicht 7 kg)
-- Royal Jordanian: Gepaeck Seite weg (https://rj.com/en/info-and-tips/baggage-information/carry-on-pieces). Ersatz Kandidaten: https://www.rj.com/en/info-and-tips/baggage-information/carry-on-pieces. Bitte pruefen, nicht automatisch uebernommen.
-- Ryanair: OK (Trolley Masse 55x40x20 cm, Trolley Gewicht 10 kg, Kleine Tasche Masse 40x30x20 cm)
-- Vueling: OK (Trolley Masse 55x40x20 cm, Kleine Tasche Masse 40x30x20 cm)
+- Austrian Airlines: BLOCKIERT (Bot Schutz oder HTTP 403)
+- Discover Airlines: BLOCKIERT (Bot Schutz oder HTTP 403)
+- Edelweiss: BLOCKIERT (Bot Schutz oder HTTP 403)
+- Lufthansa: BLOCKIERT (Bot Schutz oder HTTP 403)
+- Transavia: BLOCKIERT (Bot Schutz oder HTTP 403)
+- Eurowings: BLOCKIERT (Bot Schutz oder HTTP 403)
+- Icelandair: BLOCKIERT (Bot Schutz oder HTTP 403)
+- Brussels Airlines: BLOCKIERT (Bot Schutz oder HTTP 403)
