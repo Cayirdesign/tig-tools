@@ -913,7 +913,7 @@
      "laptop bag",
      "handbagage"
     ],
-    "selektor": "#container-72f1f7b65e > div > div:nth-of-type(1) > div > div > div:nth-of-type(3) > div",
+    "selektor": null,
     "selektor_text": "Was als Handgepäck mit auf den Flieger darf Tragen Sie, was Ihnen besonders wertvoll ist, im Handgepäck bei sich. Damit Sie es in der Gepäckablage oder unter de"
    },
    "modus": "chrome",
