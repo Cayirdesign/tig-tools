@@ -2,6 +2,7 @@
 
 Neueste oben. Vollstaendig: aenderungsprotokoll.jsonl (wird nie geloescht).
 
+- 2026-12-16 14:24 · Status geaendert · Austrian Airlines: OK -> BLOCKIERT (Bot Schutz oder HTTP 403)
 - 2026-12-16 13:24 · Status geaendert · Edelweiss: BLOCKIERT -> OK
 - 2026-12-16 13:23 · Status geaendert · Austrian Airlines: BLOCKIERT -> OK
 - 2026-12-16 07:53 · Status geaendert · EL AL: NICHT_LESBAR -> BLOCKIERT (Bot Schutz oder HTTP 247)

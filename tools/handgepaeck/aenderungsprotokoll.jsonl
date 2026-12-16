@@ -60,3 +60,4 @@
 {"zeit": "2026-12-16T07:53:23+01:00", "art": "status", "airline": "EL AL", "text": "NICHT_LESBAR -> BLOCKIERT (Bot Schutz oder HTTP 247)", "quelle": "https://www.elal.com/eng/baggage/hand-baggage"}
 {"zeit": "2026-12-16T13:23:31+01:00", "art": "status", "airline": "Austrian Airlines", "text": "BLOCKIERT -> OK", "quelle": "https://www.austrian.com/at/de/plan/tariffs/economy-basic"}
 {"zeit": "2026-12-16T13:24:06+01:00", "art": "status", "airline": "Edelweiss", "text": "BLOCKIERT -> OK", "quelle": "https://www.flyedelweiss.com/de/de/prepare/baggage/free-baggage/hand-baggage.html"}
+{"zeit": "2026-12-16T14:24:14+01:00", "art": "status", "airline": "Austrian Airlines", "text": "OK -> BLOCKIERT (Bot Schutz oder HTTP 403)", "quelle": "https://www.austrian.com/at/de/plan/tariffs/economy-basic"}
