@@ -913,8 +913,8 @@
      "laptop bag",
      "handbagage"
     ],
-    "selektor": null,
-    "selektor_text": "Was als Handgepäck mit auf den Flieger darf\n\nTragen Sie, was Ihnen besonders wertvoll ist, im Handgepäck bei sich. Damit Sie es in der Gepäckablage oder unter d"
+    "selektor": "#container-72f1f7b65e > div > div:nth-of-type(1) > div > div > div:nth-of-type(3) > div",
+    "selektor_text": "Was als Handgepäck mit auf den Flieger darf Tragen Sie, was Ihnen besonders wertvoll ist, im Handgepäck bei sich. Damit Sie es in der Gepäckablage oder unter de"
    },
    "modus": "chrome",
    "unsere_werte": {
@@ -938,7 +938,7 @@
    "kandidaten": [],
    "hinweis": [],
    "im_tool": true,
-   "kalibriert": "2026-12-05T14:01:11+01:00"
+   "kalibriert": "2026-12-16T13:24:01+01:00"
   },
   {
    "name": "Egyptair",
