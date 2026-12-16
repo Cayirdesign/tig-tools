@@ -56,3 +56,4 @@
 {"zeit": "2026-12-15T21:28:54+01:00", "art": "status", "airline": "EL AL", "text": "BLOCKIERT -> NICHT_LESBAR (Seite geladen, aber keine Masse oder Gewichte gefunden)", "quelle": "https://www.elal.com/eng/baggage/hand-baggage"}
 {"zeit": "2026-12-15T21:28:54+01:00", "art": "werte_seite", "airline": "EL AL", "text": "Zahlen im Gepaeck Abschnitt der Airline Seite geaendert, Ergebnis der Pruefung: NICHT_LESBAR", "quelle": "https://www.elal.com/eng/baggage/hand-baggage", "werte_neu": [], "werte_alt": ["38x30x18"]}
 {"zeit": "2026-12-15T23:26:46+01:00", "art": "status", "airline": "EL AL", "text": "NICHT_LESBAR -> BLOCKIERT (Bot Schutz oder HTTP 247)", "quelle": "https://www.elal.com/eng/baggage/hand-baggage"}
+{"zeit": "2026-12-16T06:23:58+01:00", "art": "status", "airline": "EL AL", "text": "BLOCKIERT -> NICHT_LESBAR (Seite geladen, aber keine Masse oder Gewichte gefunden)", "quelle": "https://www.elal.com/eng/baggage/hand-baggage"}
