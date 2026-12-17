@@ -2058,7 +2058,7 @@
      "laptop bag",
      "handbagage"
     ],
-    "selektor": "body > div:nth-of-type(5) > section > div > article",
+    "selektor": null,
     "selektor_text": "About Check-in and Boarding Closure Times and Cabin Baggage Requirements Last Modified : 24 May 2024 About Check-in and Boarding Closure Times and Cabin Baggage"
    },
    "modus": "chrome",
