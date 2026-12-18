@@ -68,3 +68,4 @@
 {"zeit": "2026-12-18T03:24:07+01:00", "art": "status", "airline": "EL AL", "text": "BLOCKIERT -> NICHT_LESBAR (Seite geladen, aber keine Masse oder Gewichte gefunden)", "quelle": "https://www.elal.com/eng/baggage/hand-baggage"}
 {"zeit": "2026-12-18T04:24:12+01:00", "art": "status", "airline": "Pegasus Airlines", "text": "BLOCKIERT -> OK", "quelle": "https://www.flypgs.com/en/press-room/announcement/about-check-in-and-boarding-closure-times-and-cabin-baggage-requirements"}
 {"zeit": "2026-12-18T05:23:49+01:00", "art": "status", "airline": "EL AL", "text": "NICHT_LESBAR -> BLOCKIERT (Bot Schutz oder HTTP 247)", "quelle": "https://www.elal.com/eng/baggage/hand-baggage"}
+{"zeit": "2026-12-18T07:56:10+01:00", "art": "status", "airline": "TAP Air Portugal", "text": "OK -> BLOCKIERT (keine Antwort in 45 s (typisch fuer Akamai Bot Schutz): Page.goto: Timeout 45000ms exceeded.)", "quelle": "https://www.flytap.com/en-us/information/baggage/hand-baggage"}
