@@ -2058,7 +2058,7 @@
      "laptop bag",
      "handbagage"
     ],
-    "selektor": null,
+    "selektor": "body > div:nth-of-type(5) > section > div > article",
     "selektor_text": "About Check-in and Boarding Closure Times and Cabin Baggage Requirements Last Modified : 24 May 2024 About Check-in and Boarding Closure Times and Cabin Baggage"
    },
    "modus": "chrome",
@@ -2082,7 +2082,7 @@
    ],
    "hinweis": [],
    "im_tool": true,
-   "kalibriert": "2026-12-15T04:53:10+01:00"
+   "kalibriert": "2026-12-18T04:23:28+01:00"
   },
   {
    "name": "Qantas",
