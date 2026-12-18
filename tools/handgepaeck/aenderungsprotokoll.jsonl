@@ -71,3 +71,4 @@
 {"zeit": "2026-12-18T07:56:10+01:00", "art": "status", "airline": "TAP Air Portugal", "text": "OK -> BLOCKIERT (keine Antwort in 45 s (typisch fuer Akamai Bot Schutz): Page.goto: Timeout 45000ms exceeded.)", "quelle": "https://www.flytap.com/en-us/information/baggage/hand-baggage"}
 {"zeit": "2026-12-18T11:43:12+01:00", "art": "status", "airline": "EL AL", "text": "BLOCKIERT -> NICHT_LESBAR (Seite geladen, aber keine Masse oder Gewichte gefunden)", "quelle": "https://www.elal.com/eng/pagenotfound?requestUrl=https:%2F%2Fwww.elal.com%2Feng%2Fpagenotfound"}
 {"zeit": "2026-12-18T14:26:56+01:00", "art": "status", "airline": "TAP Air Portugal", "text": "BLOCKIERT -> OK", "quelle": "https://www.flytap.com/en-us/information/baggage/hand-baggage"}
+{"zeit": "2026-12-18T16:53:40+01:00", "art": "status", "airline": "EL AL", "text": "NICHT_LESBAR -> BLOCKIERT (Bot Schutz oder HTTP 247)", "quelle": "https://www.elal.com/eng/baggage/hand-baggage"}
