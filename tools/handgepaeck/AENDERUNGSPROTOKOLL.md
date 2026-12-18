@@ -2,6 +2,7 @@
 
 Neueste oben. Vollstaendig: aenderungsprotokoll.jsonl (wird nie geloescht).
 
+- 2026-12-18 05:23 · Status geaendert · EL AL: NICHT_LESBAR -> BLOCKIERT (Bot Schutz oder HTTP 247)
 - 2026-12-18 04:24 · Status geaendert · Pegasus Airlines: BLOCKIERT -> OK
 - 2026-12-18 03:24 · Status geaendert · EL AL: BLOCKIERT -> NICHT_LESBAR (Seite geladen, aber keine Masse oder Gewichte gefunden)
 - 2026-12-17 22:16 · Status geaendert · Pegasus Airlines: OK -> BLOCKIERT (Bot Schutz oder HTTP 403)
