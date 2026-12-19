@@ -76,3 +76,4 @@
 {"zeit": "2026-12-18T23:35:58+01:00", "art": "status", "airline": "EL AL", "text": "BLOCKIERT -> NICHT_LESBAR (Seite geladen, aber keine Masse oder Gewichte gefunden)", "quelle": "https://www.elal.com/eng/pagenotfound?requestUrl=https:%2F%2Fwww.elal.com%2Feng%2Fpagenotfound"}
 {"zeit": "2026-12-19T02:23:47+01:00", "art": "status", "airline": "EL AL", "text": "NICHT_LESBAR -> BLOCKIERT (Bot Schutz oder HTTP 247)", "quelle": "https://www.elal.com/eng/baggage/hand-baggage"}
 {"zeit": "2026-12-19T04:23:43+01:00", "art": "status", "airline": "Vueling", "text": "BLOCKIERT -> OK", "quelle": "https://help.vueling.com/hc/es/articles/19798835176081-Equipaje-de-mano-Maletas-de-mano"}
+{"zeit": "2026-12-19T11:10:24+01:00", "art": "status", "airline": "Ryanair", "text": "OK -> BLOCKIERT (Bot Schutz oder HTTP 403)", "quelle": "https://help.ryanair.com/hc/en-gb/articles/12888036565521-Ryanair-s-Bag-Policy"}
