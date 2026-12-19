@@ -1,6 +1,13 @@
-# Handgepaeck Pruefung 19.12.2026 21:24
+# Handgepaeck Pruefung 19.12.2026 22:30
 
 Unsere Angaben: handgepaeck.json (angelegt aus https://cayirdesign.de/uebergabe/tig-handgepaeck-701c3e1b/Checker_Vorschau.html, Stand Seite 29.11.2026)
-Ergebnis: BLOCKIERT 1
+Ergebnis: BLOCKIERT 5, OK 2, WEG 1
 
-- Corendon Airlines: BLOCKIERT (Bot Schutz oder HTTP 403)
+- KLM: BLOCKIERT (keine Antwort in 45 s (typisch fuer Akamai Bot Schutz): Page.goto: Timeout 45000ms exceeded.)
+- Air France: BLOCKIERT (keine Antwort in 45 s (typisch fuer Akamai Bot Schutz): Page.goto: Timeout 45000ms exceeded.)
+- Emirates: BLOCKIERT (keine Antwort in 45 s (typisch fuer Akamai Bot Schutz): Page.goto: Timeout 45000ms exceeded.)
+- Etihad Airways: BLOCKIERT (keine Antwort in 45 s (typisch fuer Akamai Bot Schutz): Page.goto: Timeout 45000ms exceeded.)
+- Qantas: BLOCKIERT (keine Antwort in 45 s (typisch fuer Akamai Bot Schutz): Page.goto: Timeout 45000ms exceeded.)
+- Smartwings: OK (Trolley Masse 55x40x23 cm, Trolley Gewicht 8 kg)
+- Oman Air: OK (Trolley Summe 115 cm Summe, Trolley Gewicht 7 kg)
+- Royal Jordanian: Gepaeck Seite weg (https://rj.com/en/info-and-tips/baggage-information/carry-on-pieces). Ersatz Kandidaten: https://www.rj.com/en/info-and-tips/baggage-information/carry-on-pieces. Bitte pruefen, nicht automatisch uebernommen.
