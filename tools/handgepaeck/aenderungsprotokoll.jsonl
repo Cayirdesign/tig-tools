@@ -77,3 +77,4 @@
 {"zeit": "2026-12-19T02:23:47+01:00", "art": "status", "airline": "EL AL", "text": "NICHT_LESBAR -> BLOCKIERT (Bot Schutz oder HTTP 247)", "quelle": "https://www.elal.com/eng/baggage/hand-baggage"}
 {"zeit": "2026-12-19T04:23:43+01:00", "art": "status", "airline": "Vueling", "text": "BLOCKIERT -> OK", "quelle": "https://help.vueling.com/hc/es/articles/19798835176081-Equipaje-de-mano-Maletas-de-mano"}
 {"zeit": "2026-12-19T11:10:24+01:00", "art": "status", "airline": "Ryanair", "text": "OK -> BLOCKIERT (Bot Schutz oder HTTP 403)", "quelle": "https://help.ryanair.com/hc/en-gb/articles/12888036565521-Ryanair-s-Bag-Policy"}
+{"zeit": "2026-12-19T17:24:37+01:00", "art": "status", "airline": "Vueling", "text": "OK -> BLOCKIERT (Bot Schutz oder HTTP 403)", "quelle": "https://help.vueling.com/hc/es/articles/19798835176081-Equipaje-de-mano-Maletas-de-mano"}
