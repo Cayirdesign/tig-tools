@@ -2277,7 +2277,7 @@
      "laptop bag",
      "handbagage"
     ],
-    "selektor": null,
+    "selektor": "#page-container > div > article",
     "selektor_text": "Ryanair’s Bag Policy All fares include one small personal bag (40 x 30 x 20 cm) that must fit under the seat. Additional options include Priority boarding with "
    },
    "modus": "chrome",
@@ -2303,7 +2303,7 @@
    "kandidaten": [],
    "hinweis": [],
    "im_tool": true,
-   "kalibriert": "2026-12-13T13:38:05+01:00"
+   "kalibriert": "2026-12-20T06:23:25+01:00"
   },
   {
    "name": "SAS",
@@ -2449,7 +2449,7 @@
      "laptop bag",
      "handbagage"
     ],
-    "selektor": null,
+    "selektor": "body > div:nth-of-type(3) > div:nth-of-type(1) > main",
     "selektor_text": "Smartwings Travel Information Travel fares and classes Travel fares and classes Travel fares and classes SERVICES AND BENEFITS LITE PLUS Smart Tip FLEX BUSINESS"
    },
    "modus": "chrome",
@@ -2470,7 +2470,7 @@
    "kandidaten": [],
    "hinweis": [],
    "im_tool": true,
-   "kalibriert": "2026-12-14T13:23:44+01:00"
+   "kalibriert": "2026-12-20T06:23:35+01:00"
   },
   {
    "name": "South African Airways",
