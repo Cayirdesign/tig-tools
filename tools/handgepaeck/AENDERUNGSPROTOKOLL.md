@@ -2,6 +2,9 @@
 
 Neueste oben. Vollstaendig: aenderungsprotokoll.jsonl (wird nie geloescht).
 
+- 2026-12-20 22:52 · Gepaeckangaben auf der Airline Seite geaendert · EL AL: Zahlen im Gepaeck Abschnitt der Airline Seite geaendert, Ergebnis der Pruefung: TEILWEISE
+- 2026-12-20 22:52 · Status geaendert · EL AL: NICHT_LESBAR -> TEILWEISE (Seite zeigt keinen abweichenden Wert, aber nicht alle unsere Werte: Trolley Masse)
+- 2026-12-20 22:51 · Status geaendert · Vueling: BLOCKIERT -> OK
 - 2026-12-20 21:23 · Status geaendert · EL AL: BLOCKIERT -> NICHT_LESBAR (Seite geladen, aber keine Masse oder Gewichte gefunden)
 - 2026-12-20 16:23 · Status geaendert · Vueling: OK -> BLOCKIERT (Bot Schutz oder HTTP 403)
 - 2026-12-20 06:23 · Status geaendert · Smartwings: BLOCKIERT -> OK
