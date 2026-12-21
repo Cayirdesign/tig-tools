@@ -1,0 +1,687 @@
+{
+ "beschreibung": "Automatische Bestaetigungen des Mac Waechters (Heimanschluss, gleiche Pruefung wie GitHub). Nur Airlines mit exakt gleichen Werten. Erzeugt von ehrlich-waechter/waechter.py.",
+ "erzeugt": "2026-12-21T16:42:05+01:00",
+ "airlines": {
+  "Air Dolomiti": {
+   "bestaetigt": "2026-12-21T16:34:06+01:00",
+   "quelle": "https://www.airdolomiti.eu/baggage/hand-luggage",
+   "art": "voll",
+   "werte": {
+    "trolley": {
+     "d": [
+      55,
+      40,
+      23
+     ],
+     "inc": false,
+     "kg": 8,
+     "n": "im Economy Basic Tarif gegen Gebühr"
+    },
+    "tasche": {
+     "d": [
+      40,
+      30,
+      15
+     ]
+    }
+   }
+  },
+  "Austrian Airlines": {
+   "bestaetigt": "2026-12-21T16:36:13+01:00",
+   "quelle": "https://www.austrian.com/at/de/plan/tariffs/economy-basic",
+   "art": "voll",
+   "werte": {
+    "trolley": {
+     "d": [
+      55,
+      40,
+      23
+     ],
+     "inc": false,
+     "kg": 8,
+     "n": "nicht im Economy Basic Tarif"
+    },
+    "tasche": {
+     "d": [
+      40,
+      30,
+      15
+     ]
+    }
+   }
+  },
+  "Bulgaria Air": {
+   "bestaetigt": "2026-12-21T16:31:35+01:00",
+   "quelle": "https://air.bg/en/baggage-policy",
+   "art": "schnell",
+   "werte": {
+    "trolley": {
+     "d": [
+      55,
+      40,
+      23
+     ],
+     "inc": true,
+     "kg": 12,
+     "kgT": true
+    },
+    "tasche": {
+     "d": [
+      40,
+      30,
+      15
+     ]
+    }
+   }
+  },
+  "Condor": {
+   "bestaetigt": "2026-12-21T16:31:37+01:00",
+   "quelle": "https://www.condor.com/de-de/informationen-services/gepaeck/handgepaeck/",
+   "art": "schnell",
+   "werte": {
+    "trolley": {
+     "d": [
+      55,
+      40,
+      23
+     ],
+     "inc": false,
+     "kg": 8,
+     "n": "im Economy Zero Tarif gegen Gebühr"
+    },
+    "tasche": {
+     "d": [
+      40,
+      30,
+      15
+     ]
+    }
+   }
+  },
+  "Corendon Airlines": {
+   "bestaetigt": "2026-12-21T16:31:39+01:00",
+   "quelle": "https://www.corendonairlines.com/baggage-allowance/hand-luggage",
+   "art": "schnell",
+   "werte": {
+    "trolley": {
+     "d": [
+      55,
+      40,
+      25
+     ],
+     "inc": false,
+     "kg": 10,
+     "n": "im Promo und Lite Tarif nur kleine Tasche"
+    },
+    "tasche": {
+     "d": [
+      40,
+      30,
+      20
+     ],
+     "kg": 4
+    }
+   }
+  },
+  "Croatia Airlines": {
+   "bestaetigt": "2026-12-21T16:31:42+01:00",
+   "quelle": "https://www.croatiaairlines.com/Baggage/Hand-baggage",
+   "art": "schnell",
+   "werte": {
+    "trolley": {
+     "d": [
+      55,
+      40,
+      23
+     ],
+     "inc": true,
+     "kg": 8
+    },
+    "tasche": {
+     "d": [
+      40,
+      30,
+      10
+     ],
+     "kg": 4
+    }
+   }
+  },
+  "Delta Air Lines": {
+   "bestaetigt": "2026-12-21T16:31:44+01:00",
+   "quelle": "https://de.delta.com/eu/de/baggage/carry-on-baggage",
+   "art": "schnell",
+   "werte": {
+    "trolley": {
+     "d": [
+      56,
+      35,
+      23
+     ],
+     "inc": true,
+     "kg": null,
+     "ku": true
+    },
+    "tasche": {
+     "u": true
+    }
+   }
+  },
+  "Edelweiss": {
+   "bestaetigt": "2026-12-18T05:25:41+01:00",
+   "quelle": "https://www.flyedelweiss.com/de/de/prepare/baggage/free-baggage/hand-baggage.html",
+   "art": "voll",
+   "werte": {
+    "trolley": {
+     "d": [
+      55,
+      40,
+      23
+     ],
+     "inc": true,
+     "kg": 8
+    },
+    "tasche": {
+     "d": [
+      40,
+      30,
+      15
+     ]
+    }
+   }
+  },
+  "Egyptair": {
+   "bestaetigt": "2026-12-21T16:31:51+01:00",
+   "quelle": "https://www.egyptair.com/en/fly/baggage/Pages/carry-on-baggage.aspx",
+   "art": "schnell",
+   "werte": {
+    "trolley": {
+     "d": [
+      56,
+      36,
+      23
+     ],
+     "inc": true,
+     "kg": 7
+    },
+    "tasche": {
+     "u": true
+    }
+   }
+  },
+  "Ethiopian Airlines": {
+   "bestaetigt": "2026-12-21T16:32:08+01:00",
+   "quelle": "https://www.ethiopianairlines.com/de/information/baggage-information/carry-on-baggage",
+   "art": "schnell",
+   "werte": {
+    "trolley": {
+     "d": [
+      55,
+      40,
+      23
+     ],
+     "inc": true,
+     "kg": 7
+    },
+    "tasche": {
+     "u": true
+    }
+   }
+  },
+  "Eurowings": {
+   "bestaetigt": "2026-12-21T16:32:26+01:00",
+   "quelle": "https://www.eurowings.com/de/faq/gepaeck/handgepaeck.html",
+   "art": "schnell",
+   "werte": {
+    "trolley": {
+     "d": [
+      55,
+      40,
+      23
+     ],
+     "inc": false,
+     "kg": 8,
+     "n": "im Basic Tarif gegen Gebühr"
+    },
+    "tasche": {
+     "d": [
+      40,
+      30,
+      25
+     ]
+    }
+   }
+  },
+  "Finnair": {
+   "bestaetigt": "2026-12-21T16:32:29+01:00",
+   "quelle": "https://www.finnair.com/en/baggage-on-finnair-flights/carry-on-baggage",
+   "art": "schnell",
+   "werte": {
+    "trolley": {
+     "d": [
+      55,
+      40,
+      23
+     ],
+     "inc": true,
+     "kg": 8,
+     "kgT": true
+    },
+    "tasche": {
+     "u": true
+    }
+   }
+  },
+  "Icelandair": {
+   "bestaetigt": "2026-12-21T16:32:32+01:00",
+   "quelle": "https://www.icelandair.com/support/pre-flight/vacation-packages-faqs/",
+   "art": "schnell",
+   "werte": {
+    "trolley": {
+     "d": [
+      55,
+      40,
+      20
+     ],
+     "inc": true,
+     "kg": 10
+    },
+    "tasche": {
+     "u": true
+    }
+   }
+  },
+  "KM Malta Airlines": {
+   "bestaetigt": "2026-12-21T16:32:50+01:00",
+   "quelle": "https://kmmaltairlines.com/en/baggage-information/cabin-baggage-allowance",
+   "art": "schnell",
+   "werte": {
+    "trolley": {
+     "d": [
+      55,
+      40,
+      25
+     ],
+     "inc": false,
+     "kg": 10,
+     "n": "erst ab Plus Tarif enthalten"
+    },
+    "tasche": {
+     "d": [
+      40,
+      34,
+      18
+     ]
+    }
+   }
+  },
+  "Lufthansa": {
+   "bestaetigt": "2026-12-18T05:25:53+01:00",
+   "quelle": "https://www.lufthansa.com/de/de/prepare-for-your-trip/travel-classes/economy-basic",
+   "art": "voll",
+   "werte": {
+    "trolley": {
+     "d": [
+      55,
+      40,
+      23
+     ],
+     "inc": false,
+     "kg": 8,
+     "n": "im Economy Basic Tarif gegen Gebühr"
+    },
+    "tasche": {
+     "d": [
+      40,
+      30,
+      15
+     ]
+    }
+   }
+  },
+  "Luxair": {
+   "bestaetigt": "2026-12-18T04:53:07+01:00",
+   "quelle": "https://www.luxair.lu/sites/default/files/LG-LGIT-structure-fare_ENG.pdf",
+   "art": "voll",
+   "werte": {
+    "trolley": {
+     "d": [
+      55,
+      40,
+      23
+     ],
+     "inc": true,
+     "kg": 8
+    },
+    "tasche": {
+     "d": [
+      40,
+      30,
+      20
+     ]
+    }
+   }
+  },
+  "Malaysia Airlines": {
+   "bestaetigt": "2026-12-18T04:18:48+01:00",
+   "quelle": "https://www.malaysiaairlines.com/content/dam/mh/kr/en/korean-customer-protection/updated-files/MH_Conditions_of_Carriage.pdf",
+   "art": "voll",
+   "werte": {
+    "trolley": {
+     "d": [
+      56,
+      36,
+      23
+     ],
+     "inc": true,
+     "kg": 7
+    },
+    "tasche": {
+     "u": true
+    }
+   }
+  },
+  "Oman Air": {
+   "bestaetigt": "2026-12-18T04:18:54+01:00",
+   "quelle": "https://www.omanair.com/en/faqs-baggage",
+   "art": "voll",
+   "werte": {
+    "trolley": {
+     "s": 115,
+     "inc": true,
+     "kg": 7
+    },
+    "tasche": {
+     "u": true
+    }
+   }
+  },
+  "Pegasus Airlines": {
+   "bestaetigt": "2026-12-21T16:32:53+01:00",
+   "quelle": "https://www.flypgs.com/en/press-room/announcement/about-check-in-and-boarding-closure-times-and-cabin-baggage-requirements",
+   "art": "schnell",
+   "werte": {
+    "trolley": {
+     "d": [
+      55,
+      40,
+      20
+     ],
+     "inc": false,
+     "kg": 8,
+     "n": "nicht im Light Tarif"
+    },
+    "tasche": {
+     "u": true
+    }
+   }
+  },
+  "Royal Air Maroc": {
+   "bestaetigt": "2026-12-21T16:33:11+01:00",
+   "quelle": "https://www.royalairmaroc.com/us-en/carry-on-baggage",
+   "art": "schnell",
+   "werte": {
+    "trolley": {
+     "d": [
+      55,
+      40,
+      25
+     ],
+     "inc": true,
+     "kg": 10
+    },
+    "tasche": {
+     "u": true
+    }
+   }
+  },
+  "Ryanair": {
+   "bestaetigt": "2026-12-21T16:33:13+01:00",
+   "quelle": "https://help.ryanair.com/hc/en-gb/articles/12888036565521-Ryanair-s-Bag-Policy",
+   "art": "schnell",
+   "werte": {
+    "trolley": {
+     "d": [
+      55,
+      40,
+      20
+     ],
+     "inc": false,
+     "kg": 10,
+     "n": "nur mit Priority oder Plus Tarif"
+    },
+    "tasche": {
+     "d": [
+      40,
+      30,
+      20
+     ]
+    }
+   }
+  },
+  "SAS": {
+   "bestaetigt": "2026-12-21T16:33:15+01:00",
+   "quelle": "https://www.flysas.com/en/travel-info/ticket-types/regular",
+   "art": "schnell",
+   "werte": {
+    "trolley": {
+     "d": [
+      55,
+      40,
+      23
+     ],
+     "inc": false,
+     "kg": 8,
+     "n": "im Economy Light Tarif innerhalb Europas gegen Gebühr"
+    },
+    "tasche": {
+     "d": [
+      40,
+      30,
+      15
+     ]
+    }
+   }
+  },
+  "South African Airways": {
+   "bestaetigt": "2026-12-21T16:33:19+01:00",
+   "quelle": "https://www.flysaa.com/manage-fly/baggage/hand-baggage",
+   "art": "schnell",
+   "werte": {
+    "trolley": {
+     "d": [
+      56,
+      36,
+      23
+     ],
+     "inc": true,
+     "kg": 8
+    },
+    "tasche": {
+     "d": [
+      40,
+      30,
+      10
+     ]
+    }
+   }
+  },
+  "SunExpress": {
+   "bestaetigt": "2026-12-18T05:25:17+01:00",
+   "quelle": "https://www.sunexpress.com/de-de/information/gepaeckinformationen/handgepaeck",
+   "art": "voll",
+   "werte": {
+    "trolley": {
+     "d": [
+      55,
+      40,
+      23
+     ],
+     "inc": false,
+     "kg": 8,
+     "n": "im SunLight Tarif nur kleine Tasche bis 4 kg"
+    },
+    "tasche": {
+     "d": [
+      40,
+      30,
+      20
+     ],
+     "kg": 4
+    }
+   }
+  },
+  "TAP Air Portugal": {
+   "bestaetigt": "2026-12-21T16:33:21+01:00",
+   "quelle": "https://www.flytap.com/en-us/information/baggage/hand-baggage",
+   "art": "schnell",
+   "werte": {
+    "trolley": {
+     "d": [
+      55,
+      40,
+      25
+     ],
+     "inc": true,
+     "kg": 10
+    },
+    "tasche": {
+     "d": [
+      40,
+      30,
+      15
+     ],
+     "kg": 2
+    }
+   }
+  },
+  "TUI fly": {
+   "bestaetigt": "2026-12-21T16:33:25+01:00",
+   "quelle": "https://www.tuifly.com/de/faqs",
+   "art": "schnell",
+   "werte": {
+    "trolley": {
+     "d": [
+      55,
+      40,
+      20
+     ],
+     "inc": false,
+     "kg": 10,
+     "n": "nur gebucht mit Priority Boarding"
+    },
+    "tasche": {
+     "u": true
+    }
+   }
+  },
+  "Thai Airways": {
+   "bestaetigt": "2026-12-18T06:02:59+01:00",
+   "quelle": "https://www.thaiairways.com/it-it/content/baggage/carry-on-baggage/",
+   "art": "schnell",
+   "werte": {
+    "trolley": {
+     "inc": true,
+     "kg": 7,
+     "s": 115
+    },
+    "tasche": {
+     "u": true
+    }
+   }
+  },
+  "Tunisair": {
+   "bestaetigt": "2026-12-21T16:33:27+01:00",
+   "quelle": "https://www.tunisair.com/fr/guide-utilisateur/preparez-vos-bagages",
+   "art": "schnell",
+   "werte": {
+    "trolley": {
+     "d": [
+      55,
+      40,
+      20
+     ],
+     "inc": true,
+     "kg": 8
+    },
+    "tasche": {
+     "u": true
+    }
+   }
+  },
+  "Vietnam Airlines": {
+   "bestaetigt": "2026-12-21T16:33:46+01:00",
+   "quelle": "https://www.vietnamairlines.com/go/en/help-desk/common-topics/Baggage/hand-baggage-regulations",
+   "art": "schnell",
+   "werte": {
+    "trolley": {
+     "d": [
+      56,
+      36,
+      23
+     ],
+     "inc": true,
+     "kg": 12,
+     "kgT": true
+    },
+    "tasche": {
+     "d": [
+      40,
+      30,
+      15
+     ]
+    }
+   }
+  },
+  "Vueling": {
+   "bestaetigt": "2026-12-21T16:33:48+01:00",
+   "quelle": "https://help.vueling.com/hc/es/articles/19798835176081-Equipaje-de-mano-Maletas-de-mano",
+   "art": "schnell",
+   "werte": {
+    "trolley": {
+     "d": [
+      55,
+      40,
+      20
+     ],
+     "inc": false,
+     "kg": null,
+     "n": "je nach Tarif, bitte Buchung prüfen",
+     "ku": true
+    },
+    "tasche": {
+     "d": [
+      40,
+      30,
+      20
+     ]
+    }
+   }
+  },
+  "Wizz Air": {
+   "bestaetigt": "2026-12-21T16:33:50+01:00",
+   "quelle": "https://www.wizzair.com/en-gb/help-centre/booking-information-and-services/baggage/baggage-allowance/cabin-baggage",
+   "art": "schnell",
+   "werte": {
+    "trolley": {
+     "d": [
+      55,
+      40,
+      23
+     ],
+     "inc": false,
+     "kg": 10,
+     "n": "nur mit Priority"
+    },
+    "tasche": {
+     "d": [
+      40,
+      30,
+      20
+     ],
+     "kg": 10
+    }
+   }
+  }
+ }
+}
