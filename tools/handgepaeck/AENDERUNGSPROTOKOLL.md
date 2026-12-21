@@ -2,6 +2,27 @@
 
 Neueste oben. Vollstaendig: aenderungsprotokoll.jsonl (wird nie geloescht).
 
+- 2026-12-21 16:44 · Alarm · Turkish Airlines: unsicher: letzte echte Bestaetigung 29.11.2026, aelter als 7 Tage (Status BLOCKIERT). Wird im Checker mit 'zuletzt bestaetigt am' angezeigt, nicht geraten. Bitte von Hand pruefen.
+- 2026-12-21 16:44 · Alarm · Transavia: unsicher: letzte echte Bestaetigung 29.11.2026, aelter als 7 Tage (Status BLOCKIERT). Wird im Checker mit 'zuletzt bestaetigt am' angezeigt, nicht geraten. Bitte von Hand pruefen.
+- 2026-12-21 16:44 · Alarm · Swiss: unsicher: letzte echte Bestaetigung 29.11.2026, aelter als 7 Tage (Status BLOCKIERT). Wird im Checker mit 'zuletzt bestaetigt am' angezeigt, nicht geraten. Bitte von Hand pruefen.
+- 2026-12-21 16:44 · Alarm · Singapore Airlines: unsicher: letzte echte Bestaetigung 29.11.2026, aelter als 7 Tage (Status BLOCKIERT). Wird im Checker mit 'zuletzt bestaetigt am' angezeigt, nicht geraten. Bitte von Hand pruefen.
+- 2026-12-21 16:44 · Alarm · Qatar Airways: unsicher: letzte echte Bestaetigung 29.11.2026, aelter als 7 Tage (Status BLOCKIERT). Wird im Checker mit 'zuletzt bestaetigt am' angezeigt, nicht geraten. Bitte von Hand pruefen.
+- 2026-12-21 16:44 · Alarm · Norwegian: unsicher: letzte echte Bestaetigung 29.11.2026, aelter als 7 Tage (Status BLOCKIERT). Wird im Checker mit 'zuletzt bestaetigt am' angezeigt, nicht geraten. Bitte von Hand pruefen.
+- 2026-12-21 16:44 · Alarm · LOT Polish Airlines: unsicher: letzte echte Bestaetigung 29.11.2026, aelter als 7 Tage (Status BLOCKIERT). Wird im Checker mit 'zuletzt bestaetigt am' angezeigt, nicht geraten. Bitte von Hand pruefen.
+- 2026-12-21 16:44 · Alarm · LATAM: unsicher: letzte echte Bestaetigung 29.11.2026, aelter als 7 Tage (Status BLOCKIERT). Wird im Checker mit 'zuletzt bestaetigt am' angezeigt, nicht geraten. Bitte von Hand pruefen.
+- 2026-12-21 16:44 · Alarm · KLM: unsicher: letzte echte Bestaetigung 29.11.2026, aelter als 7 Tage (Status BLOCKIERT). Wird im Checker mit 'zuletzt bestaetigt am' angezeigt, nicht geraten. Bitte von Hand pruefen.
+- 2026-12-21 16:44 · Alarm · Iberia: unsicher: letzte echte Bestaetigung 29.11.2026, aelter als 7 Tage (Status BLOCKIERT). Wird im Checker mit 'zuletzt bestaetigt am' angezeigt, nicht geraten. Bitte von Hand pruefen.
+- 2026-12-21 16:44 · Alarm · EVA Air: unsicher: letzte echte Bestaetigung 29.11.2026, aelter als 7 Tage (Status BLOCKIERT). Wird im Checker mit 'zuletzt bestaetigt am' angezeigt, nicht geraten. Bitte von Hand pruefen.
+- 2026-12-21 16:44 · Alarm · Etihad Airways: unsicher: letzte echte Bestaetigung 29.11.2026, aelter als 7 Tage (Status BLOCKIERT). Wird im Checker mit 'zuletzt bestaetigt am' angezeigt, nicht geraten. Bitte von Hand pruefen.
+- 2026-12-21 16:44 · Alarm · Emirates: unsicher: letzte echte Bestaetigung 29.11.2026, aelter als 7 Tage (Status BLOCKIERT). Wird im Checker mit 'zuletzt bestaetigt am' angezeigt, nicht geraten. Bitte von Hand pruefen.
+- 2026-12-21 16:44 · Alarm · easyJet: unsicher: letzte echte Bestaetigung 29.11.2026, aelter als 7 Tage (Status BLOCKIERT). Wird im Checker mit 'zuletzt bestaetigt am' angezeigt, nicht geraten. Bitte von Hand pruefen.
+- 2026-12-21 16:44 · Alarm · Discover Airlines: unsicher: letzte echte Bestaetigung 29.11.2026, aelter als 7 Tage (Status BLOCKIERT). Wird im Checker mit 'zuletzt bestaetigt am' angezeigt, nicht geraten. Bitte von Hand pruefen.
+- 2026-12-21 16:44 · Alarm · Brussels Airlines: unsicher: letzte echte Bestaetigung 29.11.2026, aelter als 7 Tage (Status BLOCKIERT). Wird im Checker mit 'zuletzt bestaetigt am' angezeigt, nicht geraten. Bitte von Hand pruefen.
+- 2026-12-21 16:44 · Alarm · Air Serbia: unsicher: letzte echte Bestaetigung 29.11.2026, aelter als 7 Tage (Status BLOCKIERT). Wird im Checker mit 'zuletzt bestaetigt am' angezeigt, nicht geraten. Bitte von Hand pruefen.
+- 2026-12-21 16:44 · Alarm · Air France: unsicher: letzte echte Bestaetigung 29.11.2026, aelter als 7 Tage (Status BLOCKIERT). Wird im Checker mit 'zuletzt bestaetigt am' angezeigt, nicht geraten. Bitte von Hand pruefen.
+- 2026-12-21 16:44 · Alarm · Air Europa: unsicher: letzte echte Bestaetigung 29.11.2026, aelter als 7 Tage (Status BLOCKIERT). Wird im Checker mit 'zuletzt bestaetigt am' angezeigt, nicht geraten. Bitte von Hand pruefen.
+- 2026-12-21 16:41 · Quelle · Qantas: von Hand bestaetigt am 21.12.2026 durch Jarvis (Audit 21.12.2026, Browser Abruf, Werte maschinell verglichen) (Quelle https://www.qantas.com/en-ca/baggage/allowances-and-fees, Beleg tools/handgepaeck/belege/2026-12-21/Qantas.txt)
+- 2026-12-21 16:41 · Quelle · American Airlines: von Hand bestaetigt am 21.12.2026 durch Jarvis (Audit 21.12.2026, Browser Abruf, Werte maschinell verglichen) (Quelle https://www.aa.com/web/i18n/travel-info/baggage/carry-on-baggage.html, Beleg tools/handgepaeck/belege/2026-12-21/American_Airlines.txt)
 - 2026-12-21 14:23 · Status geaendert · Smartwings: BLOCKIERT -> OK
 - 2026-12-21 11:24 · Status geaendert · EL AL: NICHT_LESBAR -> BLOCKIERT (Bot Schutz oder HTTP 247)
 - 2026-12-21 09:23 · Status geaendert · Thai Airways: OK -> BLOCKIERT (Bot Schutz oder HTTP 403)
