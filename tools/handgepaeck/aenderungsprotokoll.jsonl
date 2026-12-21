@@ -90,3 +90,5 @@
 {"zeit": "2026-12-21T00:24:04+01:00", "art": "status", "airline": "EL AL", "text": "TEILWEISE -> BLOCKIERT (Bot Schutz oder HTTP 492)", "quelle": "https://www.elal.com/eng/baggage/hand-baggage"}
 {"zeit": "2026-12-21T06:53:50+01:00", "art": "status", "airline": "EL AL", "text": "BLOCKIERT -> TEILWEISE (Seite zeigt keinen abweichenden Wert, aber nicht alle unsere Werte: Trolley Masse)", "quelle": "https://www.elal.com/eng/baggage/hand-baggage"}
 {"zeit": "2026-12-21T07:54:14+01:00", "art": "status", "airline": "Smartwings", "text": "OK -> BLOCKIERT (Bot Schutz oder HTTP 403)", "quelle": "https://www.smartwings.com/en/travel-fares-and-classes"}
+{"zeit": "2026-12-21T08:23:59+01:00", "art": "status", "airline": "EL AL", "text": "TEILWEISE -> NICHT_LESBAR (Seite geladen, aber keine Masse oder Gewichte gefunden)", "quelle": "https://www.elal.com/eng/baggage/hand-baggage"}
+{"zeit": "2026-12-21T08:23:59+01:00", "art": "werte_seite", "airline": "EL AL", "text": "Zahlen im Gepaeck Abschnitt der Airline Seite geaendert, Ergebnis der Pruefung: NICHT_LESBAR", "quelle": "https://www.elal.com/eng/baggage/hand-baggage", "werte_neu": [], "werte_alt": ["38x30x18"]}
