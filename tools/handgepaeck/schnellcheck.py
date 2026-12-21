@@ -49,8 +49,11 @@ SPERRE = os.path.join(HIER, ".handgepaeck.lock")
 LOG = os.path.join(HIER, "verlauf.log")
 VOLL_NACH_OK = 6 * 3600          # volle Browser Pruefung spaetestens alle 6 Std
 SCHNELL_SPERRE = 24 * 3600       # Seite blockt einfache Abrufe: 24 Std aussetzen
-UNSICHER_NACH_STD = 72           # nicht bestaetigt seit mehr als 72 Std = unsicher
-HAND_GUELTIG_TAGE = 31           # Handpruefung (manuell_bestaetigen.py) gilt 31 Tage
+UNSICHER_NACH_STD = 72           # (alt, nicht mehr benutzt) frueher 72 Std fuer automatische Bestaetigung
+HAND_GUELTIG_TAGE = 7            # Handpruefung gilt wie jede echte Bestaetigung 7 Tage (Audit 21.12.2026)
+ECHT_GUELTIG_TAGE = 7            # aelter als 7 Tage ohne echte Bestaetigung = Hinweis "bitte bei der Airline pruefen"
+MAC_DATEI = os.path.join(HIER, "mac_bestaetigungen.json")
+HAND_DATEI = os.path.join(HIER, "hand_bestaetigungen.json")   # belegte Handpruefungen (manuell_bestaetigen.py)
 PROBLEM = ("ABWEICHUNG", "WEG", "NICHT_LESBAR", "UNBESTAETIGT", "FEHLER", "ROBOTS_VERBOTEN")
 
 
@@ -100,38 +103,92 @@ def anzeige(ts):
     return dt.datetime.fromisoformat(ts).strftime("%d.%m.%Y, %H:%M Uhr") if ts else None
 
 
+def _iso(ts):
+    try:
+        return dt.datetime.fromisoformat(ts) if ts else None
+    except Exception:
+        return None
+
+
+def lade_mac_bestaetigungen():
+    """Bestaetigungen des Mac Waechters (Heimanschluss, gleiche Pruefung, andere IP).
+    Schreibt der Mac per mac_bruecke.py ins Repo. Nur Eintraege mit exakt unseren Werten zaehlen."""
+    try:
+        return json.load(open(MAC_DATEI, encoding="utf-8")).get("airlines", {})
+    except Exception:
+        return {}
+
+
 def unsicherheit(zentral, stand, ohne_push):
-    """Markiert unsichere Airlines in handgepaeck.json und meldet neue per Push."""
-    grenze = jetzt() - dt.timedelta(hours=UNSICHER_NACH_STD)
-    grenze_hand = jetzt() - dt.timedelta(days=HAND_GUELTIG_TAGE)
+    """Ehrlichkeits Regel (Audit 21.12.2026): Eine Airline gilt nur als aktuell bestaetigt, wenn ihre
+    letzte ECHTE Bestaetigung hoechstens ECHT_GUELTIG_TAGE alt ist. Echt = automatische Pruefung
+    (GitHub oder Mac) mit allen Werten auf der offiziellen Seite, oder dokumentierte Handpruefung
+    (manuell_bestaetigen.py). Aelter: aktuell_bestaetigt false, Hinweis 'zuletzt bestaetigt am ...,
+    bitte bei der Airline pruefen'. Werte werden dabei nie geaendert. Neue unsichere Airlines per Push."""
+    grenze = jetzt() - dt.timedelta(days=ECHT_GUELTIG_TAGE)
+    mac = lade_mac_bestaetigungen()
+    try:
+        hand_datei = json.load(open(HAND_DATEI, encoding="utf-8")).get("airlines", {})
+    except Exception:
+        hand_datei = {}
     unsicher = []
+    zaehl = {"automatisch": 0, "von Hand": 0, "offen": 0}
     for e in zentral["airlines"]:
-        best = e.get("zuletzt_bestaetigt")
-        hand = e.get("manuell_bestaetigt")
         status = e.get("pruef_status")
-        auto_ok = bool(best) and dt.datetime.fromisoformat(best) >= grenze and status not in PROBLEM
-        hand_ok = bool(hand) and dt.datetime.fromisoformat(hand) >= grenze_hand and status not in ("ABWEICHUNG", "WEG")
-        e["zuletzt_bestaetigt_anzeige"] = anzeige(best)
+        h = hand_datei.get(e["name"])
+        if (h and h.get("werte") == {"trolley": e.get("trolley"), "tasche": e.get("tasche")} and _iso(h.get("bestaetigt"))
+                and (not _iso(e.get("manuell_bestaetigt")) or _iso(h["bestaetigt"]) > _iso(e["manuell_bestaetigt"]))):
+            e["manuell_bestaetigt"], e["manuell_von"] = h["bestaetigt"], h.get("von")
+            e["manuell_beleg"] = h.get("beleg")
+        hand = e.get("manuell_bestaetigt")
+        m = mac.get(e["name"])
+        if m and m.get("werte") == {"trolley": e.get("trolley"), "tasche": e.get("tasche")} and _iso(m.get("bestaetigt")):
+            e["mac_bestaetigt"] = m["bestaetigt"]
+            e["mac_quelle"] = m.get("quelle")
+        else:
+            e.pop("mac_bestaetigt", None)
+            e.pop("mac_quelle", None)
         e["manuell_bestaetigt_anzeige"] = dt.datetime.fromisoformat(hand).strftime("%d.%m.%Y") if hand else None
-        if auto_ok:
-            e["aktuell_bestaetigt"], e["bestaetigt_art"] = True, "automatisch"
+        kand = []  # (zeit, art, ort)
+        if _iso(e.get("zuletzt_bestaetigt")) and status not in PROBLEM:
+            kand.append((_iso(e["zuletzt_bestaetigt"]), "automatisch", e.get("bestaetigt_ort") or "github"))
+        if _iso(e.get("mac_bestaetigt")) and status not in ("ABWEICHUNG", "WEG"):
+            kand.append((_iso(e["mac_bestaetigt"]), "automatisch", "mac"))
+        if _iso(hand) and status in ("BLOCKIERT", "TEILWEISE", "neu", None):
+            kand.append((_iso(hand), "von Hand", "hand"))
+        # letzte echte Bestaetigung ueberhaupt (fuer den Hinweis), unabhaengig vom aktuellen Status
+        alle = [x for x in (_iso(e.get("zuletzt_bestaetigt")), _iso(e.get("mac_bestaetigt")), _iso(hand)) if x]
+        letzte = max(alle) if alle else None
+        e["letzte_echte_bestaetigung"] = letzte.isoformat(timespec="seconds") if letzte else None
+        bester = max(kand, key=lambda k: k[0]) if kand else None
+        if bester and bester[0] >= grenze:
+            e["aktuell_bestaetigt"], e["bestaetigt_art"] = True, bester[1]
+            if bester[2] == "mac":
+                # Mac Lesung ist neuer: als letzte automatische Bestaetigung anzeigen (Widget nutzt zuletzt_bestaetigt)
+                e["zuletzt_bestaetigt"] = e["mac_bestaetigt"]
+                e["bestaetigt_ort"] = "mac"
+            elif bester[1] == "automatisch":
+                e["bestaetigt_ort"] = "mac" if e.get("zuletzt_bestaetigt") == e.get("mac_bestaetigt") else "github"
+            e["zuletzt_bestaetigt_anzeige"] = anzeige(e.get("zuletzt_bestaetigt"))
+            e.pop("hinweis_anzeige", None)
+            zaehl[bester[1]] += 1
             continue
-        if hand_ok and status in ("BLOCKIERT", "TEILWEISE", "neu", None):
-            # Airline blockt automatische Abrufe oder deckt nicht alle Felder ab: gilt als von Hand geprueft
-            e["aktuell_bestaetigt"], e["bestaetigt_art"] = True, "von Hand"
-            continue
+        e["zuletzt_bestaetigt_anzeige"] = anzeige(e.get("zuletzt_bestaetigt"))
         e["aktuell_bestaetigt"], e["bestaetigt_art"] = False, None
+        e["hinweis_anzeige"] = ("Zuletzt bestätigt am %s, bitte bei der Airline prüfen" % letzte.strftime("%d.%m.%Y")
+                                if letzte else "Noch nicht bestätigt, bitte bei der Airline prüfen")
+        zaehl["offen"] += 1
         if status in ("ABWEICHUNG", "WEG", "NICHT_LESBAR", "UNBESTAETIGT", "FEHLER", "ROBOTS_VERBOTEN"):
             grund = "Status %s" % status
-        elif status == "BLOCKIERT":
-            grund = "Airline Seite blockt automatische Abrufe, Handpruefung %s" % (
-                "vom %s abgelaufen" % e["manuell_bestaetigt_anzeige"] if hand else "fehlt")
-        elif status == "TEILWEISE":
-            grund = "nur teilweise automatisch bestaetigt, Handpruefung %s" % (
-                "vom %s abgelaufen" % e["manuell_bestaetigt_anzeige"] if hand else "fehlt")
+        elif letzte:
+            grund = "letzte echte Bestaetigung %s, aelter als %d Tage (Status %s)" % (
+                letzte.strftime("%d.%m.%Y"), ECHT_GUELTIG_TAGE, status)
         else:
-            grund = "seit %s nicht bestaetigt" % anzeige(best) if best else "noch nie bestaetigt"
+            grund = "noch nie echt bestaetigt (Status %s)" % status
         unsicher.append((e["name"], grund))
+    zentral["bestaetigung_regel"] = {"frist_tage": ECHT_GUELTIG_TAGE, "automatisch": zaehl["automatisch"],
+                                     "von_hand": zaehl["von Hand"], "offen": zaehl["offen"],
+                                     "berechnet": jetzt().isoformat(timespec="seconds")}
     al = stand.setdefault("_alarm", {})
     vorher = set(al.get("liste", []))
     jetzt_namen = {n for n, _ in unsicher}

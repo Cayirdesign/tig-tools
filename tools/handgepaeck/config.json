@@ -9,5 +9,7 @@
  "veroeffentlichen": true,
  "takt_hinweis": "GitHub Actions alle 30 Min (Minute 7 und 37). Schnellpruefung ohne Browser fuer alle lesbaren Airlines je Lauf, Browser Pruefung hoechstens 8 Airlines je Lauf, je Airline hoechstens 1x pro Stunde, nach Schnell OK erst nach 6 Std.",
  "zweite_lesung_alarm": true,
- "hinweis": "Selbstkorrektur an (Alpay 12.12.2026, wie Mac Waechter): zwei gleiche abweichende Lesungen im Abstand von mindestens 50 Minuten aktualisieren handgepaeck.json automatisch, Eintrag im Aenderungsprotokoll, Push 'alt -> neu' ueber NTFY_TOPIC. Schutz: Masse unter 10 cm oder ueber 80 cm, Gewicht ausserhalb des ueblichen Bereichs oder Spruenge ueber 30 Prozent werden NICHT korrigiert, nur Alarm (Issue + ntfy). Zurueck zum reinen Alarm: auto_korrektur auf false."
+ "hinweis": "Selbstkorrektur an (Alpay 12.12.2026, wie Mac Waechter): zwei gleiche abweichende Lesungen im Abstand von mindestens 50 Minuten aktualisieren handgepaeck.json automatisch, Eintrag im Aenderungsprotokoll, Push 'alt -> neu' ueber NTFY_TOPIC. Schutz: Masse unter 10 cm oder ueber 80 cm, Gewicht ausserhalb des ueblichen Bereichs oder Spruenge ueber 30 Prozent werden NICHT korrigiert, nur Alarm (Issue + ntfy). Zurueck zum reinen Alarm: auto_korrektur auf false.",
+ "ueber_frist": "hinweis",
+ "ueber_frist_hinweis": "Audit 21.12.2026: Airline ohne echte Bestaetigung (automatisch GitHub/Mac oder belegte Handpruefung) in 7 Tagen: aktuell_bestaetigt false, Hinweis \"Zuletzt bestaetigt am ..., bitte bei der Airline pruefen\". \"ausblenden\" = solche Airlines fehlen in der veroeffentlichten handgepaeck.json. Werte werden nie ohne Quelle geaendert."
 }

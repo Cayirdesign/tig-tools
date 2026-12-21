@@ -34,7 +34,20 @@ def main():
     daten_url = (basis + "/handgepaeck/handgepaeck.json") if basis else "handgepaeck.json"
 
     # 1. Daten
-    shutil.copy(os.path.join(HIER, "handgepaeck.json"), os.path.join(ziel, "handgepaeck.json"))
+    # Ehrlichkeits Regel (Audit 21.12.2026): config "ueber_frist" = "hinweis" (Standard, Airline bleibt mit Hinweis
+    # sichtbar) oder "ausblenden" (Airlines ohne echte Bestaetigung in 7 Tagen fehlen in der veroeffentlichten Datei).
+    try:
+        ueber_frist = json.load(open(os.path.join(HIER, "config.json"), encoding="utf-8")).get("ueber_frist", "hinweis")
+    except Exception:
+        ueber_frist = "hinweis"
+    daten = json.load(open(os.path.join(HIER, "handgepaeck.json"), encoding="utf-8"))
+    if ueber_frist == "ausblenden":
+        vorher = len(daten["airlines"])
+        daten["airlines"] = [a for a in daten["airlines"] if a.get("aktuell_bestaetigt")]
+        daten["ausgeblendet_anzahl"] = vorher - len(daten["airlines"])
+        if len(daten["airlines"]) < 20:  # Widget verlangt mindestens 20, sonst lieber alle mit Hinweis zeigen
+            daten = json.load(open(os.path.join(HIER, "handgepaeck.json"), encoding="utf-8"))
+    json.dump(daten, open(os.path.join(ziel, "handgepaeck.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     json.dump(protokoll.lies(300), open(os.path.join(ziel, "aenderungsprotokoll.json"), "w", encoding="utf-8"),
               ensure_ascii=False)
     # 2. Einbau Code (Daten von Pages, Fallback = aktueller Stand eingebettet)
@@ -98,8 +111,8 @@ s.removeAllRanges();s.addRange(r);document.execCommand('copy');ok();}};</script>
 details summary{cursor:pointer;font-weight:600;margin:8px 0}ul{font-size:13px}</style></head><body>
 <div class="stg"><b>Daten Wächter</b> für den Handgepäck Checker. Daten: <a style="color:#ffd166" href="handgepaeck.json">handgepaeck.json</a> · <a style="color:#ffd166" href="code.html">Einbau Code</a></div>
 <div class="box"><h2 style="margin-top:0">Prüfstand</h2>
-<div class="kpi"><div><b>%(auto)d</b>automatisch bestätigt (letzte 72 Std)</div><div><b>%(hand)d</b>von Hand bestätigt (gilt 31 Tage)</div>
-<div><b>%(offen)d</b>offen, Alarm statt Raten</div><div><b>%(stand)s</b>zuletzt geprüft</div></div>
+<div class="kpi"><div><b>%(auto)d</b>automatisch bestätigt (letzte 7 Tage)</div><div><b>%(hand)d</b>von Hand bestätigt (letzte 7 Tage)</div>
+<div><b>%(offen)d</b>älter als 7 Tage: Hinweis „bitte bei der Airline prüfen“</div><div><b>%(stand)s</b>zuletzt geprüft</div></div>
 <p style="font-size:13px">Takt: alle 30 Minuten Schnellprüfung ohne Browser, Browser Prüfung höchstens 8 Airlines je Lauf (je Airline höchstens 1 Mal pro Stunde), gesperrte Seiten 6 bis 24 Std Pause. Zeigt eine Airline Seite zwei Mal im Abstand von mindestens 50 Minuten denselben anderen Wert, gibt es einen Alarm. Die Daten werden nicht automatisch geändert.</p>
 <h3>Bestätigte Abweichungen (Alarm)</h3><ul>%(abw)s</ul>
 <details><summary>Alle Airlines und Prüfstand</summary><table><tr><th>Airline</th><th>Status</th><th>Bestätigt</th><th>Am</th><th></th></tr>%(zeilen)s</table></details>

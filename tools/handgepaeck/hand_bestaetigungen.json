@@ -1,0 +1,46 @@
+{
+ "beschreibung": "Belegte Handpruefungen (Werte auf offizieller Airline Seite gelesen und verglichen)",
+ "airlines": {
+  "American Airlines": {
+   "bestaetigt": "2026-12-21T16:41:26+01:00",
+   "von": "Jarvis (Audit 21.12.2026, Browser Abruf, Werte maschinell verglichen)",
+   "beleg": "tools/handgepaeck/belege/2026-12-21/American_Airlines.txt",
+   "quelle": "https://www.aa.com/web/i18n/travel-info/baggage/carry-on-baggage.html",
+   "werte": {
+    "trolley": {
+     "d": [
+      56,
+      36,
+      23
+     ],
+     "inc": true,
+     "kg": null,
+     "ku": true
+    },
+    "tasche": {
+     "d": [
+      45,
+      35,
+      20
+     ]
+    }
+   }
+  },
+  "Qantas": {
+   "bestaetigt": "2026-12-21T16:41:26+01:00",
+   "von": "Jarvis (Audit 21.12.2026, Browser Abruf, Werte maschinell verglichen)",
+   "beleg": "tools/handgepaeck/belege/2026-12-21/Qantas.txt",
+   "quelle": "https://www.qantas.com/en-ca/baggage/allowances-and-fees",
+   "werte": {
+    "trolley": {
+     "inc": true,
+     "kg": 7,
+     "s": 115
+    },
+    "tasche": {
+     "u": true
+    }
+   }
+  }
+ }
+}
