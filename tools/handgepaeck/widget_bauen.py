@@ -73,8 +73,8 @@ CSS_GP = "#tighg .gp{white-space:nowrap}#tighg .gp-ok{color:#1d7a46}#tighg .gp-h
 NEU_DATENSTAND = (
     '<p>Alle Airline Angaben stammen von den offiziellen Seiten der Airlines (Economy Class, günstigster Tarif). '
     'Unser Daten Wächter ruft die offiziellen Airline Seiten alle 30 Minuten ab und übernimmt eine Änderung erst nach einer zweiten Kontrolle. '
-    'Manche Airlines sperren automatische Abrufe, diese Angaben prüfen wir zusätzlich von Hand. '
-    'Bei jeder Airline steht, wann ihre Angabe zuletzt bestätigt wurde. Liegt das länger als 7 Tage zurück, steht dort „bitte bei der Airline prüfen“.'
+    'Manche Airlines sperren automatische Abrufe. Bei jeder Airline steht deshalb, wann ihre Angabe zuletzt bestätigt wurde, '
+    'liegt das länger als 7 Tage zurück, steht dort „bitte bei der Airline prüfen“.'
     '<span id="tighgStand2" style="display:none"> Zuletzt geprüft: <span></span>.</span> '
     'Wo eine Airline einen Wert nicht nennt, steht im Checker „keine geprüfte Angabe“ oder „Gewicht nicht geprüft“.</p>\n'
     '<script>(function(){function go(){var a=document.getElementById(\'stand\'),b=document.getElementById(\'tighgStand2\');'
