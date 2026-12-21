@@ -2,6 +2,7 @@
 
 Neueste oben. Vollstaendig: aenderungsprotokoll.jsonl (wird nie geloescht).
 
+- 2026-12-21 07:54 · Status geaendert · Smartwings: OK -> BLOCKIERT (Bot Schutz oder HTTP 403)
 - 2026-12-21 06:53 · Status geaendert · EL AL: BLOCKIERT -> TEILWEISE (Seite zeigt keinen abweichenden Wert, aber nicht alle unsere Werte: Trolley Masse)
 - 2026-12-21 00:24 · Status geaendert · EL AL: TEILWEISE -> BLOCKIERT (Bot Schutz oder HTTP 492)
 - 2026-12-20 22:52 · Gepaeckangaben auf der Airline Seite geaendert · EL AL: Zahlen im Gepaeck Abschnitt der Airline Seite geaendert, Ergebnis der Pruefung: TEILWEISE
