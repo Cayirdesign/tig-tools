@@ -94,3 +94,4 @@
 {"zeit": "2026-12-21T08:23:59+01:00", "art": "werte_seite", "airline": "EL AL", "text": "Zahlen im Gepaeck Abschnitt der Airline Seite geaendert, Ergebnis der Pruefung: NICHT_LESBAR", "quelle": "https://www.elal.com/eng/baggage/hand-baggage", "werte_neu": [], "werte_alt": ["38x30x18"]}
 {"zeit": "2026-12-21T09:23:38+01:00", "art": "status", "airline": "Thai Airways", "text": "OK -> BLOCKIERT (Bot Schutz oder HTTP 403)", "quelle": "https://www.thaiairways.com/it-it/content/baggage/carry-on-baggage/"}
 {"zeit": "2026-12-21T11:24:27+01:00", "art": "status", "airline": "EL AL", "text": "NICHT_LESBAR -> BLOCKIERT (Bot Schutz oder HTTP 247)", "quelle": "https://www.elal.com/eng/baggage/hand-baggage"}
+{"zeit": "2026-12-21T14:23:34+01:00", "art": "status", "airline": "Smartwings", "text": "BLOCKIERT -> OK", "quelle": "https://www.smartwings.com/en/travel-fares-and-classes"}

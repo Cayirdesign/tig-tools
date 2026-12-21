@@ -2,6 +2,7 @@
 
 Neueste oben. Vollstaendig: aenderungsprotokoll.jsonl (wird nie geloescht).
 
+- 2026-12-21 14:23 · Status geaendert · Smartwings: BLOCKIERT -> OK
 - 2026-12-21 11:24 · Status geaendert · EL AL: NICHT_LESBAR -> BLOCKIERT (Bot Schutz oder HTTP 247)
 - 2026-12-21 09:23 · Status geaendert · Thai Airways: OK -> BLOCKIERT (Bot Schutz oder HTTP 403)
 - 2026-12-21 08:23 · Gepaeckangaben auf der Airline Seite geaendert · EL AL: Zahlen im Gepaeck Abschnitt der Airline Seite geaendert, Ergebnis der Pruefung: NICHT_LESBAR
