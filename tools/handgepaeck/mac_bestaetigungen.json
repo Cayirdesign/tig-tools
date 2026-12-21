@@ -1,9 +1,9 @@
 {
  "beschreibung": "Automatische Bestaetigungen des Mac Waechters (Heimanschluss, gleiche Pruefung wie GitHub). Nur Airlines mit exakt gleichen Werten. Erzeugt von ehrlich-waechter/waechter.py.",
- "erzeugt": "2026-12-21T19:35:05+01:00",
+ "erzeugt": "2026-12-21T20:35:05+01:00",
  "airlines": {
   "Air Dolomiti": {
-   "bestaetigt": "2026-12-21T19:24:23+01:00",
+   "bestaetigt": "2026-12-21T20:28:19+01:00",
    "quelle": "https://www.airdolomiti.eu/baggage/hand-luggage",
    "art": "schnell",
    "werte": {
@@ -51,7 +51,7 @@
    }
   },
   "Bulgaria Air": {
-   "bestaetigt": "2026-12-21T19:24:25+01:00",
+   "bestaetigt": "2026-12-21T20:28:21+01:00",
    "quelle": "https://air.bg/en/baggage-policy",
    "art": "schnell",
    "werte": {
@@ -75,7 +75,7 @@
    }
   },
   "Condor": {
-   "bestaetigt": "2026-12-21T19:24:27+01:00",
+   "bestaetigt": "2026-12-21T20:28:24+01:00",
    "quelle": "https://www.condor.com/de-de/informationen-services/gepaeck/handgepaeck/",
    "art": "schnell",
    "werte": {
@@ -99,7 +99,7 @@
    }
   },
   "Corendon Airlines": {
-   "bestaetigt": "2026-12-21T19:24:30+01:00",
+   "bestaetigt": "2026-12-21T20:28:27+01:00",
    "quelle": "https://www.corendonairlines.com/baggage-allowance/hand-luggage",
    "art": "schnell",
    "werte": {
@@ -124,7 +124,7 @@
    }
   },
   "Croatia Airlines": {
-   "bestaetigt": "2026-12-21T19:24:32+01:00",
+   "bestaetigt": "2026-12-21T20:28:30+01:00",
    "quelle": "https://www.croatiaairlines.com/Baggage/Hand-baggage",
    "art": "schnell",
    "werte": {
@@ -148,7 +148,7 @@
    }
   },
   "Delta Air Lines": {
-   "bestaetigt": "2026-12-21T19:24:35+01:00",
+   "bestaetigt": "2026-12-21T20:28:32+01:00",
    "quelle": "https://de.delta.com/eu/de/baggage/carry-on-baggage",
    "art": "schnell",
    "werte": {
@@ -191,7 +191,7 @@
    }
   },
   "Egyptair": {
-   "bestaetigt": "2026-12-21T19:24:39+01:00",
+   "bestaetigt": "2026-12-21T20:28:35+01:00",
    "quelle": "https://www.egyptair.com/en/fly/baggage/Pages/carry-on-baggage.aspx",
    "art": "schnell",
    "werte": {
@@ -210,7 +210,7 @@
    }
   },
   "Ethiopian Airlines": {
-   "bestaetigt": "2026-12-21T19:24:41+01:00",
+   "bestaetigt": "2026-12-21T20:28:37+01:00",
    "quelle": "https://www.ethiopianairlines.com/de/information/baggage-information/carry-on-baggage",
    "art": "schnell",
    "werte": {
@@ -253,7 +253,7 @@
    }
   },
   "Finnair": {
-   "bestaetigt": "2026-12-21T19:24:43+01:00",
+   "bestaetigt": "2026-12-21T20:28:40+01:00",
    "quelle": "https://www.finnair.com/en/baggage-on-finnair-flights/carry-on-baggage",
    "art": "schnell",
    "werte": {
@@ -273,7 +273,7 @@
    }
   },
   "Icelandair": {
-   "bestaetigt": "2026-12-21T19:24:46+01:00",
+   "bestaetigt": "2026-12-21T20:28:42+01:00",
    "quelle": "https://www.icelandair.com/support/pre-flight/vacation-packages-faqs/",
    "art": "schnell",
    "werte": {
@@ -292,7 +292,7 @@
    }
   },
   "KM Malta Airlines": {
-   "bestaetigt": "2026-12-21T19:24:48+01:00",
+   "bestaetigt": "2026-12-21T20:28:44+01:00",
    "quelle": "https://kmmaltairlines.com/en/baggage-information/cabin-baggage-allowance",
    "art": "schnell",
    "werte": {
@@ -397,7 +397,7 @@
    }
   },
   "Pegasus Airlines": {
-   "bestaetigt": "2026-12-21T19:24:50+01:00",
+   "bestaetigt": "2026-12-21T20:28:46+01:00",
    "quelle": "https://www.flypgs.com/en/press-room/announcement/about-check-in-and-boarding-closure-times-and-cabin-baggage-requirements",
    "art": "schnell",
    "werte": {
@@ -417,7 +417,7 @@
    }
   },
   "Royal Air Maroc": {
-   "bestaetigt": "2026-12-21T19:24:53+01:00",
+   "bestaetigt": "2026-12-21T20:28:48+01:00",
    "quelle": "https://www.royalairmaroc.com/us-en/carry-on-baggage",
    "art": "schnell",
    "werte": {
@@ -436,7 +436,7 @@
    }
   },
   "Ryanair": {
-   "bestaetigt": "2026-12-21T19:24:56+01:00",
+   "bestaetigt": "2026-12-21T20:28:49+01:00",
    "quelle": "https://help.ryanair.com/hc/en-gb/articles/12888036565521-Ryanair-s-Bag-Policy",
    "art": "schnell",
    "werte": {
@@ -484,9 +484,9 @@
    }
   },
   "South African Airways": {
-   "bestaetigt": "2026-12-21T19:26:16+01:00",
+   "bestaetigt": "2026-12-21T20:28:53+01:00",
    "quelle": "https://www.flysaa.com/manage-fly/baggage/hand-baggage",
-   "art": "voll",
+   "art": "schnell",
    "werte": {
     "trolley": {
      "d": [
@@ -556,9 +556,9 @@
    }
   },
   "TUI fly": {
-   "bestaetigt": "2026-12-21T19:25:02+01:00",
+   "bestaetigt": "2026-12-21T20:29:51+01:00",
    "quelle": "https://www.tuifly.com/de/faqs",
-   "art": "schnell",
+   "art": "voll",
    "werte": {
     "trolley": {
      "d": [
@@ -591,9 +591,9 @@
    }
   },
   "Tunisair": {
-   "bestaetigt": "2026-12-21T19:25:05+01:00",
+   "bestaetigt": "2026-12-21T20:30:05+01:00",
    "quelle": "https://www.tunisair.com/fr/guide-utilisateur/preparez-vos-bagages",
-   "art": "schnell",
+   "art": "voll",
    "werte": {
     "trolley": {
      "d": [
@@ -610,9 +610,9 @@
    }
   },
   "Vietnam Airlines": {
-   "bestaetigt": "2026-12-21T19:25:08+01:00",
+   "bestaetigt": "2026-12-21T20:31:28+01:00",
    "quelle": "https://www.vietnamairlines.com/go/en/help-desk/common-topics/Baggage/hand-baggage-regulations",
-   "art": "schnell",
+   "art": "voll",
    "werte": {
     "trolley": {
      "d": [
@@ -634,9 +634,9 @@
    }
   },
   "Vueling": {
-   "bestaetigt": "2026-12-21T19:25:10+01:00",
+   "bestaetigt": "2026-12-21T20:31:43+01:00",
    "quelle": "https://help.vueling.com/hc/es/articles/19798835176081-Equipaje-de-mano-Maletas-de-mano",
-   "art": "schnell",
+   "art": "voll",
    "werte": {
     "trolley": {
      "d": [
@@ -659,9 +659,9 @@
    }
   },
   "Wizz Air": {
-   "bestaetigt": "2026-12-21T19:25:12+01:00",
+   "bestaetigt": "2026-12-21T20:31:56+01:00",
    "quelle": "https://www.wizzair.com/en-gb/help-centre/booking-information-and-services/baggage/baggage-allowance/cabin-baggage",
-   "art": "schnell",
+   "art": "voll",
    "werte": {
     "trolley": {
      "d": [
