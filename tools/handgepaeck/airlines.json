@@ -1026,7 +1026,7 @@
      "laptop bag",
      "handbagage"
     ],
-    "selektor": null,
+    "selektor": "#cdk-accordion-child-2",
     "selektor_text": "The maximum carry-on bag size on EL AL flights is up to 56 cm (length), 45 cm (width), and 25 cm (depth), not exceeding a total dimension of 115 cm. These measu"
    },
    "modus": "chrome",
@@ -1052,7 +1052,7 @@
    "kandidaten": [],
    "hinweis": [],
    "im_tool": true,
-   "kalibriert": "2026-12-22T01:05:02+01:00"
+   "kalibriert": "2026-12-22T09:52:50+01:00"
   },
   {
    "name": "Emirates",
@@ -1596,7 +1596,7 @@
      "laptop bag",
      "handbagage"
     ],
-    "selektor": null,
+    "selektor": "#site > main > div:nth-of-type(2) > div > section",
     "selektor_text": "Cabin baggage Get to know our Cabin Baggage Allowance Find out more about what cabin baggage you can carry on your flight. Please read through to the end for a "
    },
    "modus": "chrome",
@@ -1622,7 +1622,7 @@
    "kandidaten": [],
    "hinweis": [],
    "im_tool": true,
-   "kalibriert": "2026-12-22T01:57:00+01:00"
+   "kalibriert": "2026-12-22T09:52:31+01:00"
   },
   {
    "name": "LATAM",
