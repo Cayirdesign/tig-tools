@@ -2,6 +2,8 @@
 
 Neueste oben. Vollstaendig: aenderungsprotokoll.jsonl (wird nie geloescht).
 
+- 2026-12-22 02:23 · Gepaeckangaben auf der Airline Seite geaendert · EL AL: Zahlen im Gepaeck Abschnitt der Airline Seite geaendert, Ergebnis der Pruefung: NICHT_LESBAR
+- 2026-12-22 02:23 · Status geaendert · EL AL: TEILWEISE -> NICHT_LESBAR (Seite geladen, aber keine Masse oder Gewichte gefunden)
 - 2026-12-22 01:57 · Status geaendert · KM Malta Airlines: BLOCKIERT -> OK
 - 2026-12-22 01:05 · Gepaeckangaben auf der Airline Seite geaendert · EL AL: Zahlen im Gepaeck Abschnitt der Airline Seite geaendert, Ergebnis der Pruefung: TEILWEISE
 - 2026-12-22 01:05 · Status geaendert · EL AL: NICHT_LESBAR -> TEILWEISE (Seite zeigt keinen abweichenden Wert, aber nicht alle unsere Werte: Trolley Masse)
