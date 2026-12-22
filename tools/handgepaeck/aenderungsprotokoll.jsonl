@@ -122,3 +122,4 @@
 {"zeit": "2026-12-21T21:23:53+01:00", "art": "status", "airline": "Vueling", "text": "OK -> BLOCKIERT (Bot Schutz oder HTTP 403)", "quelle": "https://help.vueling.com/hc/es/articles/19798835176081-Equipaje-de-mano-Maletas-de-mano"}
 {"zeit": "2026-12-22T01:05:30+01:00", "art": "status", "airline": "EL AL", "text": "NICHT_LESBAR -> TEILWEISE (Seite zeigt keinen abweichenden Wert, aber nicht alle unsere Werte: Trolley Masse)", "quelle": "https://www.elal.com/eng/baggage/hand-baggage"}
 {"zeit": "2026-12-22T01:05:30+01:00", "art": "werte_seite", "airline": "EL AL", "text": "Zahlen im Gepaeck Abschnitt der Airline Seite geaendert, Ergebnis der Pruefung: TEILWEISE", "quelle": "https://www.elal.com/eng/baggage/hand-baggage", "werte_neu": ["38x30x18"], "werte_alt": []}
+{"zeit": "2026-12-22T01:57:07+01:00", "art": "status", "airline": "KM Malta Airlines", "text": "BLOCKIERT -> OK", "quelle": "https://kmmaltairlines.com/en/baggage-information/cabin-baggage-allowance"}

@@ -1596,7 +1596,7 @@
      "laptop bag",
      "handbagage"
     ],
-    "selektor": null,
+    "selektor": "#site > main > div:nth-of-type(2) > div > section",
     "selektor_text": "Cabin baggage Get to know our Cabin Baggage Allowance Find out more about what cabin baggage you can carry on your flight. Please read through to the end for a "
    },
    "modus": "chrome",
@@ -1622,7 +1622,7 @@
    "kandidaten": [],
    "hinweis": [],
    "im_tool": true,
-   "kalibriert": "2026-12-21T17:23:33+01:00"
+   "kalibriert": "2026-12-22T01:57:00+01:00"
   },
   {
    "name": "LATAM",
