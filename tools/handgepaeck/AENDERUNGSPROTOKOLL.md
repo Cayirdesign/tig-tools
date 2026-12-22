@@ -2,6 +2,7 @@
 
 Neueste oben. Vollstaendig: aenderungsprotokoll.jsonl (wird nie geloescht).
 
+- 2026-12-22 08:55 · Status geaendert · Luxair: FEHLER -> OK
 - 2026-12-22 07:54 · Status geaendert · Ryanair: OK -> BLOCKIERT (Bot Schutz oder HTTP 403)
 - 2026-12-22 07:26 · Status geaendert · Luxair: OK -> FEHLER (APIRequestContext.get: Connection timeout
 Call log:
