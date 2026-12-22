@@ -1596,7 +1596,7 @@
      "laptop bag",
      "handbagage"
     ],
-    "selektor": "#site > main > div:nth-of-type(2) > div > section",
+    "selektor": null,
     "selektor_text": "Cabin baggage Get to know our Cabin Baggage Allowance Find out more about what cabin baggage you can carry on your flight. Please read through to the end for a "
    },
    "modus": "chrome",

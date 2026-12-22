@@ -125,3 +125,4 @@
 {"zeit": "2026-12-22T01:57:07+01:00", "art": "status", "airline": "KM Malta Airlines", "text": "BLOCKIERT -> OK", "quelle": "https://kmmaltairlines.com/en/baggage-information/cabin-baggage-allowance"}
 {"zeit": "2026-12-22T02:23:46+01:00", "art": "status", "airline": "EL AL", "text": "TEILWEISE -> NICHT_LESBAR (Seite geladen, aber keine Masse oder Gewichte gefunden)", "quelle": "https://www.elal.com/eng/baggage/hand-baggage"}
 {"zeit": "2026-12-22T02:23:46+01:00", "art": "werte_seite", "airline": "EL AL", "text": "Zahlen im Gepaeck Abschnitt der Airline Seite geaendert, Ergebnis der Pruefung: NICHT_LESBAR", "quelle": "https://www.elal.com/eng/baggage/hand-baggage", "werte_neu": [], "werte_alt": ["38x30x18"]}
+{"zeit": "2026-12-22T03:24:05+01:00", "art": "status", "airline": "KM Malta Airlines", "text": "OK -> BLOCKIERT (Bot Schutz oder HTTP 403)", "quelle": "https://kmmaltairlines.com/en/baggage-information/cabin-baggage-allowance"}
