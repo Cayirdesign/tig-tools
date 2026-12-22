@@ -2,6 +2,8 @@
 
 Neueste oben. Vollstaendig: aenderungsprotokoll.jsonl (wird nie geloescht).
 
+- 2026-12-22 03:50 · Status geaendert · EL AL: NICHT_LESBAR -> BLOCKIERT (Bot Schutz oder HTTP 247)
+- 2026-12-22 03:50 · Status geaendert · Vueling: BLOCKIERT -> OK
 - 2026-12-22 03:24 · Status geaendert · KM Malta Airlines: OK -> BLOCKIERT (Bot Schutz oder HTTP 403)
 - 2026-12-22 02:23 · Gepaeckangaben auf der Airline Seite geaendert · EL AL: Zahlen im Gepaeck Abschnitt der Airline Seite geaendert, Ergebnis der Pruefung: NICHT_LESBAR
 - 2026-12-22 02:23 · Status geaendert · EL AL: TEILWEISE -> NICHT_LESBAR (Seite geladen, aber keine Masse oder Gewichte gefunden)
