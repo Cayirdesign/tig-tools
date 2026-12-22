@@ -2,6 +2,10 @@
 
 Neueste oben. Vollstaendig: aenderungsprotokoll.jsonl (wird nie geloescht).
 
+- 2026-12-22 07:26 · Status geaendert · Luxair: OK -> FEHLER (APIRequestContext.get: Connection timeout
+Call log:
+  - → GET https://luxair.lu/sites/default/files/LG-LGIT-structure-fare_ENG.pdf
+  -     - user-agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7))
 - 2026-12-22 03:50 · Status geaendert · EL AL: NICHT_LESBAR -> BLOCKIERT (Bot Schutz oder HTTP 247)
 - 2026-12-22 03:50 · Status geaendert · Vueling: BLOCKIERT -> OK
 - 2026-12-22 03:24 · Status geaendert · KM Malta Airlines: OK -> BLOCKIERT (Bot Schutz oder HTTP 403)
