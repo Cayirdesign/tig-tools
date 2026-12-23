@@ -11,13 +11,13 @@
  "Condor": {
   "letzter_abruf": 1796853745.347372,
   "bot_stufe": -1,
-  "naechster_abruf": 1798017751.3178356,
+  "naechster_abruf": 1798019297.3711243,
   "hash": "c6c058beb8308572",
   "signatur": "OK#",
   "status": "OK",
   "zeit": "2026-12-09T23:02:17+01:00",
   "schnell": {
-   "letzter": "2026-12-23T04:22:37+01:00",
+   "letzter": "2026-12-23T04:48:22+01:00",
    "etag": null,
    "last_modified": null,
    "fingerabdruck": "a18d44f8cfca",
@@ -54,13 +54,13 @@
  "Air Dolomiti": {
   "letzter_abruf": 1796853762.962465,
   "bot_stufe": -1,
-  "naechster_abruf": 1798017751.3178356,
+  "naechster_abruf": 1798019297.3711243,
   "hash": "704fe1d0cf08ef18",
   "signatur": "OK#",
   "status": "OK",
   "zeit": "2026-12-09T23:02:37+01:00",
   "schnell": {
-   "letzter": "2026-12-23T04:22:31+01:00",
+   "letzter": "2026-12-23T04:48:17+01:00",
    "etag": null,
    "last_modified": null,
    "fingerabdruck": "9403148f62c2",
@@ -164,13 +164,13 @@
  "Bulgaria Air": {
   "letzter_abruf": 1796853797.864831,
   "bot_stufe": -1,
-  "naechster_abruf": 1798017751.3178356,
+  "naechster_abruf": 1798019297.3711243,
   "hash": "ab97a61a2e8f8804",
   "signatur": "OK#",
   "status": "OK",
   "zeit": "2026-12-09T23:02:58+01:00",
   "schnell": {
-   "letzter": "2026-12-23T04:22:35+01:00",
+   "letzter": "2026-12-23T04:48:20+01:00",
    "etag": null,
    "last_modified": null,
    "fingerabdruck": "25ba9a81fc71",
@@ -205,13 +205,13 @@
  "Croatia Airlines": {
   "letzter_abruf": 1796853842.2515562,
   "bot_stufe": -1,
-  "naechster_abruf": 1798017751.3178356,
+  "naechster_abruf": 1798019297.3711243,
   "hash": "07b38d8bba342162",
   "signatur": "OK#",
   "status": "OK",
   "zeit": "2026-12-09T23:03:57+01:00",
   "schnell": {
-   "letzter": "2026-12-23T04:22:40+01:00",
+   "letzter": "2026-12-23T04:48:25+01:00",
    "etag": null,
    "last_modified": null,
    "fingerabdruck": "f5ca79467cfd",
@@ -221,13 +221,13 @@
  "Delta Air Lines": {
   "letzter_abruf": 1796853866.471241,
   "bot_stufe": -1,
-  "naechster_abruf": 1798017751.3178356,
+  "naechster_abruf": 1798019297.3711243,
   "hash": "a82e484223672acc",
   "signatur": "OK#",
   "status": "OK",
   "zeit": "2026-12-09T23:04:07+01:00",
   "schnell": {
-   "letzter": "2026-12-23T04:22:42+01:00",
+   "letzter": "2026-12-23T04:48:27+01:00",
    "etag": "\"e7a2353c1a9b68ee847e9292fbccd1a0\"",
    "last_modified": "Tue, 15 Dec 2026 18:53:02 GMT",
    "fingerabdruck": "9cbf22016733",
@@ -286,15 +286,15 @@
  "Egyptair": {
   "letzter_abruf": 1797263619.9618187,
   "bot_stufe": -1,
-  "naechster_abruf": 1798017751.3178356,
+  "naechster_abruf": 1798019297.3711243,
   "hash": "aff34e6f8415c208",
   "signatur": "OK#",
   "status": "OK",
   "zeit": "2026-12-14T16:53:21+01:00",
   "schnell": {
-   "letzter": "2026-12-23T04:22:45+01:00",
+   "letzter": "2026-12-23T04:48:31+01:00",
    "etag": null,
-   "last_modified": "Wed, 23 Dec 2026 03:22:44 GMT",
+   "last_modified": "Wed, 23 Dec 2026 03:48:30 GMT",
    "fingerabdruck": "7775205eebda",
    "letztes_ergebnis": "ok",
    "grund": "HTTP 0, einfacher Abruf geblockt oder leere Seite"
@@ -335,13 +335,13 @@
  "Ethiopian Airlines": {
   "letzter_abruf": 1796861144.44865,
   "bot_stufe": -1,
-  "naechster_abruf": 1798017751.3178356,
+  "naechster_abruf": 1798019297.3711243,
   "hash": "c00fed89bdff10c7",
   "signatur": "OK#",
   "status": "OK",
   "zeit": "2026-12-10T01:05:19+01:00",
   "schnell": {
-   "letzter": "2026-12-23T04:22:48+01:00",
+   "letzter": "2026-12-23T04:48:33+01:00",
    "etag": null,
    "last_modified": null,
    "fingerabdruck": "2d776e53a799",
@@ -390,14 +390,14 @@
  "Finnair": {
   "letzter_abruf": 1796861188.770914,
   "bot_stufe": -1,
-  "naechster_abruf": 1798017751.3178356,
+  "naechster_abruf": 1798019297.3711243,
   "hash": "16357fa6be71f9df",
   "signatur": "OK#",
   "status": "OK",
   "zeit": "2026-12-10T01:06:03+01:00",
   "schnell": {
-   "letzter": "2026-12-23T04:22:51+01:00",
-   "etag": "W/\"d4c03-f2q7yH90DnpFvHIvFXzIc7BBcjY\"",
+   "letzter": "2026-12-23T04:48:35+01:00",
+   "etag": "W/\"d4db0-gQg7JAlj8bMe7Upl1LQFmP8mEIs\"",
    "last_modified": null,
    "fingerabdruck": "c6b33792c2f3",
    "letztes_ergebnis": "ok"
@@ -523,13 +523,13 @@
  "Oman Air": {
   "letzter_abruf": 1797974686.098769,
   "bot_stufe": -1,
-  "naechster_abruf": 1798017751.3178356,
+  "naechster_abruf": 1798019297.3711243,
   "hash": "f304bc11e8d18414",
   "signatur": "OK#",
   "status": "OK",
   "zeit": "2026-12-22T22:24:34+01:00",
   "schnell": {
-   "letzter": "2026-12-23T04:22:54+01:00",
+   "letzter": "2026-12-23T04:48:39+01:00",
    "etag": null,
    "last_modified": null,
    "grund": "HTTP 200, einfacher Abruf geblockt oder leere Seite",
@@ -551,13 +551,13 @@
  "Pegasus Airlines": {
   "letzter_abruf": 1797974669.5523417,
   "bot_stufe": -1,
-  "naechster_abruf": 1798017751.3178356,
+  "naechster_abruf": 1798019297.3711243,
   "hash": "ce7e56b23d8039bb",
   "signatur": "OK#",
   "status": "OK",
   "zeit": "2026-12-22T22:24:10+01:00",
   "schnell": {
-   "letzter": "2026-12-23T04:22:56+01:00",
+   "letzter": "2026-12-23T04:48:41+01:00",
    "etag": null,
    "last_modified": null,
    "fingerabdruck": "85ae5e808560",
@@ -592,13 +592,13 @@
  "Royal Air Maroc": {
   "letzter_abruf": 1796861283.958517,
   "bot_stufe": -1,
-  "naechster_abruf": 1798017751.3178356,
+  "naechster_abruf": 1798019297.3711243,
   "hash": "beb6e2f10639256f",
   "signatur": "OK#",
   "status": "OK",
   "zeit": "2026-12-10T01:07:57+01:00",
   "schnell": {
-   "letzter": "2026-12-23T04:22:59+01:00",
+   "letzter": "2026-12-23T04:48:44+01:00",
    "etag": null,
    "last_modified": null,
    "fingerabdruck": "0477e3c4017b",
@@ -606,13 +606,13 @@
   }
  },
  "Ryanair": {
-  "letzter_abruf": 1797992631.7646074,
+  "letzter_abruf": 1797997805.4412408,
   "bot_stufe": -1,
-  "naechster_abruf": 1797996231.7646089,
+  "naechster_abruf": 1798001405.4412432,
   "hash": "27318607ea165ff8",
   "signatur": "OK#",
   "status": "OK",
-  "zeit": "2026-12-23T03:23:47+01:00",
+  "zeit": "2026-12-23T04:50:00+01:00",
   "schnell": {
    "letzter": "2026-12-22T07:23:28+01:00",
    "etag": null,
@@ -667,14 +667,14 @@
  "Smartwings": {
   "letzter_abruf": 1797974700.1368012,
   "bot_stufe": -1,
-  "naechster_abruf": 1798017751.3178356,
+  "naechster_abruf": 1798019297.3711243,
   "signatur": "OK#",
   "status": "OK",
   "zeit": "2026-12-22T22:24:53+01:00",
   "schnell": {
-   "letzter": "2026-12-23T04:23:03+01:00",
+   "letzter": "2026-12-23T04:48:49+01:00",
    "etag": null,
-   "last_modified": "Wed, 23 Dec 2026 03:23:03 GMT",
+   "last_modified": "Wed, 23 Dec 2026 03:48:48 GMT",
    "fingerabdruck": "b1dcc883865c",
    "letztes_ergebnis": "ok",
    "grund": "HTTP 403, einfacher Abruf geblockt oder leere Seite"
@@ -693,13 +693,13 @@
  "South African Airways": {
   "letzter_abruf": 1797206417.9916306,
   "bot_stufe": -1,
-  "naechster_abruf": 1798017751.3178356,
+  "naechster_abruf": 1798019297.3711243,
   "hash": "6cc48b7787584372",
   "signatur": "OK#",
   "status": "OK",
   "zeit": "2026-12-14T01:00:09+01:00",
   "schnell": {
-   "letzter": "2026-12-23T04:23:08+01:00",
+   "letzter": "2026-12-23T04:48:53+01:00",
    "etag": null,
    "last_modified": null,
    "fingerabdruck": "90479f2cec43",
@@ -760,13 +760,13 @@
   ]
  },
  "TAP Air Portugal": {
-  "letzter_abruf": 1797992611.1802008,
+  "letzter_abruf": 1797997780.623616,
   "bot_stufe": -1,
-  "naechster_abruf": 1797996211.1802025,
+  "naechster_abruf": 1798001380.6236181,
   "hash": "5dce60b22aeaf631",
   "signatur": "OK#",
   "status": "OK",
-  "zeit": "2026-12-23T03:23:24+01:00",
+  "zeit": "2026-12-23T04:49:34+01:00",
   "schnell": {
    "letzter": "2026-12-22T22:23:20+01:00",
    "etag": null,
@@ -784,13 +784,13 @@
   ]
  },
  "Thai Airways": {
-  "letzter_abruf": 1797909900.0222485,
+  "letzter_abruf": 1797997768.5204759,
   "bot_stufe": 2,
-  "naechster_abruf": 1797996300.0222526,
+  "naechster_abruf": 1798084168.5204797,
   "hash": "ca84c35134e88ec0",
   "signatur": "BLOCKIERT#",
   "status": "BLOCKIERT",
-  "zeit": "2026-12-22T04:24:50+01:00",
+  "zeit": "2026-12-23T04:49:11+01:00",
   "schnell": {
    "letzter": "2026-12-21T04:22:56+01:00",
    "etag": null,
@@ -824,13 +824,13 @@
  "TUI fly": {
   "letzter_abruf": 1797380622.3358393,
   "bot_stufe": -1,
-  "naechster_abruf": 1798017751.3178356,
+  "naechster_abruf": 1798019297.3711243,
   "hash": "b08b2a12c7ad0af4",
   "signatur": "OK#",
   "status": "OK",
   "zeit": "2026-12-16T01:23:30+01:00",
   "schnell": {
-   "letzter": "2026-12-23T04:23:12+01:00",
+   "letzter": "2026-12-23T04:48:57+01:00",
    "etag": null,
    "last_modified": null,
    "fingerabdruck": "ab67023e90ad",
@@ -846,15 +846,15 @@
  "Tunisair": {
   "letzter_abruf": 1797625537.046585,
   "bot_stufe": -1,
-  "naechster_abruf": 1798017751.3178356,
+  "naechster_abruf": 1798019297.3711243,
   "hash": "0cee2b99101bb16b",
   "signatur": "OK#",
   "status": "OK",
   "zeit": "2026-12-18T21:25:27+01:00",
   "schnell": {
-   "letzter": "2026-12-23T04:23:16+01:00",
-   "etag": "W/\"1797984765-gzip\"",
-   "last_modified": "Wed, 23 Dec 2026 00:12:45 GMT",
+   "letzter": "2026-12-23T04:49:02+01:00",
+   "etag": "W/\"1797996196-gzip\"",
+   "last_modified": "Wed, 23 Dec 2026 03:23:16 GMT",
    "fingerabdruck": "03fa254afcb1",
    "letztes_ergebnis": "ok",
    "grund": "HTTP 0, einfacher Abruf geblockt oder leere Seite"
@@ -879,34 +879,34 @@
  "Vietnam Airlines": {
   "letzter_abruf": 1796853673.478533,
   "bot_stufe": -1,
-  "naechster_abruf": 1798017751.3178356,
+  "naechster_abruf": 1798019297.3711243,
   "hash": "48fa70b290f55495",
   "signatur": "OK#",
   "status": "OK",
   "zeit": "2026-12-09T23:00:56+01:00",
   "schnell": {
-   "letzter": "2026-12-23T04:23:20+01:00",
+   "letzter": "2026-12-23T04:49:04+01:00",
    "etag": null,
-   "last_modified": "Wed, 23 Dec 2026 02:46:25 GMT",
+   "last_modified": "Wed, 23 Dec 2026 03:49:04 GMT",
    "fingerabdruck": "a5fff39ae88c",
    "letztes_ergebnis": "ok"
   }
  },
  "Vueling": {
-  "letzter_abruf": 1797992623.1644638,
+  "letzter_abruf": 1797997792.849921,
   "bot_stufe": -1,
-  "naechster_abruf": 1797996223.1644652,
+  "naechster_abruf": 1798001392.8499231,
   "hash": "eccaa9941c0a2369",
   "signatur": "OK#",
   "status": "OK",
-  "zeit": "2026-12-23T03:23:37+01:00",
+  "zeit": "2026-12-23T04:49:46+01:00",
   "schnell": {
-   "letzter": "2026-12-22T04:23:15+01:00",
+   "letzter": "2026-12-23T04:49:06+01:00",
    "etag": null,
    "last_modified": null,
    "fingerabdruck": "658c1e4dae06",
    "letztes_ergebnis": "ok",
-   "gesperrt_bis": 1797996156.730625,
+   "gesperrt_bis": 1798084097.3711243,
    "grund": "HTTP 403, einfacher Abruf geblockt oder leere Seite"
   },
   "werte_fp": "658c1e4dae06",
@@ -919,13 +919,13 @@
  "Wizz Air": {
   "letzter_abruf": 1796853707.581501,
   "bot_stufe": -1,
-  "naechster_abruf": 1798017751.3178356,
+  "naechster_abruf": 1798019297.3711243,
   "hash": "d92abc34a4773c55",
   "signatur": "OK#",
   "status": "OK",
   "zeit": "2026-12-09T23:01:35+01:00",
   "schnell": {
-   "letzter": "2026-12-23T04:23:22+01:00",
+   "letzter": "2026-12-23T04:49:08+01:00",
    "etag": null,
    "last_modified": null,
    "fingerabdruck": "a49ddc7f469b",
@@ -982,7 +982,7 @@
    "Turkish Airlines",
    "easyJet"
   ],
-  "stand": "2026-12-23T04:23:34+01:00",
+  "stand": "2026-12-23T04:50:10+01:00",
   "erinnert": "2026-12-21"
  }
 }
