@@ -2,6 +2,7 @@
 
 Neueste oben. Vollstaendig: aenderungsprotokoll.jsonl (wird nie geloescht).
 
+- 2026-12-23 16:24 · Status geaendert · EL AL: BLOCKIERT -> NICHT_LESBAR (Seite geladen, aber keine Masse oder Gewichte gefunden)
 - 2026-12-23 15:23 · Status geaendert · Ryanair: BLOCKIERT -> OK
 - 2026-12-23 15:23 · Status geaendert · Vueling: BLOCKIERT -> OK
 - 2026-12-23 13:55 · Status geaendert · British Airways: OK -> BLOCKIERT (keine Antwort in 45 s (typisch fuer Akamai Bot Schutz): Page.goto: Timeout 45000ms exceeded.)
