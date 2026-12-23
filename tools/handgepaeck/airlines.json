@@ -1,6 +1,6 @@
 {
  "stand_unsere_angaben": "29.11.2026",
- "quelle_unsere_angaben": "/home/runner/work/tig-tools/tig-tools/tools/handgepaeck/widget/vorlage.html",
+ "quelle_unsere_angaben": "https://cayirdesign.de/uebergabe/tig-handgepaeck-701c3e1b/Checker_Vorschau.html",
  "user_agent_hinweis": "siehe handgepaeck_check.py UA",
  "airlines": [
   {
@@ -382,7 +382,7 @@
      "laptop bag",
      "handbagage"
     ],
-    "selektor": null,
+    "selektor": "#baggagecalculator-results",
     "selektor_text": "Results shown below - Back to the baggage calculator Back to the baggage calculator to Baggage allowance per passenger flying in Baggage allowance per passenger"
    },
    "modus": "chrome",
@@ -404,7 +404,7 @@
    "kandidaten": [],
    "hinweis": [],
    "im_tool": true,
-   "kalibriert": "2026-12-12T21:29:06+01:00"
+   "kalibriert": "2026-12-23T20:23:46+01:00"
   },
   {
    "name": "Brussels Airlines",
