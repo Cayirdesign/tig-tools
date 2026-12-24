@@ -152,3 +152,4 @@
 {"zeit": "2026-12-23T17:26:04+01:00", "art": "status", "airline": "EL AL", "text": "NICHT_LESBAR -> BLOCKIERT (Bot Schutz oder HTTP 492)", "quelle": "https://www.elal.com/eng/baggage/hand-baggage"}
 {"zeit": "2026-12-23T20:24:06+01:00", "art": "status", "airline": "British Airways", "text": "BLOCKIERT -> OK", "quelle": "https://www.britishairways.com/content/en/us/information/baggage-essentials"}
 {"zeit": "2026-12-23T23:53:46+01:00", "art": "status", "airline": "EL AL", "text": "BLOCKIERT -> NICHT_LESBAR (Seite geladen, aber keine Masse oder Gewichte gefunden)", "quelle": "https://www.elal.com/eng/usa"}
+{"zeit": "2026-12-24T01:00:43+01:00", "art": "status", "airline": "EL AL", "text": "NICHT_LESBAR -> BLOCKIERT (Bot Schutz oder HTTP 492)", "quelle": "https://www.elal.com/eng/baggage/hand-baggage"}
