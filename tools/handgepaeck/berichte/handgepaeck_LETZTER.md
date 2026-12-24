@@ -1,7 +1,8 @@
-# Handgepaeck Pruefung 24.12.2026 02:24
+# Handgepaeck Pruefung 24.12.2026 02:57
 
 Unsere Angaben: handgepaeck.json (angelegt aus https://cayirdesign.de/uebergabe/tig-handgepaeck-701c3e1b/Checker_Vorschau.html, Stand Seite 29.11.2026)
-Ergebnis: OK 2
+Ergebnis: BLOCKIERT 3
 
-- Oman Air: OK (Trolley Summe 115 cm Summe, Trolley Gewicht 7 kg)
-- Smartwings: OK (Trolley Masse 55x40x23 cm, Trolley Gewicht 8 kg)
+- Turkish Airlines: BLOCKIERT (keine Antwort in 45 s (typisch fuer Akamai Bot Schutz): Page.goto: Timeout 45000ms exceeded.)
+- Cathay Pacific: BLOCKIERT (keine Antwort in 45 s (typisch fuer Akamai Bot Schutz): Page.goto: Timeout 45000ms exceeded.)
+- United Airlines: BLOCKIERT (keine Antwort in 45 s (typisch fuer Akamai Bot Schutz): Page.goto: Timeout 45000ms exceeded.)
