@@ -154,3 +154,4 @@
 {"zeit": "2026-12-23T23:53:46+01:00", "art": "status", "airline": "EL AL", "text": "BLOCKIERT -> NICHT_LESBAR (Seite geladen, aber keine Masse oder Gewichte gefunden)", "quelle": "https://www.elal.com/eng/usa"}
 {"zeit": "2026-12-24T01:00:43+01:00", "art": "status", "airline": "EL AL", "text": "NICHT_LESBAR -> BLOCKIERT (Bot Schutz oder HTTP 492)", "quelle": "https://www.elal.com/eng/baggage/hand-baggage"}
 {"zeit": "2026-12-24T06:50:46+01:00", "art": "status", "airline": "Smartwings", "text": "OK -> BLOCKIERT (Bot Schutz oder HTTP 403)", "quelle": "https://www.smartwings.com/en/travel-fares-and-classes"}
+{"zeit": "2026-12-24T13:23:33+01:00", "art": "status", "airline": "Smartwings", "text": "BLOCKIERT -> OK", "quelle": "https://www.smartwings.com/en/travel-fares-and-classes"}
