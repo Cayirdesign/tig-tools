@@ -157,3 +157,4 @@
 {"zeit": "2026-12-24T13:23:33+01:00", "art": "status", "airline": "Smartwings", "text": "BLOCKIERT -> OK", "quelle": "https://www.smartwings.com/en/travel-fares-and-classes"}
 {"zeit": "2026-12-24T16:25:07+01:00", "art": "status", "airline": "Vueling", "text": "OK -> BLOCKIERT (Bot Schutz oder HTTP 403)", "quelle": "https://help.vueling.com/hc/es/articles/19798835176081-Equipaje-de-mano-Maletas-de-mano"}
 {"zeit": "2026-12-24T16:25:30+01:00", "art": "status", "airline": "Ryanair", "text": "OK -> BLOCKIERT (Bot Schutz oder HTTP 403)", "quelle": "https://help.ryanair.com/hc/en-gb/articles/12888036565521-Ryanair-s-Bag-Policy"}
+{"zeit": "2026-12-24T19:25:10+01:00", "art": "status", "airline": "EL AL", "text": "BLOCKIERT -> NICHT_LESBAR (Seite geladen, aber keine Masse oder Gewichte gefunden)", "quelle": "https://www.elal.com/eng/baggage/hand-baggage"}
