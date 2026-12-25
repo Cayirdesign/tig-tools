@@ -2,6 +2,8 @@
 
 Neueste oben. Vollstaendig: aenderungsprotokoll.jsonl (wird nie geloescht).
 
+- 2026-12-25 17:23 · Status geaendert · Ryanair: OK -> BLOCKIERT (Bot Schutz oder HTTP 403)
+- 2026-12-25 17:23 · Status geaendert · Vueling: BLOCKIERT -> OK
 - 2026-12-25 15:24 · Status geaendert · Ryanair: BLOCKIERT -> OK
 - 2026-12-25 10:25 · Status geaendert · Vueling: OK -> BLOCKIERT (Bot Schutz oder HTTP 403)
 - 2026-12-25 08:56 · Status geaendert · Ryanair: OK -> BLOCKIERT (Bot Schutz oder HTTP 403)
