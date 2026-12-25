@@ -1,6 +1,6 @@
 {
  "stand_unsere_angaben": "29.11.2026",
- "quelle_unsere_angaben": "https://cayirdesign.de/uebergabe/tig-handgepaeck-701c3e1b/Checker_Vorschau.html",
+ "quelle_unsere_angaben": "/home/runner/work/tig-tools/tig-tools/tools/handgepaeck/widget/vorlage.html",
  "user_agent_hinweis": "siehe handgepaeck_check.py UA",
  "airlines": [
   {
@@ -2277,7 +2277,7 @@
      "laptop bag",
      "handbagage"
     ],
-    "selektor": "#page-container > div > article",
+    "selektor": null,
     "selektor_text": "Ryanair’s Bag Policy All fares include one small personal bag (40 x 30 x 20 cm) that must fit under the seat. Additional options include Priority boarding with "
    },
    "modus": "chrome",
