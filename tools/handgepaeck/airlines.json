@@ -2277,7 +2277,7 @@
      "laptop bag",
      "handbagage"
     ],
-    "selektor": null,
+    "selektor": "#page-container > div > article",
     "selektor_text": "Ryanair’s Bag Policy All fares include one small personal bag (40 x 30 x 20 cm) that must fit under the seat. Additional options include Priority boarding with "
    },
    "modus": "chrome",
@@ -2303,7 +2303,7 @@
    "kandidaten": [],
    "hinweis": [],
    "im_tool": true,
-   "kalibriert": "2026-12-23T15:23:42+01:00"
+   "kalibriert": "2026-12-25T15:23:56+01:00"
   },
   {
    "name": "SAS",
