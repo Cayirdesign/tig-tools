@@ -1,4 +1,4 @@
-# Handgepaeck Pruefung 25.12.2026 21:42
+# Handgepaeck Pruefung 25.12.2026 23:11
 
 Unsere Angaben: handgepaeck.json (angelegt aus https://cayirdesign.de/uebergabe/tig-handgepaeck-701c3e1b/Checker_Vorschau.html, Stand Seite 29.11.2026)
 Ergebnis: OK 4, WEG 1
