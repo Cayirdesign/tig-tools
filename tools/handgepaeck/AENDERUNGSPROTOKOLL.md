@@ -2,6 +2,8 @@
 
 Neueste oben. Vollstaendig: aenderungsprotokoll.jsonl (wird nie geloescht).
 
+- 2026-12-26 07:24 · Status geaendert · Vueling: BLOCKIERT -> OK
+- 2026-12-26 07:24 · Status geaendert · Ethiopian Airlines: OK -> BLOCKIERT (keine Antwort in 45 s (typisch fuer Akamai Bot Schutz): Page.goto: Timeout 45000ms exceeded.)
 - 2026-12-26 06:24 · Gepaeckangaben auf der Airline Seite geaendert · EL AL: Zahlen im Gepaeck Abschnitt der Airline Seite geaendert, Ergebnis der Pruefung: NICHT_LESBAR
 - 2026-12-26 06:24 · Status geaendert · EL AL: TEILWEISE -> NICHT_LESBAR (Seite geladen, aber keine Masse oder Gewichte gefunden)
 - 2026-12-26 04:27 · Gepaeckangaben auf der Airline Seite geaendert · EL AL: Zahlen im Gepaeck Abschnitt der Airline Seite geaendert, Ergebnis der Pruefung: TEILWEISE

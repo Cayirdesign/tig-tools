@@ -1143,7 +1143,7 @@
      "laptop bag",
      "handbagage"
     ],
-    "selektor": "body > section:nth-of-type(3)",
+    "selektor": null,
     "selektor_text": "Carry on baggage\nFree baggage allowance\nSpecial baggage\nExtra baggage\nLost, delayed and damaged baggage\nRestricted baggage\nInterline Partners Baggage\nPlease not"
    },
    "modus": "chrome",
@@ -3091,7 +3091,7 @@
      "laptop bag",
      "handbagage"
     ],
-    "selektor": null,
+    "selektor": "#main-content > div:nth-of-type(2) > article",
     "selektor_text": "Equipaje de mano (Maletas de mano) Condiciones del equipaje que puedes llevar contigo en el avión dependiendo de tu tarifa: Tarifa Fly Light Tarifa Fly*, Fly Pr"
    },
    "modus": "chrome",
@@ -3118,7 +3118,7 @@
    "kandidaten": [],
    "hinweis": [],
    "im_tool": true,
-   "kalibriert": "2026-12-25T17:23:26+01:00"
+   "kalibriert": "2026-12-26T07:24:20+01:00"
   },
   {
    "name": "Wizz Air",
