@@ -1,6 +1,6 @@
 {
  "stand_unsere_angaben": "29.11.2026",
- "quelle_unsere_angaben": "https://cayirdesign.de/uebergabe/tig-handgepaeck-701c3e1b/Checker_Vorschau.html",
+ "quelle_unsere_angaben": "/home/runner/work/tig-tools/tig-tools/tools/handgepaeck/widget/vorlage.html",
  "user_agent_hinweis": "siehe handgepaeck_check.py UA",
  "airlines": [
   {
@@ -1026,7 +1026,7 @@
      "laptop bag",
      "handbagage"
     ],
-    "selektor": "#cdk-accordion-child-2",
+    "selektor": null,
     "selektor_text": "The maximum carry-on bag size on EL AL flights is up to 56 cm (length), 45 cm (width), and 25 cm (depth), not exceeding a total dimension of 115 cm. These measu"
    },
    "modus": "chrome",

@@ -177,3 +177,4 @@
 {"zeit": "2026-12-26T07:24:25+01:00", "art": "status", "airline": "Vueling", "text": "BLOCKIERT -> OK", "quelle": "https://help.vueling.com/hc/es/articles/19798835176081-Equipaje-de-mano-Maletas-de-mano"}
 {"zeit": "2026-12-26T07:51:41+01:00", "art": "status", "airline": "EL AL", "text": "NICHT_LESBAR -> TEILWEISE (Seite zeigt keinen abweichenden Wert, aber nicht alle unsere Werte: Trolley Masse)", "quelle": "https://www.elal.com/eng/baggage/hand-baggage"}
 {"zeit": "2026-12-26T07:51:41+01:00", "art": "werte_seite", "airline": "EL AL", "text": "Zahlen im Gepaeck Abschnitt der Airline Seite geaendert, Ergebnis der Pruefung: TEILWEISE", "quelle": "https://www.elal.com/eng/baggage/hand-baggage", "werte_neu": ["38x30x18"], "werte_alt": []}
+{"zeit": "2026-12-26T10:25:52+01:00", "art": "status", "airline": "EL AL", "text": "TEILWEISE -> BLOCKIERT (Bot Schutz oder HTTP 492)", "quelle": "https://www.elal.com/eng/baggage/hand-baggage"}
