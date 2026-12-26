@@ -1143,8 +1143,8 @@
      "laptop bag",
      "handbagage"
     ],
-    "selektor": null,
-    "selektor_text": "Carry on baggage\nFree baggage allowance\nSpecial baggage\nExtra baggage\nLost, delayed and damaged baggage\nRestricted baggage\nInterline Partners Baggage\nPlease not"
+    "selektor": "body > section:nth-of-type(3) > div > div:nth-of-type(1)",
+    "selektor_text": "Carry on baggage Free baggage allowance Special baggage Extra baggage Lost, delayed and damaged baggage Restricted Article Interline Partners Baggage Please not"
    },
    "modus": "chrome",
    "unsere_werte": {
@@ -1164,7 +1164,7 @@
    "kandidaten": [],
    "hinweis": [],
    "im_tool": true,
-   "kalibriert": "2026-12-05T14:03:24+01:00"
+   "kalibriert": "2026-12-26T14:24:06+01:00"
   },
   {
    "name": "Etihad Airways",
