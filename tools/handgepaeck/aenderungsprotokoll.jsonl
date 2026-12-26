@@ -179,3 +179,4 @@
 {"zeit": "2026-12-26T07:51:41+01:00", "art": "werte_seite", "airline": "EL AL", "text": "Zahlen im Gepaeck Abschnitt der Airline Seite geaendert, Ergebnis der Pruefung: TEILWEISE", "quelle": "https://www.elal.com/eng/baggage/hand-baggage", "werte_neu": ["38x30x18"], "werte_alt": []}
 {"zeit": "2026-12-26T10:25:52+01:00", "art": "status", "airline": "EL AL", "text": "TEILWEISE -> BLOCKIERT (Bot Schutz oder HTTP 492)", "quelle": "https://www.elal.com/eng/baggage/hand-baggage"}
 {"zeit": "2026-12-26T14:24:25+01:00", "art": "status", "airline": "Ethiopian Airlines", "text": "BLOCKIERT -> OK", "quelle": "https://www.ethiopianairlines.com/de/information/baggage-information/carry-on-baggage"}
+{"zeit": "2026-12-26T16:53:44+01:00", "art": "status", "airline": "EL AL", "text": "BLOCKIERT -> TEILWEISE (Seite zeigt keinen abweichenden Wert, aber nicht alle unsere Werte: Trolley Masse)", "quelle": "https://www.elal.com/eng/baggage/hand-baggage"}
