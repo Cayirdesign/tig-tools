@@ -1,6 +1,6 @@
 {
  "stand_unsere_angaben": "29.11.2026",
- "quelle_unsere_angaben": "/home/runner/work/tig-tools/tig-tools/tools/handgepaeck/widget/vorlage.html",
+ "quelle_unsere_angaben": "https://cayirdesign.de/uebergabe/tig-handgepaeck-701c3e1b/Checker_Vorschau.html",
  "user_agent_hinweis": "siehe handgepaeck_check.py UA",
  "airlines": [
   {
@@ -3091,7 +3091,7 @@
      "laptop bag",
      "handbagage"
     ],
-    "selektor": "#main-content > div:nth-of-type(2) > article",
+    "selektor": null,
     "selektor_text": "Equipaje de mano (Maletas de mano) Condiciones del equipaje que puedes llevar contigo en el avión dependiendo de tu tarifa: Tarifa Fly Light Tarifa Fly*, Fly Pr"
    },
    "modus": "chrome",
