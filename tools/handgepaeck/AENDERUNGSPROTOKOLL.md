@@ -2,6 +2,7 @@
 
 Neueste oben. Vollstaendig: aenderungsprotokoll.jsonl (wird nie geloescht).
 
+- 2026-12-27 11:14 · Status geaendert · Vueling: BLOCKIERT -> OK
 - 2026-12-27 04:52 · Status geaendert · Vueling: OK -> BLOCKIERT (Bot Schutz oder HTTP 403)
 - 2026-12-26 18:07 · Status geaendert · EL AL: TEILWEISE -> BLOCKIERT (Bot Schutz oder HTTP 247)
 - 2026-12-26 16:53 · Status geaendert · EL AL: BLOCKIERT -> TEILWEISE (Seite zeigt keinen abweichenden Wert, aber nicht alle unsere Werte: Trolley Masse)
