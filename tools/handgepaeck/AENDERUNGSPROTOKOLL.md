@@ -2,6 +2,7 @@
 
 Neueste oben. Vollstaendig: aenderungsprotokoll.jsonl (wird nie geloescht).
 
+- 2026-12-28 20:23 · Status geaendert · Discover Airlines: TEILWEISE -> BLOCKIERT (Bot Schutz oder HTTP 403)
 - 2026-12-28 19:24 · Status geaendert · Icelandair: BLOCKIERT -> OK
 - 2026-12-28 19:23 · Status geaendert · Lufthansa: BLOCKIERT -> OK
 - 2026-12-28 19:23 · Status geaendert · Discover Airlines: BLOCKIERT -> TEILWEISE (Seite zeigt keinen abweichenden Wert, aber nicht alle unsere Werte: Kleine Tasche Masse)
