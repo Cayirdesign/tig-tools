@@ -2,6 +2,9 @@
 
 Neueste oben. Vollstaendig: aenderungsprotokoll.jsonl (wird nie geloescht).
 
+- 2026-12-28 19:24 · Status geaendert · Icelandair: BLOCKIERT -> OK
+- 2026-12-28 19:23 · Status geaendert · Lufthansa: BLOCKIERT -> OK
+- 2026-12-28 19:23 · Status geaendert · Discover Airlines: BLOCKIERT -> TEILWEISE (Seite zeigt keinen abweichenden Wert, aber nicht alle unsere Werte: Kleine Tasche Masse)
 - 2026-12-28 17:24 · Status geaendert · Ryanair: OK -> BLOCKIERT (Bot Schutz oder HTTP 403)
 - 2026-12-28 16:48 · Alarm · Qantas: unsicher: letzte echte Bestaetigung 21.12.2026, aelter als 7 Tage (Status BLOCKIERT). Wird im Checker mit 'zuletzt bestaetigt am' angezeigt, nicht geraten. Bitte von Hand pruefen.
 - 2026-12-28 16:48 · Alarm · American Airlines: unsicher: letzte echte Bestaetigung 21.12.2026, aelter als 7 Tage (Status BLOCKIERT). Wird im Checker mit 'zuletzt bestaetigt am' angezeigt, nicht geraten. Bitte von Hand pruefen.
