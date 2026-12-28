@@ -2,6 +2,7 @@
 
 Neueste oben. Vollstaendig: aenderungsprotokoll.jsonl (wird nie geloescht).
 
+- 2026-12-28 17:24 · Status geaendert · Ryanair: OK -> BLOCKIERT (Bot Schutz oder HTTP 403)
 - 2026-12-28 16:48 · Alarm · Qantas: unsicher: letzte echte Bestaetigung 21.12.2026, aelter als 7 Tage (Status BLOCKIERT). Wird im Checker mit 'zuletzt bestaetigt am' angezeigt, nicht geraten. Bitte von Hand pruefen.
 - 2026-12-28 16:48 · Alarm · American Airlines: unsicher: letzte echte Bestaetigung 21.12.2026, aelter als 7 Tage (Status BLOCKIERT). Wird im Checker mit 'zuletzt bestaetigt am' angezeigt, nicht geraten. Bitte von Hand pruefen.
 - 2026-12-28 15:26 · Status geaendert · Vueling: OK -> BLOCKIERT (Bot Schutz oder HTTP 403)
