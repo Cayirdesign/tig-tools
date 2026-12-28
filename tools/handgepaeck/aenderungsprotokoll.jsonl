@@ -196,3 +196,5 @@
 {"zeit": "2026-12-28T19:23:41+01:00", "art": "status", "airline": "Lufthansa", "text": "BLOCKIERT -> OK", "quelle": "https://www.lufthansa.com/de/de/prepare-for-your-trip/travel-classes/economy-basic"}
 {"zeit": "2026-12-28T19:24:43+01:00", "art": "status", "airline": "Icelandair", "text": "BLOCKIERT -> OK", "quelle": "https://www.icelandair.com/support/pre-flight/vacation-packages-faqs/"}
 {"zeit": "2026-12-28T20:23:50+01:00", "art": "status", "airline": "Discover Airlines", "text": "TEILWEISE -> BLOCKIERT (Bot Schutz oder HTTP 403)", "quelle": "https://www.discover-airlines.com/de/de/book/baggage/carry-on-baggage"}
+{"zeit": "2026-12-28T20:48:22+01:00", "art": "status", "airline": "Lufthansa", "text": "OK -> BLOCKIERT (Bot Schutz oder HTTP 403)", "quelle": "https://www.lufthansa.com/de/de/prepare-for-your-trip/travel-classes/economy-basic"}
+{"zeit": "2026-12-28T20:48:44+01:00", "art": "status", "airline": "Icelandair", "text": "OK -> BLOCKIERT (Bot Schutz oder HTTP 403)", "quelle": "https://www.icelandair.com/support/pre-flight/vacation-packages-faqs/"}
