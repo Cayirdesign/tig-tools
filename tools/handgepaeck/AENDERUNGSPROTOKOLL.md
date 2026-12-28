@@ -2,6 +2,7 @@
 
 Neueste oben. Vollstaendig: aenderungsprotokoll.jsonl (wird nie geloescht).
 
+- 2026-12-28 23:53 · Status geaendert · Ryanair: BLOCKIERT -> OK
 - 2026-12-28 22:23 · Status geaendert · Vueling: BLOCKIERT -> OK
 - 2026-12-28 22:23 · Status geaendert · EL AL: BLOCKIERT -> NICHT_LESBAR (Seite geladen, aber keine Masse oder Gewichte gefunden)
 - 2026-12-28 20:48 · Status geaendert · Icelandair: OK -> BLOCKIERT (Bot Schutz oder HTTP 403)
