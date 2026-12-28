@@ -1947,8 +1947,8 @@
      "laptop bag",
      "handbagage"
     ],
-    "selektor": null,
-    "selektor_text": "  Small underseat cabin bag (30x40x20cm)*\n Overhead cabin bag (55×23×40cm)*\n 1 checked bag (23 kg)\n Seat reservation\n Fast Track (selected airports) \n Priority "
+    "selektor": "body > main > div > div > div > div > div > ul",
+    "selektor_text": "Small underseat cabin bag (30x40x20cm)* Overhead cabin bag (55×23×40cm)* 1 checked bag (23 kg) Seat reservation Fast Track (selected airports) Priority Boarding"
    },
    "modus": "chrome",
    "unsere_werte": {
@@ -1974,7 +1974,7 @@
    "kandidaten": [],
    "hinweis": [],
    "im_tool": true,
-   "kalibriert": "2026-12-05T14:08:09+01:00"
+   "kalibriert": "2026-12-28T16:49:40+01:00"
   },
   {
    "name": "Oman Air",
