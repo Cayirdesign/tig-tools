@@ -2,6 +2,9 @@
 
 Neueste oben. Vollstaendig: aenderungsprotokoll.jsonl (wird nie geloescht).
 
+- 2026-12-28 12:48 · Gepaeckangaben auf der Airline Seite geaendert · EL AL: Zahlen im Gepaeck Abschnitt der Airline Seite geaendert, Ergebnis der Pruefung: NICHT_LESBAR
+- 2026-12-28 12:48 · Status geaendert · EL AL: BLOCKIERT -> NICHT_LESBAR (Seite geladen, aber keine Masse oder Gewichte gefunden)
+- 2026-12-28 12:47 · Status geaendert · Ryanair: BLOCKIERT -> OK
 - 2026-12-28 03:23 · Alarm · Thai Airways: unsicher: letzte echte Bestaetigung 21.12.2026, aelter als 7 Tage (Status BLOCKIERT). Wird im Checker mit 'zuletzt bestaetigt am' angezeigt, nicht geraten. Bitte von Hand pruefen.
 - 2026-12-27 11:14 · Status geaendert · Vueling: BLOCKIERT -> OK
 - 2026-12-27 04:52 · Status geaendert · Vueling: OK -> BLOCKIERT (Bot Schutz oder HTTP 403)
