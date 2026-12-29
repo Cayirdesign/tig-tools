@@ -1,8 +1,9 @@
-# Handgepaeck Pruefung 29.12.2026 04:54
+# Handgepaeck Pruefung 29.12.2026 05:26
 
 Unsere Angaben: handgepaeck.json (angelegt aus https://cayirdesign.de/uebergabe/tig-handgepaeck-701c3e1b/Checker_Vorschau.html, Stand Seite 29.11.2026)
-Ergebnis: OK 3
+Ergebnis: BLOCKIERT 4
 
-- Pegasus Airlines: OK (Trolley Masse 55x40x20 cm, Trolley Gewicht 8 kg)
-- Luxair: OK (Trolley Masse 55x40x23 cm, Trolley Gewicht 8 kg, Kleine Tasche Masse 40x30x20 cm)
-- Malaysia Airlines: OK (Trolley Masse 56x36x23 cm, Trolley Gewicht 7 kg)
+- Turkish Airlines: BLOCKIERT (keine Antwort in 45 s (typisch fuer Akamai Bot Schutz): Page.goto: Timeout 45000ms exceeded.)
+- Cathay Pacific: BLOCKIERT (keine Antwort in 45 s (typisch fuer Akamai Bot Schutz): Page.goto: Timeout 45000ms exceeded.)
+- United Airlines: BLOCKIERT (keine Antwort in 45 s (typisch fuer Akamai Bot Schutz): Page.goto: Timeout 45000ms exceeded.)
+- LOT Polish Airlines: BLOCKIERT (Bot Schutz oder HTTP 200)
