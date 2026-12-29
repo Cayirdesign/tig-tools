@@ -2,6 +2,8 @@
 
 Neueste oben. Vollstaendig: aenderungsprotokoll.jsonl (wird nie geloescht).
 
+- 2026-12-29 23:24 · Status geaendert · EL AL: TEILWEISE -> BLOCKIERT (Bot Schutz oder HTTP 247)
+- 2026-12-29 23:24 · Status geaendert · Icelandair: BLOCKIERT -> OK
 - 2026-12-29 21:24 · Gepaeckangaben auf der Airline Seite geaendert · EL AL: Zahlen im Gepaeck Abschnitt der Airline Seite geaendert, Ergebnis der Pruefung: TEILWEISE
 - 2026-12-29 21:24 · Status geaendert · EL AL: BLOCKIERT -> TEILWEISE (Seite zeigt keinen abweichenden Wert, aber nicht alle unsere Werte: Trolley Masse)
 - 2026-12-29 19:24 · Status geaendert · TAP Air Portugal: OK -> BLOCKIERT (keine Antwort in 45 s (typisch fuer Akamai Bot Schutz): Page.goto: Timeout 45000ms exceeded.)
