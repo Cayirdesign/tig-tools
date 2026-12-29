@@ -1,13 +1,13 @@
-# Handgepaeck Pruefung 29.12.2026 03:14
+# Handgepaeck Pruefung 29.12.2026 03:46
 
 Unsere Angaben: handgepaeck.json (angelegt aus https://cayirdesign.de/uebergabe/tig-handgepaeck-701c3e1b/Checker_Vorschau.html, Stand Seite 29.11.2026)
-Ergebnis: BLOCKIERT 4, OK 3, WEG 1
+Ergebnis: BLOCKIERT 5, OK 3
 
-- Discover Airlines: BLOCKIERT (Bot Schutz oder HTTP 403)
-- Lufthansa: BLOCKIERT (Bot Schutz oder HTTP 403)
-- Icelandair: BLOCKIERT (Bot Schutz oder HTTP 403)
-- Ryanair: OK (Trolley Masse 55x40x20 cm, Trolley Gewicht 10 kg, Kleine Tasche Masse 40x30x20 cm)
-- EL AL: BLOCKIERT (Bot Schutz oder HTTP 247)
-- Vueling: OK (Trolley Masse 55x40x20 cm, Kleine Tasche Masse 40x30x20 cm)
-- Smartwings: OK (Trolley Masse 55x40x23 cm, Trolley Gewicht 8 kg)
-- Royal Jordanian: Gepaeck Seite weg (https://rj.com/en/info-and-tips/baggage-information/carry-on-pieces). Ersatz Kandidaten: https://www.rj.com/en/info-and-tips/baggage-information/carry-on-pieces. Bitte pruefen, nicht automatisch uebernommen.
+- KLM: BLOCKIERT (keine Antwort in 45 s (typisch fuer Akamai Bot Schutz): Page.goto: Timeout 45000ms exceeded.)
+- Air France: BLOCKIERT (keine Antwort in 45 s (typisch fuer Akamai Bot Schutz): Page.goto: Timeout 45000ms exceeded.)
+- Emirates: BLOCKIERT (keine Antwort in 45 s (typisch fuer Akamai Bot Schutz): Page.goto: Timeout 45000ms exceeded.)
+- Etihad Airways: BLOCKIERT (keine Antwort in 45 s (typisch fuer Akamai Bot Schutz): Page.goto: Timeout 45000ms exceeded.)
+- Qantas: BLOCKIERT (keine Antwort in 45 s (typisch fuer Akamai Bot Schutz): Page.goto: Timeout 45000ms exceeded.)
+- Pegasus Airlines: OK (Trolley Masse 55x40x20 cm, Trolley Gewicht 8 kg)
+- Luxair: OK (Trolley Masse 55x40x23 cm, Trolley Gewicht 8 kg, Kleine Tasche Masse 40x30x20 cm)
+- Malaysia Airlines: OK (Trolley Masse 56x36x23 cm, Trolley Gewicht 7 kg)
