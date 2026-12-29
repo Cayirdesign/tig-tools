@@ -209,3 +209,4 @@
 {"zeit": "2026-12-29T13:53:29+01:00", "art": "werte_seite", "airline": "EL AL", "text": "Zahlen im Gepaeck Abschnitt der Airline Seite geaendert, Ergebnis der Pruefung: NICHT_LESBAR", "quelle": "https://www.elal.com/eng/pagenotfound?requestUrl=https:%2F%2Fwww.elal.com%2Feng%2Fpagenotfound", "werte_neu": [], "werte_alt": ["38x30x18"]}
 {"zeit": "2026-12-29T14:23:48+01:00", "art": "status", "airline": "Austrian Airlines", "text": "BLOCKIERT -> OK", "quelle": "https://www.austrian.com/at/de/plan/tariffs/economy-basic"}
 {"zeit": "2026-12-29T14:55:19+01:00", "art": "status", "airline": "EL AL", "text": "NICHT_LESBAR -> BLOCKIERT (Bot Schutz oder HTTP 247)", "quelle": "https://www.elal.com/eng/baggage/hand-baggage"}
+{"zeit": "2026-12-29T15:24:50+01:00", "art": "status", "airline": "Icelandair", "text": "BLOCKIERT -> OK", "quelle": "https://www.icelandair.com/support/pre-flight/vacation-packages-faqs/"}
