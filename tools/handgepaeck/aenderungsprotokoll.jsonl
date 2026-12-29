@@ -212,3 +212,4 @@
 {"zeit": "2026-12-29T15:24:50+01:00", "art": "status", "airline": "Icelandair", "text": "BLOCKIERT -> OK", "quelle": "https://www.icelandair.com/support/pre-flight/vacation-packages-faqs/"}
 {"zeit": "2026-12-29T15:48:50+01:00", "art": "status", "airline": "Austrian Airlines", "text": "OK -> BLOCKIERT (Bot Schutz oder HTTP 403)", "quelle": "https://www.austrian.com/at/de/plan/tariffs/economy-basic"}
 {"zeit": "2026-12-29T16:47:51+01:00", "art": "status", "airline": "Icelandair", "text": "OK -> BLOCKIERT (Bot Schutz oder HTTP 403)", "quelle": "https://www.icelandair.com/support/pre-flight/vacation-packages-faqs/"}
+{"zeit": "2026-12-29T19:24:09+01:00", "art": "status", "airline": "TAP Air Portugal", "text": "OK -> BLOCKIERT (keine Antwort in 45 s (typisch fuer Akamai Bot Schutz): Page.goto: Timeout 45000ms exceeded.)", "quelle": "https://www.flytap.com/en-us/information/baggage/hand-baggage"}
