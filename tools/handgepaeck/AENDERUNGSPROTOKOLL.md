@@ -2,6 +2,11 @@
 
 Neueste oben. Vollstaendig: aenderungsprotokoll.jsonl (wird nie geloescht).
 
+- 2026-12-30 11:23 · Alarm · Malaysia Airlines: wieder bestaetigt, Alarm aufgehoben
+- 2026-12-30 11:23 · Alarm · TAP Air Portugal: unsicher: letzte echte Bestaetigung 23.12.2026, aelter als 7 Tage (Status OK). Wird im Checker mit 'zuletzt bestaetigt am' angezeigt, nicht geraten. Bitte von Hand pruefen.
+- 2026-12-30 11:23 · Alarm · Pegasus Airlines: unsicher: letzte echte Bestaetigung 23.12.2026, aelter als 7 Tage (Status OK). Wird im Checker mit 'zuletzt bestaetigt am' angezeigt, nicht geraten. Bitte von Hand pruefen.
+- 2026-12-30 11:23 · Alarm · TAP Air Portugal: wieder bestaetigt, Alarm aufgehoben
+- 2026-12-30 11:23 · Alarm · Pegasus Airlines: wieder bestaetigt, Alarm aufgehoben
 - 2026-12-30 10:49 · Alarm · TAP Air Portugal: unsicher: letzte echte Bestaetigung 23.12.2026, aelter als 7 Tage (Status OK). Wird im Checker mit 'zuletzt bestaetigt am' angezeigt, nicht geraten. Bitte von Hand pruefen.
 - 2026-12-30 10:49 · Alarm · Pegasus Airlines: unsicher: letzte echte Bestaetigung 23.12.2026, aelter als 7 Tage (Status OK). Wird im Checker mit 'zuletzt bestaetigt am' angezeigt, nicht geraten. Bitte von Hand pruefen.
 - 2026-12-30 10:48 · Alarm · TAP Air Portugal: wieder bestaetigt, Alarm aufgehoben
