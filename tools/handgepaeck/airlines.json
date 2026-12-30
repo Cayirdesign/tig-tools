@@ -1947,7 +1947,7 @@
      "laptop bag",
      "handbagage"
     ],
-    "selektor": "body > main > div > div > div > div > div > ul",
+    "selektor": null,
     "selektor_text": "Small underseat cabin bag (30x40x20cm)* Overhead cabin bag (55×23×40cm)* 1 checked bag (23 kg) Seat reservation Fast Track (selected airports) Priority Boarding"
    },
    "modus": "chrome",
