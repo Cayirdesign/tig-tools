@@ -295,3 +295,4 @@
 {"zeit": "2026-12-30T13:23:13+01:00", "art": "alarm", "airline": "SunExpress", "text": "wieder bestaetigt, Alarm aufgehoben"}
 {"zeit": "2026-12-30T13:23:13+01:00", "art": "alarm", "airline": "TAP Air Portugal", "text": "wieder bestaetigt, Alarm aufgehoben"}
 {"zeit": "2026-12-30T13:23:13+01:00", "art": "alarm", "airline": "Vueling", "text": "wieder bestaetigt, Alarm aufgehoben"}
+{"zeit": "2026-12-30T14:23:45+01:00", "art": "status", "airline": "Vueling", "text": "BLOCKIERT -> OK", "quelle": "https://help.vueling.com/hc/es/articles/19798835176081-Equipaje-de-mano-Maletas-de-mano"}
