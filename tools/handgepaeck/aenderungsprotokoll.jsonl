@@ -280,3 +280,18 @@
 {"zeit": "2026-12-30T12:24:46+01:00", "art": "alarm", "airline": "Pegasus Airlines", "text": "unsicher: letzte echte Bestaetigung 23.12.2026, aelter als 7 Tage (Status OK). Wird im Checker mit 'zuletzt bestaetigt am' angezeigt, nicht geraten. Bitte von Hand pruefen."}
 {"zeit": "2026-12-30T12:24:46+01:00", "art": "alarm", "airline": "TAP Air Portugal", "text": "unsicher: letzte echte Bestaetigung 23.12.2026, aelter als 7 Tage (Status OK). Wird im Checker mit 'zuletzt bestaetigt am' angezeigt, nicht geraten. Bitte von Hand pruefen."}
 {"zeit": "2026-12-30T12:24:46+01:00", "art": "alarm", "airline": "Malaysia Airlines", "text": "wieder bestaetigt, Alarm aufgehoben"}
+{"zeit": "2026-12-30T13:23:13+01:00", "art": "alarm", "airline": "Austrian Airlines", "text": "wieder bestaetigt, Alarm aufgehoben"}
+{"zeit": "2026-12-30T13:23:13+01:00", "art": "alarm", "airline": "Corendon Airlines", "text": "wieder bestaetigt, Alarm aufgehoben"}
+{"zeit": "2026-12-30T13:23:13+01:00", "art": "alarm", "airline": "Edelweiss", "text": "wieder bestaetigt, Alarm aufgehoben"}
+{"zeit": "2026-12-30T13:23:13+01:00", "art": "alarm", "airline": "Eurowings", "text": "wieder bestaetigt, Alarm aufgehoben"}
+{"zeit": "2026-12-30T13:23:13+01:00", "art": "alarm", "airline": "Icelandair", "text": "wieder bestaetigt, Alarm aufgehoben"}
+{"zeit": "2026-12-30T13:23:13+01:00", "art": "alarm", "airline": "KM Malta Airlines", "text": "wieder bestaetigt, Alarm aufgehoben"}
+{"zeit": "2026-12-30T13:23:13+01:00", "art": "alarm", "airline": "Lufthansa", "text": "wieder bestaetigt, Alarm aufgehoben"}
+{"zeit": "2026-12-30T13:23:13+01:00", "art": "alarm", "airline": "Luxair", "text": "wieder bestaetigt, Alarm aufgehoben"}
+{"zeit": "2026-12-30T13:23:13+01:00", "art": "alarm", "airline": "Oman Air", "text": "wieder bestaetigt, Alarm aufgehoben"}
+{"zeit": "2026-12-30T13:23:13+01:00", "art": "alarm", "airline": "Pegasus Airlines", "text": "wieder bestaetigt, Alarm aufgehoben"}
+{"zeit": "2026-12-30T13:23:13+01:00", "art": "alarm", "airline": "Ryanair", "text": "wieder bestaetigt, Alarm aufgehoben"}
+{"zeit": "2026-12-30T13:23:13+01:00", "art": "alarm", "airline": "SAS", "text": "wieder bestaetigt, Alarm aufgehoben"}
+{"zeit": "2026-12-30T13:23:13+01:00", "art": "alarm", "airline": "SunExpress", "text": "wieder bestaetigt, Alarm aufgehoben"}
+{"zeit": "2026-12-30T13:23:13+01:00", "art": "alarm", "airline": "TAP Air Portugal", "text": "wieder bestaetigt, Alarm aufgehoben"}
+{"zeit": "2026-12-30T13:23:13+01:00", "art": "alarm", "airline": "Vueling", "text": "wieder bestaetigt, Alarm aufgehoben"}
