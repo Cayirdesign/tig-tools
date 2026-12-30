@@ -218,3 +218,4 @@
 {"zeit": "2026-12-29T23:24:00+01:00", "art": "status", "airline": "Icelandair", "text": "BLOCKIERT -> OK", "quelle": "https://www.icelandair.com/support/pre-flight/vacation-packages-faqs/"}
 {"zeit": "2026-12-29T23:24:50+01:00", "art": "status", "airline": "EL AL", "text": "TEILWEISE -> BLOCKIERT (Bot Schutz oder HTTP 247)", "quelle": "https://www.elal.com/eng/baggage/hand-baggage"}
 {"zeit": "2026-12-30T00:37:42+01:00", "art": "status", "airline": "Icelandair", "text": "OK -> BLOCKIERT (Bot Schutz oder HTTP 403)", "quelle": "https://www.icelandair.com/support/pre-flight/vacation-packages-faqs/"}
+{"zeit": "2026-12-30T01:53:37+01:00", "art": "status", "airline": "TAP Air Portugal", "text": "BLOCKIERT -> OK", "quelle": "https://www.flytap.com/en-us/information/baggage/hand-baggage"}
