@@ -252,3 +252,10 @@
 {"zeit": "2026-12-30T10:24:44+01:00", "art": "alarm", "airline": "Luxair", "text": "wieder bestaetigt, Alarm aufgehoben"}
 {"zeit": "2026-12-30T10:24:44+01:00", "art": "alarm", "airline": "Oman Air", "text": "wieder bestaetigt, Alarm aufgehoben"}
 {"zeit": "2026-12-30T10:24:44+01:00", "art": "alarm", "airline": "Ryanair", "text": "wieder bestaetigt, Alarm aufgehoben"}
+{"zeit": "2026-12-30T10:48:46+01:00", "art": "alarm", "airline": "Luxair", "text": "unsicher: letzte echte Bestaetigung 23.12.2026, aelter als 7 Tage (Status OK). Wird im Checker mit 'zuletzt bestaetigt am' angezeigt, nicht geraten. Bitte von Hand pruefen."}
+{"zeit": "2026-12-30T10:48:46+01:00", "art": "alarm", "airline": "Oman Air", "text": "unsicher: letzte echte Bestaetigung 23.12.2026, aelter als 7 Tage (Status OK). Wird im Checker mit 'zuletzt bestaetigt am' angezeigt, nicht geraten. Bitte von Hand pruefen."}
+{"zeit": "2026-12-30T10:48:46+01:00", "art": "alarm", "airline": "Ryanair", "text": "unsicher: letzte echte Bestaetigung 23.12.2026, aelter als 7 Tage (Status OK). Wird im Checker mit 'zuletzt bestaetigt am' angezeigt, nicht geraten. Bitte von Hand pruefen."}
+{"zeit": "2026-12-30T10:48:46+01:00", "art": "alarm", "airline": "Pegasus Airlines", "text": "wieder bestaetigt, Alarm aufgehoben"}
+{"zeit": "2026-12-30T10:48:46+01:00", "art": "alarm", "airline": "TAP Air Portugal", "text": "wieder bestaetigt, Alarm aufgehoben"}
+{"zeit": "2026-12-30T10:49:15+01:00", "art": "alarm", "airline": "Pegasus Airlines", "text": "unsicher: letzte echte Bestaetigung 23.12.2026, aelter als 7 Tage (Status OK). Wird im Checker mit 'zuletzt bestaetigt am' angezeigt, nicht geraten. Bitte von Hand pruefen."}
+{"zeit": "2026-12-30T10:49:15+01:00", "art": "alarm", "airline": "TAP Air Portugal", "text": "unsicher: letzte echte Bestaetigung 23.12.2026, aelter als 7 Tage (Status OK). Wird im Checker mit 'zuletzt bestaetigt am' angezeigt, nicht geraten. Bitte von Hand pruefen."}
