@@ -2,6 +2,15 @@
 
 Neueste oben. Vollstaendig: aenderungsprotokoll.jsonl (wird nie geloescht).
 
+- 2026-12-30 10:24 · Alarm · Ryanair: wieder bestaetigt, Alarm aufgehoben
+- 2026-12-30 10:24 · Alarm · Oman Air: wieder bestaetigt, Alarm aufgehoben
+- 2026-12-30 10:24 · Alarm · Luxair: wieder bestaetigt, Alarm aufgehoben
+- 2026-12-30 10:24 · Alarm · TAP Air Portugal: unsicher: letzte echte Bestaetigung 23.12.2026, aelter als 7 Tage (Status OK). Wird im Checker mit 'zuletzt bestaetigt am' angezeigt, nicht geraten. Bitte von Hand pruefen.
+- 2026-12-30 10:24 · Alarm · Pegasus Airlines: unsicher: letzte echte Bestaetigung 23.12.2026, aelter als 7 Tage (Status OK). Wird im Checker mit 'zuletzt bestaetigt am' angezeigt, nicht geraten. Bitte von Hand pruefen.
+- 2026-12-30 10:23 · Status geaendert · Ryanair: BLOCKIERT -> OK
+- 2026-12-30 10:23 · Alarm · TAP Air Portugal: wieder bestaetigt, Alarm aufgehoben
+- 2026-12-30 10:23 · Alarm · Pegasus Airlines: wieder bestaetigt, Alarm aufgehoben
+- 2026-12-30 10:23 · Alarm · Malaysia Airlines: unsicher: letzte echte Bestaetigung 23.12.2026, aelter als 7 Tage (Status OK). Wird im Checker mit 'zuletzt bestaetigt am' angezeigt, nicht geraten. Bitte von Hand pruefen.
 - 2026-12-30 09:54 · Alarm · Malaysia Airlines: wieder bestaetigt, Alarm aufgehoben
 - 2026-12-30 09:54 · Alarm · TAP Air Portugal: unsicher: letzte echte Bestaetigung 23.12.2026, aelter als 7 Tage (Status OK). Wird im Checker mit 'zuletzt bestaetigt am' angezeigt, nicht geraten. Bitte von Hand pruefen.
 - 2026-12-30 09:54 · Alarm · Pegasus Airlines: unsicher: letzte echte Bestaetigung 23.12.2026, aelter als 7 Tage (Status OK). Wird im Checker mit 'zuletzt bestaetigt am' angezeigt, nicht geraten. Bitte von Hand pruefen.
