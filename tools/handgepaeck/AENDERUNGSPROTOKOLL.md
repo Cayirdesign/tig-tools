@@ -2,6 +2,12 @@
 
 Neueste oben. Vollstaendig: aenderungsprotokoll.jsonl (wird nie geloescht).
 
+- 2026-12-30 08:54 · Alarm · Oman Air: wieder bestaetigt, Alarm aufgehoben
+- 2026-12-30 08:53 · Alarm · SAS: unsicher: letzte echte Bestaetigung 23.12.2026, aelter als 7 Tage (Status BLOCKIERT). Wird im Checker mit 'zuletzt bestaetigt am' angezeigt, nicht geraten. Bitte von Hand pruefen.
+- 2026-12-30 08:53 · Alarm · Oman Air: unsicher: letzte echte Bestaetigung 23.12.2026, aelter als 7 Tage (Status OK). Wird im Checker mit 'zuletzt bestaetigt am' angezeigt, nicht geraten. Bitte von Hand pruefen.
+- 2026-12-30 08:53 · Alarm · Malaysia Airlines: unsicher: letzte echte Bestaetigung 23.12.2026, aelter als 7 Tage (Status OK). Wird im Checker mit 'zuletzt bestaetigt am' angezeigt, nicht geraten. Bitte von Hand pruefen.
+- 2026-12-30 08:53 · Alarm · Lufthansa: unsicher: letzte echte Bestaetigung 23.12.2026, aelter als 7 Tage (Status BLOCKIERT). Wird im Checker mit 'zuletzt bestaetigt am' angezeigt, nicht geraten. Bitte von Hand pruefen.
+- 2026-12-30 08:53 · Alarm · Austrian Airlines: unsicher: letzte echte Bestaetigung 23.12.2026, aelter als 7 Tage (Status BLOCKIERT). Wird im Checker mit 'zuletzt bestaetigt am' angezeigt, nicht geraten. Bitte von Hand pruefen.
 - 2026-12-30 08:24 · Status geaendert · EL AL: NICHT_LESBAR -> BLOCKIERT (Bot Schutz oder HTTP 492)
 - 2026-12-30 07:55 · Status geaendert · Vueling: OK -> BLOCKIERT (Bot Schutz oder HTTP 403)
 - 2026-12-30 05:57 · Gepaeckangaben auf der Airline Seite geaendert · EL AL: Zahlen im Gepaeck Abschnitt der Airline Seite geaendert, Ergebnis der Pruefung: NICHT_LESBAR
