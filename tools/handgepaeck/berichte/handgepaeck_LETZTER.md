@@ -1,9 +1,7 @@
-# Handgepaeck Pruefung 30.12.2026 07:55
+# Handgepaeck Pruefung 30.12.2026 08:25
 
 Unsere Angaben: handgepaeck.json (angelegt aus https://cayirdesign.de/uebergabe/tig-handgepaeck-701c3e1b/Checker_Vorschau.html, Stand Seite 29.11.2026)
-Ergebnis: BLOCKIERT 2, OK 2
+Ergebnis: BLOCKIERT 2
 
-- Thai Airways: BLOCKIERT (Bot Schutz oder HTTP 403)
-- Malaysia Airlines: OK (Trolley Masse 56x36x23 cm, Trolley Gewicht 7 kg)
-- Smartwings: OK (Trolley Masse 55x40x23 cm, Trolley Gewicht 8 kg)
-- Vueling: BLOCKIERT (Bot Schutz oder HTTP 403)
+- KM Malta Airlines: BLOCKIERT (Bot Schutz oder HTTP 403)
+- EL AL: BLOCKIERT (Bot Schutz oder HTTP 492)
