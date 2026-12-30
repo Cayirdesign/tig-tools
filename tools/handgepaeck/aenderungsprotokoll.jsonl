@@ -220,3 +220,5 @@
 {"zeit": "2026-12-30T00:37:42+01:00", "art": "status", "airline": "Icelandair", "text": "OK -> BLOCKIERT (Bot Schutz oder HTTP 403)", "quelle": "https://www.icelandair.com/support/pre-flight/vacation-packages-faqs/"}
 {"zeit": "2026-12-30T01:53:37+01:00", "art": "status", "airline": "TAP Air Portugal", "text": "BLOCKIERT -> OK", "quelle": "https://www.flytap.com/en-us/information/baggage/hand-baggage"}
 {"zeit": "2026-12-30T03:56:08+01:00", "art": "status", "airline": "Ryanair", "text": "OK -> BLOCKIERT (Bot Schutz oder HTTP 403)", "quelle": "https://help.ryanair.com/hc/en-gb/articles/12888036565521-Ryanair-s-Bag-Policy"}
+{"zeit": "2026-12-30T05:57:40+01:00", "art": "status", "airline": "EL AL", "text": "BLOCKIERT -> NICHT_LESBAR (Seite geladen, aber keine Masse oder Gewichte gefunden)", "quelle": "https://www.elal.com/eng/baggage/hand-baggage"}
+{"zeit": "2026-12-30T05:57:40+01:00", "art": "werte_seite", "airline": "EL AL", "text": "Zahlen im Gepaeck Abschnitt der Airline Seite geaendert, Ergebnis der Pruefung: NICHT_LESBAR", "quelle": "https://www.elal.com/eng/baggage/hand-baggage", "werte_neu": [], "werte_alt": ["38x30x18"]}
