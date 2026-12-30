@@ -2,6 +2,7 @@
 
 Neueste oben. Vollstaendig: aenderungsprotokoll.jsonl (wird nie geloescht).
 
+- 2026-12-30 19:24 · Status geaendert · Ryanair: OK -> BLOCKIERT (Bot Schutz oder HTTP 403)
 - 2026-12-30 14:23 · Status geaendert · Vueling: BLOCKIERT -> OK
 - 2026-12-30 13:23 · Alarm · Vueling: wieder bestaetigt, Alarm aufgehoben
 - 2026-12-30 13:23 · Alarm · TAP Air Portugal: wieder bestaetigt, Alarm aufgehoben
