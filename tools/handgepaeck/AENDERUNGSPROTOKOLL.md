@@ -2,6 +2,7 @@
 
 Neueste oben. Vollstaendig: aenderungsprotokoll.jsonl (wird nie geloescht).
 
+- 2026-12-31 04:30 · Status geaendert · EL AL: NICHT_LESBAR -> BLOCKIERT (Bot Schutz oder HTTP 492)
 - 2026-12-31 03:23 · Status geaendert · EL AL: BLOCKIERT -> NICHT_LESBAR (Seite geladen, aber keine Masse oder Gewichte gefunden)
 - 2026-12-31 01:54 · Status geaendert · Ryanair: BLOCKIERT -> OK
 - 2026-12-30 19:24 · Status geaendert · Ryanair: OK -> BLOCKIERT (Bot Schutz oder HTTP 403)
@@ -304,4 +305,3 @@ Call log:
 - 2026-12-10 21:57 · Status geaendert · Brussels Airlines: TEILWEISE -> BLOCKIERT (Bot Schutz oder HTTP 403)
 - 2026-12-10 17:35 · Status geaendert · Brussels Airlines: BLOCKIERT -> TEILWEISE (Seite zeigt keinen abweichenden Wert, aber nicht alle unsere Werte: Kleine Tasche Masse)
 - 2026-12-10 11:07 · Status geaendert · Brussels Airlines: TEILWEISE -> BLOCKIERT (Bot Schutz oder HTTP 403)
-- 2026-12-10 04:06 · Alarm · EL AL: unsicher: Airline Seite blockt automatische Abrufe, Handpruefung fehlt. Wird im Checker mit 'zuletzt bestaetigt am' angezeigt, nicht geraten. Bitte von Hand pruefen.
