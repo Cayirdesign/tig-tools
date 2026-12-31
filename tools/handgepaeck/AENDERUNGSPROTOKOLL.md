@@ -2,6 +2,7 @@
 
 Neueste oben. Vollstaendig: aenderungsprotokoll.jsonl (wird nie geloescht).
 
+- 2026-12-31 22:53 · Status geaendert · Eurowings: OK -> BLOCKIERT (Bot Schutz oder HTTP 403)
 - 2026-12-31 20:54 · Gepaeckangaben auf der Airline Seite geaendert · Eurowings: Zahlen im Gepaeck Abschnitt der Airline Seite geaendert, Ergebnis der Pruefung: OK
 - 2026-12-31 20:54 · Status geaendert · Eurowings: BLOCKIERT -> OK
 - 2026-12-31 16:55 · Status geaendert · Ryanair: OK -> BLOCKIERT (Bot Schutz oder HTTP 403)
@@ -304,4 +305,3 @@ Call log:
 - 2026-12-12 14:16 · Status geaendert · Austrian Airlines: OK -> BLOCKIERT (Bot Schutz oder HTTP 403)
 - 2026-12-12 14:15 · Status geaendert · Smartwings: BLOCKIERT -> OK
 - 2026-12-12 10:05 · Status geaendert · Swiss: TEILWEISE -> BLOCKIERT (Bot Schutz oder HTTP 403)
-- 2026-12-11 10:10 · Status geaendert · Swiss: BLOCKIERT -> TEILWEISE (Seite zeigt keinen abweichenden Wert, aber nicht alle unsere Werte: Kleine Tasche Masse)

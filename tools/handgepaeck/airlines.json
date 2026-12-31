@@ -1254,7 +1254,7 @@
      "laptop bag",
      "handbagage"
     ],
-    "selektor": "#site > main > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(7)",
+    "selektor": null,
     "selektor_text": "BASIC Unser Spartarif SMART Unser Standardtarif BIZclass Unser Premiumtarif Kleine Tasche (40 x 30 x 25 cm) Laptop-, Akten- oder Handtasche, kleiner Rucksack o."
    },
    "modus": "chrome",
