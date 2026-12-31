@@ -2,6 +2,7 @@
 
 Neueste oben. Vollstaendig: aenderungsprotokoll.jsonl (wird nie geloescht).
 
+- 2026-12-31 16:55 · Status geaendert · Ryanair: OK -> BLOCKIERT (Bot Schutz oder HTTP 403)
 - 2026-12-31 13:53 · Status geaendert · Vueling: BLOCKIERT -> OK
 - 2026-12-31 07:23 · Status geaendert · Vueling: OK -> BLOCKIERT (Bot Schutz oder HTTP 403)
 - 2026-12-31 04:30 · Status geaendert · EL AL: NICHT_LESBAR -> BLOCKIERT (Bot Schutz oder HTTP 492)
@@ -304,4 +305,3 @@ Call log:
 - 2026-12-11 10:10 · Status geaendert · Swiss: BLOCKIERT -> TEILWEISE (Seite zeigt keinen abweichenden Wert, aber nicht alle unsere Werte: Kleine Tasche Masse)
 - 2026-12-11 04:09 · Status geaendert · Swiss: TEILWEISE -> BLOCKIERT (Bot Schutz oder HTTP 403)
 - 2026-12-11 04:08 · Status geaendert · Brussels Airlines: BLOCKIERT -> TEILWEISE (Seite zeigt keinen abweichenden Wert, aber nicht alle unsere Werte: Kleine Tasche Masse)
-- 2026-12-10 21:57 · Status geaendert · Brussels Airlines: TEILWEISE -> BLOCKIERT (Bot Schutz oder HTTP 403)
