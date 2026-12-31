@@ -1254,8 +1254,8 @@
      "laptop bag",
      "handbagage"
     ],
-    "selektor": null,
-    "selektor_text": "Häufige Fragen rund um deine Reise mit uns\nGepäck\nHandgepäck\nGepäck\nAufgabegepäck\nHandgepäck\nSport- und Sondergepäck\nGepäckbeschädigung\nGepäckverlust\nEntschädig"
+    "selektor": "#site > main > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(7)",
+    "selektor_text": "BASIC Unser Spartarif SMART Unser Standardtarif BIZclass Unser Premiumtarif Kleine Tasche (40 x 30 x 25 cm) Laptop-, Akten- oder Handtasche, kleiner Rucksack o."
    },
    "modus": "chrome",
    "unsere_werte": {
@@ -1280,7 +1280,7 @@
    "kandidaten": [],
    "hinweis": [],
    "im_tool": true,
-   "kalibriert": "2026-12-05T14:05:52+01:00"
+   "kalibriert": "2026-12-31T20:54:06+01:00"
   },
   {
    "name": "EVA Air",
