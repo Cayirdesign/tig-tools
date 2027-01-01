@@ -2,6 +2,7 @@
 
 Neueste oben. Vollstaendig: aenderungsprotokoll.jsonl (wird nie geloescht).
 
+- 2027-01-01 04:23 · Status geaendert · EL AL: NICHT_LESBAR -> BLOCKIERT (Bot Schutz oder HTTP 247)
 - 2026-12-31 23:54 · Status geaendert · Ryanair: BLOCKIERT -> OK
 - 2026-12-31 23:54 · Status geaendert · EL AL: BLOCKIERT -> NICHT_LESBAR (Seite geladen, aber keine Masse oder Gewichte gefunden)
 - 2026-12-31 22:53 · Status geaendert · Eurowings: OK -> BLOCKIERT (Bot Schutz oder HTTP 403)
@@ -304,4 +305,3 @@ Call log:
 - 2026-12-12 14:17 · Status geaendert · Lufthansa: OK -> BLOCKIERT (Bot Schutz oder HTTP 403)
 - 2026-12-12 14:17 · Status geaendert · Edelweiss: OK -> BLOCKIERT (Bot Schutz oder HTTP 403)
 - 2026-12-12 14:16 · Status geaendert · Discover Airlines: TEILWEISE -> BLOCKIERT (Bot Schutz oder HTTP 403)
-- 2026-12-12 14:16 · Status geaendert · Austrian Airlines: OK -> BLOCKIERT (Bot Schutz oder HTTP 403)
