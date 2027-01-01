@@ -310,3 +310,4 @@
 {"zeit": "2026-12-31T23:54:54+01:00", "art": "status", "airline": "Ryanair", "text": "BLOCKIERT -> OK", "quelle": "https://help.ryanair.com/hc/en-gb/articles/12888036565521-Ryanair-s-Bag-Policy"}
 {"zeit": "2027-01-01T04:23:38+01:00", "art": "status", "airline": "EL AL", "text": "NICHT_LESBAR -> BLOCKIERT (Bot Schutz oder HTTP 247)", "quelle": "https://www.elal.com/eng/baggage/hand-baggage"}
 {"zeit": "2027-01-01T04:55:12+01:00", "art": "status", "airline": "Tunisair", "text": "OK -> BLOCKIERT (keine Antwort in 45 s (typisch fuer Akamai Bot Schutz): Page.goto: Timeout 45000ms exceeded.)", "quelle": "https://www.tunisair.com/fr/guide-utilisateur/preparez-vos-bagages"}
+{"zeit": "2027-01-01T08:54:12+01:00", "art": "status", "airline": "Ryanair", "text": "OK -> BLOCKIERT (Bot Schutz oder HTTP 403)", "quelle": "https://help.ryanair.com/hc/en-gb/articles/12888036565521-Ryanair-s-Bag-Policy"}

@@ -2,6 +2,7 @@
 
 Neueste oben. Vollstaendig: aenderungsprotokoll.jsonl (wird nie geloescht).
 
+- 2027-01-01 08:54 · Status geaendert · Ryanair: OK -> BLOCKIERT (Bot Schutz oder HTTP 403)
 - 2027-01-01 04:55 · Status geaendert · Tunisair: OK -> BLOCKIERT (keine Antwort in 45 s (typisch fuer Akamai Bot Schutz): Page.goto: Timeout 45000ms exceeded.)
 - 2027-01-01 04:23 · Status geaendert · EL AL: NICHT_LESBAR -> BLOCKIERT (Bot Schutz oder HTTP 247)
 - 2026-12-31 23:54 · Status geaendert · Ryanair: BLOCKIERT -> OK
@@ -304,4 +305,3 @@ Call log:
 - 2026-12-12 15:37 · Status geaendert · Vueling: OK -> BLOCKIERT (Bot Schutz oder HTTP 403)
 - 2026-12-12 15:37 · Status geaendert · Transavia: TEILWEISE -> BLOCKIERT (Bot Schutz oder HTTP 403)
 - 2026-12-12 14:17 · Status geaendert · Lufthansa: OK -> BLOCKIERT (Bot Schutz oder HTTP 403)
-- 2026-12-12 14:17 · Status geaendert · Edelweiss: OK -> BLOCKIERT (Bot Schutz oder HTTP 403)
