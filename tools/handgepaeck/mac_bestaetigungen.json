@@ -1,6 +1,6 @@
 {
  "beschreibung": "Automatische Bestaetigungen des Mac Waechters (Heimanschluss, gleiche Pruefung wie GitHub). Nur Airlines mit exakt gleichen Werten. Erzeugt von ehrlich-waechter/waechter.py.",
- "erzeugt": "2027-01-01T04:35:04+01:00",
+ "erzeugt": "2027-01-01T06:35:04+01:00",
  "airlines": {
   "Air Dolomiti": {
    "bestaetigt": "2027-01-01T04:28:26+01:00",
@@ -229,7 +229,7 @@
    }
   },
   "Eurowings": {
-   "bestaetigt": "2027-01-01T02:53:38+01:00",
+   "bestaetigt": "2027-01-01T06:33:07+01:00",
    "quelle": "https://www.eurowings.com/de/faq/gepaeck/handgepaeck.html",
    "art": "voll",
    "werte": {
@@ -316,7 +316,7 @@
    }
   },
   "Lufthansa": {
-   "bestaetigt": "2027-01-01T02:53:49+01:00",
+   "bestaetigt": "2027-01-01T06:33:18+01:00",
    "quelle": "https://www.lufthansa.com/de/de/prepare-for-your-trip/travel-classes/economy-basic",
    "art": "voll",
    "werte": {
@@ -340,7 +340,7 @@
    }
   },
   "Luxair": {
-   "bestaetigt": "2027-01-01T03:25:54+01:00",
+   "bestaetigt": "2027-01-01T06:34:05+01:00",
    "quelle": "https://www.luxair.lu/sites/default/files/LG-LGIT-structure-fare_ENG.pdf",
    "art": "voll",
    "werte": {
@@ -460,7 +460,7 @@
    }
   },
   "SAS": {
-   "bestaetigt": "2027-01-01T02:53:28+01:00",
+   "bestaetigt": "2027-01-01T06:32:54+01:00",
    "quelle": "https://www.flysas.com/en/travel-info/ticket-types/regular",
    "art": "voll",
    "werte": {
