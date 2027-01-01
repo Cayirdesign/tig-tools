@@ -2,6 +2,7 @@
 
 Neueste oben. Vollstaendig: aenderungsprotokoll.jsonl (wird nie geloescht).
 
+- 2027-01-01 23:39 · Status geaendert · EL AL: BLOCKIERT -> NICHT_LESBAR (Seite geladen, aber keine Masse oder Gewichte gefunden)
 - 2027-01-01 18:53 · Status geaendert · TAP Air Portugal: OK -> BLOCKIERT (keine Antwort in 45 s (typisch fuer Akamai Bot Schutz): Page.goto: Timeout 45000ms exceeded.)
 - 2027-01-01 17:53 · Status geaendert · Lufthansa: OK -> BLOCKIERT (Bot Schutz oder HTTP 403)
 - 2027-01-01 16:23 · Status geaendert · Lufthansa: BLOCKIERT -> OK
@@ -304,4 +305,3 @@ Call log:
 - 2026-12-12 15:38 · Status geaendert · KM Malta Airlines: OK -> BLOCKIERT (Bot Schutz oder HTTP 403)
 - 2026-12-12 15:38 · Status geaendert · Brussels Airlines: TEILWEISE -> BLOCKIERT (Bot Schutz oder HTTP 403)
 - 2026-12-12 15:38 · Status geaendert · Icelandair: OK -> BLOCKIERT (Bot Schutz oder HTTP 403)
-- 2026-12-12 15:37 · Status geaendert · Eurowings: OK -> BLOCKIERT (Bot Schutz oder HTTP 403)
