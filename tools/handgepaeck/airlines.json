@@ -1,6 +1,6 @@
 {
  "stand_unsere_angaben": "29.11.2026",
- "quelle_unsere_angaben": "https://cayirdesign.de/uebergabe/tig-handgepaeck-701c3e1b/Checker_Vorschau.html",
+ "quelle_unsere_angaben": "/home/runner/work/tig-tools/tig-tools/tools/handgepaeck/widget/vorlage.html",
  "user_agent_hinweis": "siehe handgepaeck_check.py UA",
  "airlines": [
   {
@@ -2917,7 +2917,7 @@
      "laptop bag",
      "handbagage"
     ],
-    "selektor": "#block-customtheme-content > div > article > div > div > div:nth-of-type(1)",
+    "selektor": null,
     "selektor_text": "Nos conseils pratiques :-\n\nEn classe économique :Un seul bagage cabine standard (max. 55x40x20 cm, max. 8 kg) est autorisé et doit être placé dans le compartime"
    },
    "modus": "chrome",
