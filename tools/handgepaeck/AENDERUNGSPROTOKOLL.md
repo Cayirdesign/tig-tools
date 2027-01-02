@@ -2,6 +2,7 @@
 
 Neueste oben. Vollstaendig: aenderungsprotokoll.jsonl (wird nie geloescht).
 
+- 2027-01-02 11:54 · Status geaendert · Ryanair: BLOCKIERT -> OK
 - 2027-01-02 10:23 · Status geaendert · Vueling: OK -> BLOCKIERT (Bot Schutz oder HTTP 403)
 - 2027-01-02 08:52 · Status geaendert · EL AL: TEILWEISE -> BLOCKIERT (Bot Schutz oder HTTP 247)
 - 2027-01-02 08:52 · Status geaendert · Vueling: BLOCKIERT -> OK
@@ -304,4 +305,3 @@ Call log:
 - 2026-12-13 01:00 · Status geaendert · Egyptair: BLOCKIERT -> OK
 - 2026-12-13 00:02 · Status geaendert · Ryanair: BLOCKIERT -> OK
 - 2026-12-13 00:02 · Status geaendert · Corendon Airlines: BLOCKIERT -> OK
-- 2026-12-12 22:43 · Status geaendert · Vueling: BLOCKIERT -> OK
