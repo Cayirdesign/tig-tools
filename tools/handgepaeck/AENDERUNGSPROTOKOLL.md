@@ -2,6 +2,9 @@
 
 Neueste oben. Vollstaendig: aenderungsprotokoll.jsonl (wird nie geloescht).
 
+- 2027-01-02 05:30 · Gepaeckangaben auf der Airline Seite geaendert · EL AL: Zahlen im Gepaeck Abschnitt der Airline Seite geaendert, Ergebnis der Pruefung: TEILWEISE
+- 2027-01-02 05:30 · Status geaendert · EL AL: NICHT_LESBAR -> TEILWEISE (Seite zeigt keinen abweichenden Wert, aber nicht alle unsere Werte: Trolley Masse)
+- 2027-01-02 05:29 · Status geaendert · Ryanair: OK -> BLOCKIERT (Bot Schutz oder HTTP 403)
 - 2027-01-02 03:45 · Status geaendert · Ryanair: BLOCKIERT -> OK
 - 2027-01-02 02:23 · Status geaendert · Vueling: OK -> BLOCKIERT (Bot Schutz oder HTTP 403)
 - 2027-01-02 01:23 · Status geaendert · TAP Air Portugal: BLOCKIERT -> OK
@@ -302,6 +305,3 @@ Call log:
 - 2026-12-12 21:29 · Status geaendert · British Airways: BLOCKIERT -> OK
 - 2026-12-12 18:06 · Status geaendert · Egyptair: OK -> BLOCKIERT (Bot Schutz oder HTTP 200)
 - 2026-12-12 17:03 · Status geaendert · Ryanair: OK -> BLOCKIERT (Bot Schutz oder HTTP 403)
-- 2026-12-12 17:02 · Status geaendert · Corendon Airlines: OK -> BLOCKIERT (Bot Schutz oder HTTP 403)
-- 2026-12-12 15:48 · Status geaendert · SunExpress: OK -> BLOCKIERT (Bot Schutz oder HTTP 403)
-- 2026-12-12 15:47 · Status geaendert · SAS: OK -> BLOCKIERT (Bot Schutz oder HTTP 403)
