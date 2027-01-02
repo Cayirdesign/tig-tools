@@ -2,6 +2,7 @@
 
 Neueste oben. Vollstaendig: aenderungsprotokoll.jsonl (wird nie geloescht).
 
+- 2027-01-02 03:45 · Status geaendert · Ryanair: BLOCKIERT -> OK
 - 2027-01-02 02:23 · Status geaendert · Vueling: OK -> BLOCKIERT (Bot Schutz oder HTTP 403)
 - 2027-01-02 01:23 · Status geaendert · TAP Air Portugal: BLOCKIERT -> OK
 - 2027-01-01 23:39 · Status geaendert · EL AL: BLOCKIERT -> NICHT_LESBAR (Seite geladen, aber keine Masse oder Gewichte gefunden)
@@ -304,4 +305,3 @@ Call log:
 - 2026-12-12 17:02 · Status geaendert · Corendon Airlines: OK -> BLOCKIERT (Bot Schutz oder HTTP 403)
 - 2026-12-12 15:48 · Status geaendert · SunExpress: OK -> BLOCKIERT (Bot Schutz oder HTTP 403)
 - 2026-12-12 15:47 · Status geaendert · SAS: OK -> BLOCKIERT (Bot Schutz oder HTTP 403)
-- 2026-12-12 15:38 · Status geaendert · KM Malta Airlines: OK -> BLOCKIERT (Bot Schutz oder HTTP 403)
